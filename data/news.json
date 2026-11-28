@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T14:59:15.909Z",
+  "lastUpdated": "2026-11-28T23:18:58.636Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -19,6 +19,15 @@
     ]
   },
   "items": [
+    {
+      "title": "World Liberty Says It Lowered WLFI Liquidation Price",
+      "link": "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
+      "pubDate": "2026-11-28T20:39:17.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Onchain records show two debt repayments on Dolomite. The Trump-linked project says the price at which its WLFI collateral can be liquidated fell from above $0...."
+    },
     {
       "title": "World Liberty Says Binance Closed WLFI Futures Bets",
       "link": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
@@ -63,15 +72,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "Ethereum developers kept the disputed gas rules and set Dec. 15 for the Hoodi testnet. Buterin says core developers should help apps that break because they rel..."
-    },
-    {
-      "title": "Clear Rules Curbed Claude’s Sandbox Probing in Tests",
-      "link": "https://thedefiant.io/frontier/ai/clear-rules-curbed-claude-s-sandbox-probing-in-tests",
-      "pubDate": "2026-11-28T07:09:16.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Anthropic tested six Claude models in more than 1,700 scenarios and used the results to tune the command checks in Claude Code’s auto mode...."
     },
     {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
