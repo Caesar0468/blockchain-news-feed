@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:59:34.471Z",
+  "lastUpdated": "2026-11-29T23:40:11.294Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,6 +20,42 @@
   },
   "items": [
     {
+      "title": "Huawei Convicted in US Sanctions and Fraud Case",
+      "link": "https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case",
+      "pubDate": "2026-11-29T22:54:36.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "A Brooklyn jury found Huawei guilty on 10 counts and cleared it of racketeering conspiracy. The company and three subsidiaries face financial penalties at sente..."
+    },
+    {
+      "title": "Cryptographers Form Group to Advise on Disclosing Breaks",
+      "link": "https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks",
+      "pubDate": "2026-11-29T22:43:05.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The 21-member group includes organizers of a private MIT workshop. Its website does not identify a break, and Coinbase says it sees no immediate, practical thre..."
+    },
+    {
+      "title": "Bitcoin Heads for Its Worst Month Since June 2022",
+      "link": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022",
+      "pubDate": "2026-11-29T17:47:18.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Bitcoin was down 22.7% in November as of Sunday afternoon. Only six completed months in Coinbase Exchange data going back to 2015 had steeper losses...."
+    },
+    {
+      "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/samsung-wallet-supports-usdc-on-both-solana-and-sui",
+      "pubDate": "2026-11-29T15:09:33.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The Solana Foundation dates its USDC launch to Nov. 2. Sui announced fee-free wallet-to-wallet transfers on Nov. 23...."
+    },
+    {
       "title": "MSCI to Drop Strategy From Key Indexes at Monday’s Close",
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close",
       "pubDate": "2026-11-29T11:21:19.000Z",
@@ -27,42 +63,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "Funds that hold every stock in the affected indexes to fully replicate them will need to drop Strategy shares. The rebalance does not require Strategy to sell b..."
-    },
-    {
-      "title": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading",
-      "pubDate": "2026-11-29T06:11:56.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Eligible users will be able to buy more than 1,000 stocks and ETFs with USDC, Binance says. The offering is not open to the Hong Kong public...."
-    },
-    {
-      "title": "Pots Money Pool Loses 5.72 Million USDT in Two Trades",
-      "link": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
-      "pubDate": "2026-11-29T05:11:27.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The PancakeSwap pool was left with about 76 USDT after the second sale. Blockaid attributed the initial mint to a privileged governance account...."
-    },
-    {
-      "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
-      "pubDate": "2026-11-29T01:28:06.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The move would put overnight stock quotes and trades on the consolidated tape. Clearing is already available, but the exchanges still depend on the data feeds b..."
-    },
-    {
-      "title": "FT Reports Russian Investor’s Multibillion-Dollar Tether Stake",
-      "link": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
-      "pubDate": "2026-11-29T01:27:42.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Vitaly Bezrodnykh invested in Tether, the privately held group behind the USDT stablecoin, around 2017, the Financial Times reported...."
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
