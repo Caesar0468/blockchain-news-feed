@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T23:18:58.636Z",
+  "lastUpdated": "2026-11-29T05:28:32.748Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,40 +20,49 @@
   },
   "items": [
     {
-      "title": "World Liberty Says It Lowered WLFI Liquidation Price",
-      "link": "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
-      "pubDate": "2026-11-28T20:39:17.000Z",
+      "title": "Pots Money Pool Loses 5.72 Million USDT in Two Trades",
+      "link": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
+      "pubDate": "2026-11-29T05:11:27.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Onchain records show two debt repayments on Dolomite. The Trump-linked project says the price at which its WLFI collateral can be liquidated fell from above $0...."
+      "summary": "The PancakeSwap pool was left with about 76 USDT after the second sale. Blockaid attributed the initial mint to a privileged governance account...."
     },
     {
-      "title": "World Liberty Says Binance Closed WLFI Futures Bets",
-      "link": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
-      "pubDate": "2026-11-28T12:50:21.000Z",
+      "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
+      "pubDate": "2026-11-29T01:28:06.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "World Liberty says some traders reported that positions showing a profit before closure settled at a loss. Binance has not publicly confirmed how it priced the..."
+      "summary": "The move would put overnight stock quotes and trades on the consolidated tape. Clearing is already available, but the exchanges still depend on the data feeds b..."
     },
     {
-      "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
-      "pubDate": "2026-11-28T12:10:34.000Z",
+      "title": "FT Reports Russian Investor’s Multibillion-Dollar Tether Stake",
+      "link": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
+      "pubDate": "2026-11-29T01:27:42.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The exploratory project would start with the Brazil–South Korea and Hong Kong–South Korea payment corridors...."
+      "summary": "Vitaly Bezrodnykh invested in Tether, the privately held group behind the USDT stablecoin, around 2017, the Financial Times reported...."
     },
     {
-      "title": "Dolomite’s USD1 Liquidity Thins After 24.6M Withdrawn",
-      "link": "https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn",
-      "pubDate": "2026-11-28T09:22:54.000Z",
+      "title": "US Army Seeks Power Bids, With Data Centers Optional",
+      "link": "https://thedefiant.io/frontier/ai/us-army-seeks-power-bids-with-data-centers-optional",
+      "pubDate": "2026-11-29T01:27:22.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Dolomite’s Ethereum lending contract held about 45,500 USD1 shortly after 4 a.m. ET Saturday, with the market’s borrow rate near 35% APY...."
+      "summary": "Developers can bid for 25-year leases at installations including Fort Bragg and Fort Hood, but any data center proposal must include power generation...."
+    },
+    {
+      "title": "Bedrock uniBTC’s Reported TVL Halves on DefiLlama",
+      "link": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
+      "pubDate": "2026-11-29T01:27:06.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Ethereum accounted for about 88% of the recorded decline. An onchain vault token burn does not establish a loss of Bitcoin backing...."
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -63,15 +72,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their..."
-    },
-    {
-      "title": "Buterin Backs Glamsterdam Gas Change but Warns Against Rush",
-      "link": "https://thedefiant.io/news/blockchains/buterin-backs-glamsterdam-gas-change-but-warns-against-rush",
-      "pubDate": "2026-11-28T07:33:58.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Ethereum developers kept the disputed gas rules and set Dec. 15 for the Hoodi testnet. Buterin says core developers should help apps that break because they rel..."
     },
     {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
