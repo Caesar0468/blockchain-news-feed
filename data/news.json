@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T23:40:11.294Z",
+  "lastUpdated": "2026-11-30T05:59:48.532Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "Huawei Convicted in US Sanctions and Fraud Case",
-      "link": "https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case",
-      "pubDate": "2026-11-29T22:54:36.000Z",
+      "title": "Bank of Japan’s Ueda Signals Possible December Rate Hike",
+      "link": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
+      "pubDate": "2026-11-30T05:42:57.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "A Brooklyn jury found Huawei guilty on 10 counts and cleared it of racketeering conspiracy. The company and three subsidiaries face financial penalties at sente..."
+      "summary": "The Bank of Japan’s policy rate is around 1.25%. A hike could make yen-funded trades more expensive, with potential spillovers into crypto...."
     },
     {
-      "title": "Cryptographers Form Group to Advise on Disclosing Breaks",
-      "link": "https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks",
-      "pubDate": "2026-11-29T22:43:05.000Z",
+      "title": "Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%",
+      "link": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
+      "pubDate": "2026-11-30T03:28:43.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The 21-member group includes organizers of a private MIT workshop. Its website does not identify a break, and Coinbase says it sees no immediate, practical thre..."
+      "summary": "The Bitcoin sidechain’s explorer showed 2,443.55 BTC in reserves after the withdrawals, just above the 2,443.28 L-BTC in circulation...."
     },
     {
-      "title": "Bitcoin Heads for Its Worst Month Since June 2022",
-      "link": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022",
-      "pubDate": "2026-11-29T17:47:18.000Z",
+      "title": "South Korea’s Upbit and Bithumb Set to Delist BLUR",
+      "link": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
+      "pubDate": "2026-11-30T02:41:18.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Bitcoin was down 22.7% in November as of Sunday afternoon. Only six completed months in Coinbase Exchange data going back to 2015 had steeper losses...."
+      "summary": "The two exchanges will cancel open orders when trading stops, but plan to keep standard BLUR withdrawals available until late December...."
     },
     {
-      "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/samsung-wallet-supports-usdc-on-both-solana-and-sui",
-      "pubDate": "2026-11-29T15:09:33.000Z",
+      "title": "Sakana AI Sets Up Defense and Intelligence Subsidiary",
+      "link": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+      "pubDate": "2026-11-30T02:11:13.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Solana Foundation dates its USDC launch to Nov. 2. Sui announced fee-free wallet-to-wallet transfers on Nov. 23...."
+      "summary": "The Tokyo-based AI developer already works with Japan’s Ministry of Defense and says the new unit will help it handle classified information...."
     },
     {
-      "title": "MSCI to Drop Strategy From Key Indexes at Monday’s Close",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close",
-      "pubDate": "2026-11-29T11:21:19.000Z",
+      "title": "Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000",
+      "link": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
+      "pubDate": "2026-11-30T00:39:18.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Funds that hold every stock in the affected indexes to fully replicate them will need to drop Strategy shares. The rebalance does not require Strategy to sell b..."
+      "summary": "Bitcoin fell 30.7% from its Oct. 4 close on Coinbase. Only a nine-week slide in 2022 lasted longer in Bitfinex data going back to 2014...."
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
