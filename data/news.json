@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:59:48.532Z",
+  "lastUpdated": "2026-11-30T18:58:00.975Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,94 +20,103 @@
   },
   "items": [
     {
-      "title": "Bank of Japan’s Ueda Signals Possible December Rate Hike",
-      "link": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
-      "pubDate": "2026-11-30T05:42:57.000Z",
+      "title": "Lighter’s US App Listing Doesn’t Confirm Trading Access",
+      "link": "https://thedefiant.io/news/defi/lighter-s-us-app-listing-doesn-t-confirm-trading-access",
+      "pubDate": "2026-11-30T18:57:57.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Bank of Japan’s policy rate is around 1.25%. A hike could make yen-funded trades more expensive, with potential spillovers into crypto...."
+      "summary": "Apple lists the same Lighter Mobile app the exchange announced in January. Lighter’s published terms still exclude US residents and people in the country from t..."
     },
     {
-      "title": "Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%",
-      "link": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
-      "pubDate": "2026-11-30T03:28:43.000Z",
+      "title": "Cosmos Hub Draft Targets 10% Annualized ATOM Issuance",
+      "link": "https://thedefiant.io/news/blockchains/cosmos-hub-draft-targets-10-annualized-atom-issuance",
+      "pubDate": "2026-11-30T18:51:41.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Bitcoin sidechain’s explorer showed 2,443.55 BTC in reserves after the withdrawals, just above the 2,443.28 L-BTC in circulation...."
+      "summary": "Faster blocks pushed annualized issuance to about 12.7%, the draft estimates. The fix would slow dilution and trim staking rewards...."
     },
     {
-      "title": "South Korea’s Upbit and Bithumb Set to Delist BLUR",
-      "link": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
-      "pubDate": "2026-11-30T02:41:18.000Z",
+      "title": "Lido Foundations Seek $35M in Shift Beyond Staking",
+      "link": "https://thedefiant.io/news/defi/lido-foundations-seek-35m-in-shift-beyond-staking",
+      "pubDate": "2026-11-30T18:48:00.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The two exchanges will cancel open orders when trading stops, but plan to keep standard BLUR withdrawals available until late December...."
+      "summary": "The 2027 proposal would put $10.1 million toward lending and a stablecoin. The foundations estimate DAO revenue would cover the baseline at about $1,738 per ETH..."
     },
     {
-      "title": "Sakana AI Sets Up Defense and Intelligence Subsidiary",
-      "link": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
-      "pubDate": "2026-11-30T02:11:13.000Z",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "pubDate": "2026-11-30T17:53:41.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model..."
+    },
+    {
+      "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
+      "link": "https://thedefiant.io/news/defi/world-liberty-linked-wallets-sell-8-4m-in-wrapped-ether-and-sol",
+      "pubDate": "2026-11-30T17:16:14.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Tokyo-based AI developer already works with Japan’s Ministry of Defense and says the new unit will help it handle classified information...."
+      "summary": "The Ethereum wallet sold wrapped ether for USDC and bought USD1 separately. The Solana wallet swapped SOL for USD1 via USDC in one transaction...."
     },
     {
-      "title": "Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000",
-      "link": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
-      "pubDate": "2026-11-30T00:39:18.000Z",
+      "title": "Trump-Linked WLFI Hits Record Low, Down 71% in a Week",
+      "link": "https://thedefiant.io/news/markets/trump-linked-wlfi-hits-record-low-down-71-in-a-week",
+      "pubDate": "2026-11-30T17:15:13.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Bitcoin fell 30.7% from its Oct. 4 close on Coinbase. Only a nine-week slide in 2022 lasted longer in Bitfinex data going back to 2014...."
+      "summary": "World Liberty Financial said it sold ether-linked assets to pay down debt without selling WLFI. Bitcoin fell 6.1% over the same seven days...."
     },
     {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "pubDate": "2026-11-28T08:08:11.000Z",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "pubDate": "2026-11-30T16:38:52.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their..."
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chine..."
     },
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "pubDate": "2026-11-27T16:36:11.000Z",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "pubDate": "2026-11-30T16:02:56.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to ga..."
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password..."
     },
     {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "pubDate": "2026-11-27T11:49:34.000Z",
+      "title": "The bug bounty website that tried to hack me",
+      "link": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+      "pubDate": "2026-11-30T15:41:06.000Z",
+      "source": "PortSwigger Research",
+      "category": "Web Security",
+      "type": "cybersecurity",
+      "summary": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried t..."
+    },
+    {
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "pubDate": "2026-11-30T15:16:38.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access tr..."
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can..."
     },
     {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "pubDate": "2026-11-27T10:32:18.000Z",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "pubDate": "2026-11-30T12:23:02.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers..."
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "pubDate": "2026-11-27T09:29:30.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via..."
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on..."
     },
     {
       "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
@@ -234,15 +243,6 @@
       "category": "Web3 Bug Bounty",
       "type": "blockchain",
       "summary": "The $320M Liquid Network exploit is a reminder of what makes a whitehat: rescue terms set ahead of an exploit, by the project...."
-    },
-    {
-      "title": "Blind trust: stealing credentials through CSP",
-      "link": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
-      "pubDate": "2026-11-11T14:26:01.000Z",
-      "source": "PortSwigger Research",
-      "category": "Web Security",
-      "type": "cybersecurity",
-      "summary": "Content Security Policy is supposed to be the safety net that stops an HTML injection from turning into XSS. Usually it works. But sometimes it doesn't, because..."
     }
   ]
 }
