@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T18:58:00.975Z",
+  "lastUpdated": "2026-12-01T14:06:13.911Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,76 +20,94 @@
   },
   "items": [
     {
-      "title": "Lighter’s US App Listing Doesn’t Confirm Trading Access",
-      "link": "https://thedefiant.io/news/defi/lighter-s-us-app-listing-doesn-t-confirm-trading-access",
-      "pubDate": "2026-11-30T18:57:57.000Z",
+      "title": "Fireblocks Cuts the Cost of Quantum-Safe Bitcoin Transactions",
+      "link": "https://thedefiant.io/news/security/fireblocks-post-quantum-bitcoin-cheaper-transactions",
+      "pubDate": "2026-12-01T14:00:01.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Apple lists the same Lighter Mobile app the exchange announced in January. Lighter’s published terms still exclude US residents and people in the country from t..."
+      "summary": "The custody firm says its optimization of StarkWare's Quantum-Safe Bitcoin format drops the grinding cost of a transaction to about $3 from about $60, with no c..."
     },
     {
-      "title": "Cosmos Hub Draft Targets 10% Annualized ATOM Issuance",
-      "link": "https://thedefiant.io/news/blockchains/cosmos-hub-draft-targets-10-annualized-atom-issuance",
-      "pubDate": "2026-11-30T18:51:41.000Z",
+      "title": "Nina Rong Announces Decision to Step Down at BNB Chain",
+      "link": "https://thedefiant.io/news/people/nina-rong-announces-decision-to-step-down-at-bnb-chain",
+      "pubDate": "2026-12-01T13:57:33.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Faster blocks pushed annualized issuance to about 12.7%, the draft estimates. The fix would slow dilution and trim staking rewards...."
+      "summary": "Rong oversaw developer support, partnerships and international expansion. She did not give an effective date or name a successor...."
     },
     {
-      "title": "Lido Foundations Seek $35M in Shift Beyond Staking",
-      "link": "https://thedefiant.io/news/defi/lido-foundations-seek-35m-in-shift-beyond-staking",
-      "pubDate": "2026-11-30T18:48:00.000Z",
+      "title": "American Bitcoin Keeps Fleet in Up to $460.7M Hut 8 Deal",
+      "link": "https://thedefiant.io/news/cefi/american-bitcoin-keeps-fleet-in-up-to-460-7m-hut-8-deal",
+      "pubDate": "2026-12-01T13:12:13.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The 2027 proposal would put $10.1 million toward lending and a stablecoin. The foundations estimate DAO revenue would cover the baseline at about $1,738 per ETH..."
+      "summary": "Hut 8 can require the miner to leave any of four sites and has issued a notice covering about 200 megawatts. Only $25 million is unconditional...."
     },
     {
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "pubDate": "2026-11-30T17:53:41.000Z",
+      "title": "Putin Calls for Crypto Tax Rules to Take Effect Jan. 1",
+      "link": "https://thedefiant.io/converge/regulation/putin-calls-for-crypto-tax-rules-to-take-effect-jan-1",
+      "pubDate": "2026-12-01T13:08:15.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Moscow Exchange began spot trading on Dec. 1 under a law already in force. Putin called for tax and liability rules to support a wider range of crypto products...."
+    },
+    {
+      "title": "House Chair Says Nvidia CEO Will Testify Under Oath",
+      "link": "https://thedefiant.io/frontier/ai/house-chair-says-nvidia-ceo-will-testify-under-oath",
+      "pubDate": "2026-12-01T12:55:21.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Two House panels will question Jensen Huang behind closed doors about chip exports to China. A Democrat taking part says Huang won’t be sworn in...."
+    },
+    {
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "pubDate": "2026-12-01T12:36:27.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model..."
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is..."
     },
     {
-      "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
-      "link": "https://thedefiant.io/news/defi/world-liberty-linked-wallets-sell-8-4m-in-wrapped-ether-and-sol",
-      "pubDate": "2026-11-30T17:16:14.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The Ethereum wallet sold wrapped ether for USDC and bought USD1 separately. The Solana wallet swapped SOL for USD1 via USDC in one transaction...."
-    },
-    {
-      "title": "Trump-Linked WLFI Hits Record Low, Down 71% in a Week",
-      "link": "https://thedefiant.io/news/markets/trump-linked-wlfi-hits-record-low-down-71-in-a-week",
-      "pubDate": "2026-11-30T17:15:13.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "World Liberty Financial said it sold ether-linked assets to pay down debt without selling WLFI. Bitcoin fell 6.1% over the same seven days...."
-    },
-    {
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "pubDate": "2026-11-30T16:38:52.000Z",
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "pubDate": "2026-12-01T11:33:30.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chine..."
+      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, an..."
     },
     {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "pubDate": "2026-11-30T16:02:56.000Z",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "pubDate": "2026-12-01T10:23:27.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password..."
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised b..."
+    },
+    {
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "pubDate": "2026-12-01T09:37:01.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus...."
+    },
+    {
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "pubDate": "2026-12-01T07:38:25.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, r..."
     },
     {
       "title": "The bug bounty website that tried to hack me",
@@ -99,24 +117,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried t..."
-    },
-    {
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "pubDate": "2026-11-30T15:16:38.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can..."
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "pubDate": "2026-11-30T12:23:02.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on..."
     },
     {
       "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
