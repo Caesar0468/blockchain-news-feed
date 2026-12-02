@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T14:06:13.911Z",
+  "lastUpdated": "2026-12-02T14:51:40.714Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,94 +20,166 @@
   },
   "items": [
     {
-      "title": "Fireblocks Cuts the Cost of Quantum-Safe Bitcoin Transactions",
-      "link": "https://thedefiant.io/news/security/fireblocks-post-quantum-bitcoin-cheaper-transactions",
-      "pubDate": "2026-12-01T14:00:01.000Z",
+      "title": "Wall Street Is Moving Into DeFi Vaults: Nomura's Crypto Arm on Yield, Leverage & Risk",
+      "link": "https://thedefiant.io/converge/podcast/wall-street-is-moving-into-defi-vaults-nomura-s-crypto-arm-on-yield-leverage-and-risk",
+      "pubDate": "2026-12-02T14:46:06.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The custody firm says its optimization of StarkWare's Quantum-Safe Bitcoin format drops the grinding cost of a transaction to about $3 from about $60, with no c..."
+      "summary": "What happens when one of the world's oldest investment banks starts building in DeFi? In this episode of Converge by The Defiant, Chris Storaker sits down with..."
     },
     {
-      "title": "Nina Rong Announces Decision to Step Down at BNB Chain",
-      "link": "https://thedefiant.io/news/people/nina-rong-announces-decision-to-step-down-at-bnb-chain",
-      "pubDate": "2026-12-01T13:57:33.000Z",
+      "title": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus",
+      "link": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus",
+      "pubDate": "2026-12-02T14:44:11.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Rong oversaw developer support, partnerships and international expansion. She did not give an effective date or name a successor...."
+      "summary": "The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits...."
     },
     {
-      "title": "American Bitcoin Keeps Fleet in Up to $460.7M Hut 8 Deal",
-      "link": "https://thedefiant.io/news/cefi/american-bitcoin-keeps-fleet-in-up-to-460-7m-hut-8-deal",
-      "pubDate": "2026-12-01T13:12:13.000Z",
+      "title": "Fitch Expects 'A-' for CoreWeave's $4.33B Meta-Tied Loan",
+      "link": "https://thedefiant.io/frontier/markets/fitch-expects-a-for-coreweave-s-4-33b-meta-tied-loan",
+      "pubDate": "2026-12-02T14:34:05.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Hut 8 can require the miner to leave any of four sites and has issued a notice covering about 200 megawatts. Only $25 million is unconditional...."
+      "summary": "The Georgia project would repay lenders from Meta’s payments for computing capacity, but cash flow still depends on keeping the chips running...."
     },
     {
-      "title": "Putin Calls for Crypto Tax Rules to Take Effect Jan. 1",
-      "link": "https://thedefiant.io/converge/regulation/putin-calls-for-crypto-tax-rules-to-take-effect-jan-1",
-      "pubDate": "2026-12-01T13:08:15.000Z",
+      "title": "HyperText Mischief Language",
+      "link": "https://portswigger.net/research/hypertext-mischief-language",
+      "pubDate": "2026-12-02T14:30:00.000Z",
+      "source": "PortSwigger Research",
+      "category": "Web Security",
+      "type": "cybersecurity",
+      "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflo..."
+    },
+    {
+      "title": "Alpaca Wins FINRA Approval to Hold and Clear Stock Tokens",
+      "link": "https://thedefiant.io/converge/regulation/alpaca-wins-finra-approval-to-hold-and-clear-stock-tokens",
+      "pubDate": "2026-12-02T14:26:05.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Moscow Exchange began spot trading on Dec. 1 under a law already in force. Putin called for tax and liability rules to support a wider range of crypto products...."
+      "summary": "Eligible brokers could offer tokenized stocks through their existing Alpaca setup. The firm says it held more than $4 billion in shares backing stock tokens as..."
     },
     {
-      "title": "House Chair Says Nvidia CEO Will Testify Under Oath",
-      "link": "https://thedefiant.io/frontier/ai/house-chair-says-nvidia-ceo-will-testify-under-oath",
-      "pubDate": "2026-12-01T12:55:21.000Z",
+      "title": "Polymarket Sets Dec. 14 Switch to Nex Trading Engine",
+      "link": "https://thedefiant.io/news/defi/polymarket-sets-dec-14-switch-to-nex-trading-engine",
+      "pubDate": "2026-12-02T14:17:27.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Two House panels will question Jensen Huang behind closed doors about chip exports to China. A Democrat taking part says Huang won’t be sworn in...."
+      "summary": "Trading on Polymarket DeFi is set to pause for two hours. In the company’s sandbox tests, slow order and cancellation requests came back much faster...."
     },
     {
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "pubDate": "2026-12-01T12:36:27.000Z",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "pubDate": "2026-12-02T13:30:23.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is..."
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that co..."
     },
     {
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "pubDate": "2026-12-01T11:33:30.000Z",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "pubDate": "2026-12-02T11:30:00.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, an..."
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, a..."
     },
     {
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "pubDate": "2026-12-01T10:23:27.000Z",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "pubDate": "2026-12-02T09:26:17.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised b..."
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming..."
     },
     {
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "pubDate": "2026-12-01T09:37:01.000Z",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "pubDate": "2026-12-02T06:22:12.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus...."
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intell..."
     },
     {
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "pubDate": "2026-12-01T07:38:25.000Z",
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "link": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "pubDate": "2026-12-01T18:30:00.000Z",
+      "source": "Trail of Bits",
+      "category": "Security Research",
+      "type": "cybersecurity",
+      "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as t..."
+    },
+    {
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "pubDate": "2026-12-01T16:50:26.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, r..."
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulner..."
+    },
+    {
+      "title": "ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
+      "pubDate": "2026-12-01T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit th..."
+    },
+    {
+      "title": "ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
+      "pubDate": "2026-12-01T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not r..."
+    },
+    {
+      "title": "ZDI-26-1165: (Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
+      "pubDate": "2026-12-01T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Microsoft Windows. An attacker must first obtain the ability to ex..."
+    },
+    {
+      "title": "ZDI-26-1164: Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
+      "pubDate": "2026-12-01T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader. User interaction is required to exploit this..."
+    },
+    {
+      "title": "ZDI-26-1163: GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
+      "pubDate": "2026-12-01T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerabili..."
+    },
+    {
+      "title": "Glamsterdam Hoodi Testnet Reschedule",
+      "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
+      "pubDate": "2026-12-01T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "Following its activation on Sepolia on October 6, the Glamsterdam network upgrade is now scheduled for the Hoodi testnet. Glamsterdam advances Ethereum's L1 sca..."
     },
     {
       "title": "The bug bounty website that tried to hack me",
@@ -126,51 +198,6 @@
       "category": "Protocol Development",
       "type": "blockchain",
       "summary": "Thousands of builders at a global gathering of Ethereum communities and allies building open, secure and verifiable technology. From November 3–6, the Ethereum..."
-    },
-    {
-      "title": "ZDI-26-1159: X.Org Server PCF Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1159/",
-      "pubDate": "2026-11-24T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to disclose sensitive information on affected installations of X.Org Server. An attacker must first obtain the ability..."
-    },
-    {
-      "title": "ZDI-26-1158: X.Org Server libfontenc Encoding File Parsing Improper Validation of Array Index Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1158/",
-      "pubDate": "2026-11-24T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of X.Org Server. An attacker must first obtain the ability to execute..."
-    },
-    {
-      "title": "ZDI-26-1157: ASUS Control Center Express User Creation Improper Authorization Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1157/",
-      "pubDate": "2026-11-24T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to escalate privileges on affected installations of ASUS Control Center Express. Authentication is required to exploi..."
-    },
-    {
-      "title": "ZDI-26-1156: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1156/",
-      "pubDate": "2026-11-24T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to bypass authentication of affected installations of ASUS Control Center Express. Authentication is not required to..."
-    },
-    {
-      "title": "ZDI-26-1155: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1155/",
-      "pubDate": "2026-11-24T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of ASUS Control Center Express. Authentication is not required to..."
     },
     {
       "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
@@ -216,33 +243,6 @@
       "category": "Web3 Bug Bounty",
       "type": "blockchain",
       "summary": "Immunefi Studio shows how each program behaves, flags duplicates and known issues before you submit, and works with your agents. When Review gives a report the..."
-    },
-    {
-      "title": "Policy and Disclosure: 2026 Edition",
-      "link": "https://projectzero.google/2026/11/disclosure-policy.html",
-      "pubDate": "2026-11-13T08:00:00.000Z",
-      "source": "Project Zero",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "Since 2021, Project Zero has followed a “90 + 30” vulnerability disclosure policy, allowing vendors up to 90 days to remediate a vulnerability plus an extra 30..."
-    },
-    {
-      "title": "Crosshairs on Solana: Its Protocols Account for 29% of 2026 DeFi Hack Losses",
-      "link": "https://immunefi.com/blog/research/2026-solana-hacks/",
-      "pubDate": "2026-11-12T14:59:57.000Z",
-      "source": "Immunefi",
-      "category": "Web3 Bug Bounty",
-      "type": "blockchain",
-      "summary": "Solana protocols were hacked for at least $347M this year, the most of any single chain. Half of those affected had been live for over a year, and the pattern r..."
-    },
-    {
-      "title": "What Counts as a Whitehat",
-      "link": "https://immunefi.com/blog/expert-insights/what-counts-as-a-whitehat/",
-      "pubDate": "2026-11-11T16:25:16.000Z",
-      "source": "Immunefi",
-      "category": "Web3 Bug Bounty",
-      "type": "blockchain",
-      "summary": "The $320M Liquid Network exploit is a reminder of what makes a whitehat: rescue terms set ahead of an exploit, by the project...."
     }
   ]
 }
