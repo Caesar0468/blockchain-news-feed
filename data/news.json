@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T14:51:40.714Z",
+  "lastUpdated": "2026-12-03T19:17:42.934Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,31 +20,139 @@
   },
   "items": [
     {
-      "title": "Wall Street Is Moving Into DeFi Vaults: Nomura's Crypto Arm on Yield, Leverage & Risk",
-      "link": "https://thedefiant.io/converge/podcast/wall-street-is-moving-into-defi-vaults-nomura-s-crypto-arm-on-yield-leverage-and-risk",
-      "pubDate": "2026-12-02T14:46:06.000Z",
+      "title": "SOCRadar Ties AI-Assisted Attack to 737,793 Card Numbers",
+      "link": "https://thedefiant.io/frontier/ai/socradar-ties-ai-assisted-attack-to-737-793-card-numbers",
+      "pubDate": "2026-12-03T18:28:46.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "What happens when one of the world's oldest investment banks starts building in DeFi? In this episode of Converge by The Defiant, Chris Storaker sits down with..."
+      "summary": "Model charges averaged about $3 for the 24 security tests with recorded costs. The total cost of the theft remains unknown...."
     },
     {
-      "title": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus",
-      "link": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus",
-      "pubDate": "2026-12-02T14:44:11.000Z",
+      "title": "Google’s MedGemma 2 Adds Tool Use for Clinical Apps",
+      "link": "https://thedefiant.io/frontier/ai/google-s-medgemma-2-adds-tool-use-for-clinical-apps",
+      "pubDate": "2026-12-03T18:27:49.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits...."
+      "summary": "The open-weight release includes a version for offline use. Google says the model’s outputs aren’t meant to guide diagnosis or treatment directly...."
     },
     {
-      "title": "Fitch Expects 'A-' for CoreWeave's $4.33B Meta-Tied Loan",
-      "link": "https://thedefiant.io/frontier/markets/fitch-expects-a-for-coreweave-s-4-33b-meta-tied-loan",
-      "pubDate": "2026-12-02T14:34:05.000Z",
+      "title": "Amazon Requires Brands to Get Approval to Sell AI Toys",
+      "link": "https://thedefiant.io/frontier/ai/amazon-requires-brands-to-get-approval-to-sell-ai-toys",
+      "pubDate": "2026-12-03T18:26:15.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Georgia project would repay lenders from Meta’s payments for computing capacity, but cash flow still depends on keeping the chips running...."
+      "summary": "U.S. PIRG Education Fund and Fairplay say Amazon has pulled listings for most chatbot toys aimed at children after tests found gaps in their safeguards...."
+    },
+    {
+      "title": "Nvidia’s Huang Tells Warren He Doesn’t Recall Agency Questions",
+      "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-tells-warren-he-doesn-t-recall-agency-questions",
+      "pubDate": "2026-12-03T18:22:21.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Testifying under oath, the Nvidia CEO said he did not recall federal officials questioning him about chip smuggling and did not know whether they had questioned..."
+    },
+    {
+      "title": "Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory",
+      "link": "https://thedefiant.io/news/blockchains/sui-says-it-s-speeding-up-post-quantum-plans-after-nsa-advisory",
+      "pubDate": "2026-12-03T18:17:35.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Quantum-resistant signing is already on Sui’s test network. The foundation is targeting the first quarter of 2027 for mainnet, and users don’t need to act now...."
+    },
+    {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "pubDate": "2026-12-03T17:43:10.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code o..."
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "pubDate": "2026-12-03T17:24:41.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the..."
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "pubDate": "2026-12-03T17:04:49.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiir..."
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "pubDate": "2026-12-03T14:13:09.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) pl..."
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "pubDate": "2026-12-03T12:34:55.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits,..."
+    },
+    {
+      "title": "ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1179/",
+      "pubDate": "2026-12-03T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vuln..."
+    },
+    {
+      "title": "ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1178/",
+      "pubDate": "2026-12-03T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter compon..."
+    },
+    {
+      "title": "ZDI-26-1177: LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1177/",
+      "pubDate": "2026-12-03T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vuln..."
+    },
+    {
+      "title": "ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1176/",
+      "pubDate": "2026-12-03T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vul..."
+    },
+    {
+      "title": "ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+      "pubDate": "2026-12-03T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulne..."
     },
     {
       "title": "HyperText Mischief Language",
@@ -56,60 +164,6 @@
       "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflo..."
     },
     {
-      "title": "Alpaca Wins FINRA Approval to Hold and Clear Stock Tokens",
-      "link": "https://thedefiant.io/converge/regulation/alpaca-wins-finra-approval-to-hold-and-clear-stock-tokens",
-      "pubDate": "2026-12-02T14:26:05.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Eligible brokers could offer tokenized stocks through their existing Alpaca setup. The firm says it held more than $4 billion in shares backing stock tokens as..."
-    },
-    {
-      "title": "Polymarket Sets Dec. 14 Switch to Nex Trading Engine",
-      "link": "https://thedefiant.io/news/defi/polymarket-sets-dec-14-switch-to-nex-trading-engine",
-      "pubDate": "2026-12-02T14:17:27.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Trading on Polymarket DeFi is set to pause for two hours. In the company’s sandbox tests, slow order and cancellation requests came back much faster...."
-    },
-    {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "pubDate": "2026-12-02T13:30:23.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that co..."
-    },
-    {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "pubDate": "2026-12-02T11:30:00.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, a..."
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "pubDate": "2026-12-02T09:26:17.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming..."
-    },
-    {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "pubDate": "2026-12-02T06:22:12.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intell..."
-    },
-    {
       "title": "Answering your questions about Anthropic's lattice cryptography results",
       "link": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
       "pubDate": "2026-12-01T18:30:00.000Z",
@@ -117,60 +171,6 @@
       "category": "Security Research",
       "type": "cybersecurity",
       "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as t..."
-    },
-    {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "pubDate": "2026-12-01T16:50:26.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulner..."
-    },
-    {
-      "title": "ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
-      "pubDate": "2026-12-01T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit th..."
-    },
-    {
-      "title": "ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
-      "pubDate": "2026-12-01T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not r..."
-    },
-    {
-      "title": "ZDI-26-1165: (Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
-      "pubDate": "2026-12-01T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Microsoft Windows. An attacker must first obtain the ability to ex..."
-    },
-    {
-      "title": "ZDI-26-1164: Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
-      "pubDate": "2026-12-01T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader. User interaction is required to exploit this..."
-    },
-    {
-      "title": "ZDI-26-1163: GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
-      "pubDate": "2026-12-01T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerabili..."
     },
     {
       "title": "Glamsterdam Hoodi Testnet Reschedule",
