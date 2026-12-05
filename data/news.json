@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T12:51:01.287Z",
+  "lastUpdated": "2026-12-05T00:36:38.731Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,13 +20,58 @@
   },
   "items": [
     {
-      "title": "Oracle, Chip Stocks Fall After OpenAI Revenue Report",
-      "link": "https://thedefiant.io/frontier/markets/oracle-chip-stocks-fall-after-openai-revenue-report",
-      "pubDate": "2026-12-04T12:35:28.000Z",
+      "title": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
+      "pubDate": "2026-12-05T00:15:27.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Oracle fell 6.1% before the US open, more than Nvidia, Micron or a semiconductor benchmark. It has a deal to build data center capacity with OpenAI...."
+      "summary": "Arkham labeled the recipient of 150 BTC as a Binance deposit address. Most of the bitcoin went to a different address that Arkham does not identify...."
+    },
+    {
+      "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
+      "link": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
+      "pubDate": "2026-12-04T23:28:54.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The Apache 2.0 release scored 25 on Artificial Analysis’s Intelligence Index and averaged $0.55 per task in the firm’s benchmark...."
+    },
+    {
+      "title": "FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
+      "link": "https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9",
+      "pubDate": "2026-12-04T23:19:27.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The order’s terms are unchanged. MEXC says its services are operating normally and it will keep working with the agency with help from US counsel...."
+    },
+    {
+      "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits",
+      "pubDate": "2026-12-04T22:59:38.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Chief Science Officer Jared Kaplan welcomed work on shared development limits but warned that pretraining loss misses gains from later training...."
+    },
+    {
+      "title": "Quantinuum Files for Resale of Up to 127 Million Shares",
+      "link": "https://thedefiant.io/frontier/technology/quantinuum-files-for-resale-of-up-to-127-million-shares",
+      "pubDate": "2026-12-04T22:56:18.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Honeywell and the US Commerce Department could sell shares over time under the filing. The quantum computing company would receive none of the proceeds...."
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "pubDate": "2026-12-04T16:16:11.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks target..."
     },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -56,15 +101,6 @@
       "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the..."
     },
     {
-      "title": "Kioxia Submits Confidential Draft for US Stock Listing",
-      "link": "https://thedefiant.io/frontier/technology/kioxia-submits-confidential-draft-for-us-stock-listing",
-      "pubDate": "2026-12-04T10:01:54.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The Japanese chipmaker plans to offer depositary shares backed by its Tokyo-listed stock and use some or all of the proceeds for buybacks...."
-    },
-    {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "pubDate": "2026-12-04T09:56:39.000Z",
@@ -72,42 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common ke..."
-    },
-    {
-      "title": "Glassnode Reports Record $4B in Bitcoin Realized Losses",
-      "link": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
-      "pubDate": "2026-12-04T08:31:37.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Coins acquired in the past two years accounted for almost all of Thursday’s losses, the analytics provider said...."
-    },
-    {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "pubDate": "2026-12-04T07:26:58.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes..."
-    },
-    {
-      "title": "TensorLean Study Finds 66 Bugs in AI GPU Kernels",
-      "link": "https://thedefiant.io/frontier/ai/tensorlean-study-finds-66-bugs-in-ai-gpu-kernels",
-      "pubDate": "2026-12-04T06:51:57.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Columbia and CertiK researchers say existing tests missed defects in FlashAttention, DeepGEMM and Liger Kernel. Some can silently produce wrong results...."
-    },
-    {
-      "title": "US Bitcoin ETFs Shed $715.6 Million, Most Since May",
-      "link": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may",
-      "pubDate": "2026-12-04T06:44:02.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "BlackRock and Fidelity led the withdrawals a day after the funds broke a 10-session outflow streak...."
     },
     {
       "title": "ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability",
