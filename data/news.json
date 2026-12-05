@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:10:04.333Z",
+  "lastUpdated": "2026-12-05T23:47:43.575Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,40 +20,67 @@
   },
   "items": [
     {
-      "title": "Ether Hits Lowest Coinbase Price Since January 2023",
-      "link": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023",
-      "pubDate": "2026-12-05T13:27:56.000Z",
+      "title": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
+      "link": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
+      "pubDate": "2026-12-05T22:03:52.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Ether broke $1,300 and hit $1,242.22 on Coinbase Saturday morning. Bitcoin also fell below its Friday low on the exchange...."
+      "summary": "The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on..."
     },
     {
-      "title": "Bitcoin Falls Below $41,000 on Coinbase, Hits Lowest Since January 2024",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024",
-      "pubDate": "2026-12-05T13:23:26.000Z",
+      "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
+      "link": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
+      "pubDate": "2026-12-05T21:24:19.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Saturday’s drop undercut Friday’s $41,679 low on Coinbase. Bitstamp also recorded a trade below $41,000 in the same minute...."
+      "summary": "ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value...."
     },
     {
-      "title": "Aave V3 and V4 Saw Under $1 in New Bad Debt: Report",
-      "link": "https://thedefiant.io/news/defi/aave-v3-and-v4-saw-under-1-in-new-bad-debt-report",
-      "pubDate": "2026-12-05T12:53:51.000Z",
+      "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
+      "link": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
+      "pubDate": "2026-12-05T20:01:26.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Aave’s risk adviser found that one market maker bought the collateral from the biggest liquidations on Ethereum, and that the trades moved at the pace of its st..."
+      "summary": "CEO Matthew Prince expects Cloudflare’s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a we..."
     },
     {
-      "title": "Arkham Doubts Satoshi Moved 50 BTC Mined in 2009",
-      "link": "https://thedefiant.io/news/blockchains/arkham-doubts-satoshi-moved-50-btc-mined-in-2009",
-      "pubDate": "2026-12-05T11:29:35.000Z",
+      "title": "Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says",
+      "link": "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
+      "pubDate": "2026-12-05T19:54:52.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Arkham says 124 other early mining rewards were spent in a similar way. It called claims that its wallet labels were compromised misinformation...."
+      "summary": "The blockchain analytics firm again put Thursday’s losses at about $4 billion, bringing its two-day tally to roughly $9 billion...."
+    },
+    {
+      "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
+      "link": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
+      "pubDate": "2026-12-05T18:58:16.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Blaise Metreweli urged businesses and individuals to follow cybersecurity guidance. Her advice to ‘stock up on the basics’ came in a separate appeal for emergen..."
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "pubDate": "2026-12-05T18:12:30.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The f..."
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "pubDate": "2026-12-05T17:28:53.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the..."
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -81,33 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation..."
-    },
-    {
-      "title": "Bitcoin’s Original Block 1 Mining Reward Is Still Unspent",
-      "link": "https://thedefiant.io/news/blockchains/bitcoin-s-original-block-1-mining-reward-is-still-unspent",
-      "pubDate": "2026-12-05T10:41:16.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The 50 BTC that moved Friday came from Block 31,371, mined on Christmas Eve 2009...."
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "pubDate": "2026-12-05T05:55:22.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six..."
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "pubDate": "2026-12-05T05:51:09.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Manage..."
     },
     {
       "title": "ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability",
