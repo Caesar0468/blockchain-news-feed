@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T23:47:43.575Z",
+  "lastUpdated": "2026-12-06T05:40:54.078Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -19,6 +19,24 @@
     ]
   },
   "items": [
+    {
+      "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
+      "link": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
+      "pubDate": "2026-12-06T02:47:50.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized...."
+    },
+    {
+      "title": "OKX Plans Custody Changes After AI Cryptography Warning",
+      "link": "https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning",
+      "pubDate": "2026-12-05T23:49:13.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The exchange plans to limit how much any one wallet or key can put at risk and use addresses with unexposed public keys for deep cold storage where possible...."
+    },
     {
       "title": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
       "link": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
@@ -45,24 +63,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "CEO Matthew Prince expects Cloudflare’s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a we..."
-    },
-    {
-      "title": "Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says",
-      "link": "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
-      "pubDate": "2026-12-05T19:54:52.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The blockchain analytics firm again put Thursday’s losses at about $4 billion, bringing its two-day tally to roughly $9 billion...."
-    },
-    {
-      "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
-      "link": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
-      "pubDate": "2026-12-05T18:58:16.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Blaise Metreweli urged businesses and individuals to follow cybersecurity guidance. Her advice to ‘stock up on the basics’ came in a separate appeal for emergen..."
     },
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
