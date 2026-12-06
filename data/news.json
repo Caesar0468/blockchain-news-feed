@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T05:40:54.078Z",
+  "lastUpdated": "2026-12-06T15:10:57.451Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,58 @@
   },
   "items": [
     {
-      "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
-      "link": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
-      "pubDate": "2026-12-06T02:47:50.000Z",
+      "title": "US Sought Pause on AI Research Into Breaking Encryption: Axios",
+      "link": "https://thedefiant.io/frontier/ai/us-sought-pause-on-ai-research-into-breaking-encryption-axios",
+      "pubDate": "2026-12-06T14:31:53.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized...."
+      "summary": "The outlet also reported that the NSA sometimes slows unreleased models and that the labs had not cracked encryption...."
     },
     {
-      "title": "OKX Plans Custody Changes After AI Cryptography Warning",
-      "link": "https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning",
-      "pubDate": "2026-12-05T23:49:13.000Z",
+      "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
+      "link": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
+      "pubDate": "2026-12-06T14:22:15.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The exchange plans to limit how much any one wallet or key can put at risk and use addresses with unexposed public keys for deep cold storage where possible...."
+      "summary": "The foundation says BN254 should no longer be treated as secure against non-quantum attackers. Ethereum’s base layer and ordinary wallets are unaffected...."
     },
     {
-      "title": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
-      "link": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
-      "pubDate": "2026-12-05T22:03:52.000Z",
+      "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
+      "link": "https://thedefiant.io/news/defi/aave-usdc-borrow-rate-rises-after-350-million-exit",
+      "pubDate": "2026-12-06T14:18:20.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on..."
+      "summary": "The pool had 422 million USDC left to lend or return to depositors after the withdrawal, about 45% less than a block earlier...."
     },
     {
-      "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
-      "link": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
-      "pubDate": "2026-12-05T21:24:19.000Z",
+      "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%",
+      "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
+      "pubDate": "2026-12-06T12:52:54.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value...."
+      "summary": "Bitcoin rose 15.7% from Saturday’s $40,810.66 low on Coinbase but remained below the $47,410 level it hit Friday afternoon...."
     },
     {
-      "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
-      "link": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
-      "pubDate": "2026-12-05T20:01:26.000Z",
+      "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+      "link": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+      "pubDate": "2026-12-06T12:07:12.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "CEO Matthew Prince expects Cloudflare’s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a we..."
+      "summary": "Blockaid says the attacker took DORY from about 2,250 wallets and minted another 1 million tokens through Dory’s rewards distributor...."
+    },
+    {
+      "title": "A security warning about the BN254 curve",
+      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now b..."
     },
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -234,15 +243,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "Introduction I'm delighted to introduce Masato Kinugawa as a guest web security researcher on the PortSwigger research channel. Masato is a well known web secur..."
-    },
-    {
-      "title": "Immunefi Studio: The All-in-One Research Suite for the AI era",
-      "link": "https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/",
-      "pubDate": "2026-11-18T12:55:16.000Z",
-      "source": "Immunefi",
-      "category": "Web3 Bug Bounty",
-      "type": "blockchain",
-      "summary": "Immunefi Studio shows how each program behaves, flags duplicates and known issues before you submit, and works with your agents. When Review gives a report the..."
     }
   ]
 }
