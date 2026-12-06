@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:10:57.451Z",
+  "lastUpdated": "2026-12-06T23:53:07.131Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "US Sought Pause on AI Research Into Breaking Encryption: Axios",
-      "link": "https://thedefiant.io/frontier/ai/us-sought-pause-on-ai-research-into-breaking-encryption-axios",
-      "pubDate": "2026-12-06T14:31:53.000Z",
+      "title": "US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
+      "link": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
+      "pubDate": "2026-12-06T23:27:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The outlet also reported that the NSA sometimes slows unreleased models and that the labs had not cracked encryption...."
+      "summary": "BlackRock’s ETHA accounted for about 79% of the net withdrawals. Ether fell to $1,242 on Coinbase on Saturday before rebounding...."
     },
     {
-      "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
-      "link": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
-      "pubDate": "2026-12-06T14:22:15.000Z",
+      "title": "Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
+      "link": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit",
+      "pubDate": "2026-12-06T21:29:09.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The foundation says BN254 should no longer be treated as secure against non-quantum attackers. Ethereum’s base layer and ordinary wallets are unaffected...."
+      "summary": "The trading platform said the attack affected two market makers but did not expose user wallets or token approvals...."
     },
     {
-      "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
-      "link": "https://thedefiant.io/news/defi/aave-usdc-borrow-rate-rises-after-350-million-exit",
-      "pubDate": "2026-12-06T14:18:20.000Z",
+      "title": "Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
+      "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days",
+      "pubDate": "2026-12-06T21:06:04.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The pool had 422 million USDC left to lend or return to depositors after the withdrawal, about 45% less than a block earlier...."
+      "summary": "Ether fell 23% over the same stretch. OpenAI and Anthropic said their cryptography findings pose no immediate threat to the public but did not name the affected..."
     },
     {
-      "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%",
-      "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
-      "pubDate": "2026-12-06T12:52:54.000Z",
+      "title": "Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+      "link": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing",
+      "pubDate": "2026-12-06T20:09:24.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Bitcoin rose 15.7% from Saturday’s $40,810.66 low on Coinbase but remained below the $47,410 level it hit Friday afternoon...."
+      "summary": "The testnet build supports protocol version 145. New controls for regulated coins and stricter signature checks for one public-key format are slated for version..."
     },
     {
-      "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
-      "link": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
-      "pubDate": "2026-12-06T12:07:12.000Z",
+      "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning",
+      "link": "https://thedefiant.io/news/security/ledger-cto-challenges-ethereum-s-bn254-security-warning",
+      "pubDate": "2026-12-06T18:18:34.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Blockaid says the attacker took DORY from about 2,250 wallets and minted another 1 million tokens through Dory’s rewards distributor...."
+      "summary": "Charles Guillemet questioned whether a 78-bit estimate reflects the memory an attack would need. The Ethereum Foundation advised Tornado Cash users to withdraw..."
     },
     {
       "title": "A security warning about the BN254 curve",
