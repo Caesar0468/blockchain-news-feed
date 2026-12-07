@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T23:53:07.131Z",
+  "lastUpdated": "2026-12-07T06:01:38.370Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
-      "link": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
-      "pubDate": "2026-12-06T23:27:25.000Z",
+      "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
+      "link": "https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins",
+      "pubDate": "2026-12-07T04:17:28.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "BlackRock’s ETHA accounted for about 79% of the net withdrawals. Ether fell to $1,242 on Coinbase on Saturday before rebounding...."
+      "summary": "The Anthropic CEO opposed a unilateral halt and said slowing AI development worldwide was more realistic than securing a lasting pause...."
     },
     {
-      "title": "Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
-      "link": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit",
-      "pubDate": "2026-12-06T21:29:09.000Z",
+      "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
+      "link": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
+      "pubDate": "2026-12-07T02:17:59.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The trading platform said the attack affected two market makers but did not expose user wallets or token approvals...."
+      "summary": "The Ethereum Foundation already backs a 2027 quantum-resistance goal, but neither that goal nor Buterin’s remarks set a date for a network upgrade...."
     },
     {
-      "title": "Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
-      "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days",
-      "pubDate": "2026-12-06T21:06:04.000Z",
+      "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review",
+      "link": "https://thedefiant.io/frontier/markets/taiwan-stocks-fall-5-early-after-nvidia-discloses-shipment-review",
+      "pubDate": "2026-12-07T01:51:58.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Ether fell 23% over the same stretch. OpenAI and Anthropic said their cryptography findings pose no immediate threat to the public but did not name the affected..."
+      "summary": "TSMC and Foxconn fell more than 4% in early trading. The US export compliance review was one of several matters Nvidia cited in its late-filing notice...."
     },
     {
-      "title": "Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
-      "link": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing",
-      "pubDate": "2026-12-06T20:09:24.000Z",
+      "title": "Kairos Traces 9.7% of Reactivated BTC to Exchanges",
+      "link": "https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges",
+      "pubDate": "2026-12-07T00:54:48.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The testnet build supports protocol version 145. New controls for regulated coins and stricter signature checks for one public-key format are slated for version..."
+      "summary": "The research firm tracked about $2 billion in bitcoin that had gone unspent for at least seven years. Roughly 88% remained in unlabeled wallets...."
     },
     {
-      "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning",
-      "link": "https://thedefiant.io/news/security/ledger-cto-challenges-ethereum-s-bn254-security-warning",
-      "pubDate": "2026-12-06T18:18:34.000Z",
+      "title": "DOJ Probes Alice Huang Over Foreign Agent Laws: CBS",
+      "link": "https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs",
+      "pubDate": "2026-12-07T00:52:52.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Charles Guillemet questioned whether a 78-bit estimate reflects the memory an attack would need. The Ethereum Foundation advised Tornado Cash users to withdraw..."
+      "summary": "The reported FBI inquiry is separate from the Megaspeed chip export investigation. No charges against Alice Huang have been reported...."
     },
     {
       "title": "A security warning about the BN254 curve",
