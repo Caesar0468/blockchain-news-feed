@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T01:11:53.598Z",
+  "lastUpdated": "2026-12-08T17:37:13.838Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,85 +20,121 @@
   },
   "items": [
     {
-      "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs",
-      "pubDate": "2026-12-08T00:26:43.000Z",
+      "title": "Google Launches Nano Banana 3 With Editable Layers",
+      "link": "https://thedefiant.io/frontier/ai/google-launches-nano-banana-3-with-editable-layers",
+      "pubDate": "2026-12-08T17:16:53.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Levent Alpöge says he and a colleague used Claude to tackle the abc conjecture and other problems. AlphaXiv says the linked files contain theorem statements, no..."
+      "summary": "A standard 1K image costs about $0.034 via the Gemini for business API, matching Nano Banana 2.1. Google Cloud bills each layer in a layered output as a separat..."
     },
     {
-      "title": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
-      "link": "https://thedefiant.io/news/blockchains/zcash-labs-expects-public-test-of-post-quantum-addresses",
-      "pubDate": "2026-12-08T00:02:14.000Z",
+      "title": "Trading.com Introduces a Redefined Financial Experience",
+      "link": "https://thedefiant.io/news/tradfi-and-fintech/trading-com-introduces-redefined-financial-experience",
+      "pubDate": "2026-12-08T17:10:00.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The test would let wallet developers try a new way to authorize public ZEC payments. Tyler Winklevoss predicts the new transparent addresses will go live on mai..."
+      "summary": "Trading.com is refreshing its positioning across Europe and the UK, adding extended-hours trading, fractional shares, more stocks and ETFs, Gold 24/7 CFDs and d..."
     },
     {
-      "title": "AI Found an Elliptic-Curve Weakness, NYT Reports",
-      "link": "https://thedefiant.io/frontier/ai/ai-found-an-elliptic-curve-weakness-nyt-reports",
-      "pubDate": "2026-12-07T23:55:38.000Z",
+      "title": "Bitcoin Closes Below Average Cost for First Time Since 2023",
+      "link": "https://thedefiant.io/news/markets/bitcoin-closes-below-average-cost-for-first-time-since-2023",
+      "pubDate": "2026-12-08T16:56:26.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Anthropic made the discovery in October and OpenAI largely replicated it in November, the Times reported. The labs say their findings pose no immediate threat t..."
+      "summary": "Glassnode tallied a record $16.4 billion in seven-day realized losses, but the hit was less than half as large as in June 2022 relative to bitcoin’s aggregate c..."
     },
     {
-      "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design",
-      "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
-      "pubDate": "2026-12-07T23:21:19.000Z",
+      "title": "NSA Pushes Back on Reports It Is Slowing AI Development",
+      "link": "https://thedefiant.io/frontier/ai/nsa-pushes-back-on-reports-it-is-slowing-ai-development",
+      "pubDate": "2026-12-08T16:42:44.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The design pairs a hash-based fallback with an optional elliptic-curve spending path. The January target is for drafts, not activation...."
+      "summary": "The agency says it is helping labs fend off foreign intelligence threats. The excerpt Axios published did not address a reported request to pause encryption-rel..."
     },
     {
-      "title": "Trump Media Shares Set Closing Low After Margin Call Report",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-shares-set-closing-low-after-margin-call-report",
-      "pubDate": "2026-12-07T22:42:47.000Z",
+      "title": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade",
+      "link": "https://thedefiant.io/news/security/ethereum-foundation-pushes-for-q1-2027-hegot-upgrade",
+      "pubDate": "2026-12-08T16:26:40.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Truth Social owner’s stock fell much more than bitcoin. It borrowed $450 million against the cryptocurrency last week to help pay off convertible debt...."
+      "summary": "Hegotá would give users a way to adopt quantum-resistant signatures. A plan to secure validator signatures in the same quarter is still being worked out...."
     },
     {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "pubDate": "2026-12-07T17:50:04.000Z",
+      "title": "Racing past HTTPS-First",
+      "link": "https://portswigger.net/research/racing-past-https-first",
+      "pubDate": "2026-12-08T14:28:00.000Z",
+      "source": "PortSwigger Research",
+      "category": "Web Security",
+      "type": "cybersecurity",
+      "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a..."
+    },
+    {
+      "title": "A patching playbook built from 500+ merged fixes",
+      "link": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "pubDate": "2026-12-08T12:00:00.000Z",
+      "source": "Trail of Bits",
+      "category": "Security Research",
+      "type": "cybersecurity",
+      "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test..."
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "pubDate": "2026-12-08T11:39:46.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster..."
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across c..."
     },
     {
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "pubDate": "2026-12-07T16:12:42.000Z",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "pubDate": "2026-12-08T11:20:18.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar websit..."
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connectio..."
     },
     {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "pubDate": "2026-12-07T13:44:30.000Z",
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "pubDate": "2026-12-08T10:49:13.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those de..."
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library...."
     },
     {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "pubDate": "2026-12-07T12:56:26.000Z",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "pubDate": "2026-12-08T08:48:17.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to e..."
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move..."
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "pubDate": "2026-12-08T07:44:42.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam..."
+    },
+    {
+      "title": "PQAI #2: Cryptographic War Mode",
+      "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security (PQ..."
     },
     {
       "title": "Quantum rumors, AI disclosures and the vulnerabilities we are seeing today",
@@ -108,15 +144,6 @@
       "category": "Web3 Bug Bounty",
       "type": "blockchain",
       "summary": "AI companies found weaknesses in today's cryptography, and the NSA, big tech and Ethereum reacted the same day. What we know so far, and what I see at Immunefi...."
-    },
-    {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "pubDate": "2026-12-07T11:39:40.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the fo..."
     },
     {
       "title": "ZDI-26-1208: MLflow  PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability",
@@ -216,33 +243,6 @@
       "category": "Protocol Development",
       "type": "blockchain",
       "summary": "Thousands of builders at a global gathering of Ethereum communities and allies building open, secure and verifiable technology. From November 3–6, the Ethereum..."
-    },
-    {
-      "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
-      "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
-      "pubDate": "2026-11-24T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "category": "Protocol Development",
-      "type": "blockchain",
-      "summary": "*This decision is the product of a multi-year effort, with many researchers and engineers inside and outside the EF contributing the ideas, proving breakthrough..."
-    },
-    {
-      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-      "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-      "pubDate": "2026-11-23T08:00:00.000Z",
-      "source": "Project Zero",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on th..."
-    },
-    {
-      "title": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world",
-      "link": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
-      "pubDate": "2026-11-23T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "category": "Protocol Development",
-      "type": "blockchain",
-      "summary": "Coming away from Devcon in Mumbai, one thing was clear across client teams, researchers, and the wider Ethereum community: people are ready to take on Ethereum'..."
     }
   ]
 }
