@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:37:13.838Z",
+  "lastUpdated": "2026-12-09T03:10:49.582Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,58 @@
   },
   "items": [
     {
-      "title": "Google Launches Nano Banana 3 With Editable Layers",
-      "link": "https://thedefiant.io/frontier/ai/google-launches-nano-banana-3-with-editable-layers",
-      "pubDate": "2026-12-08T17:16:53.000Z",
+      "title": "Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test",
+      "link": "https://thedefiant.io/frontier/ai/nvidia-s-rubin-delivers-up-to-5x-the-tokens-per-dollar-in-kimi-test",
+      "pubDate": "2026-12-09T01:59:02.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "A standard 1K image costs about $0.034 via the Gemini for business API, matching Nano Banana 2.1. Google Cloud bills each layer in a layered output as a separat..."
+      "summary": "SemiAnalysis found the edge narrowed to about 2x at a higher per-user token-rate target. The coding test uses modeled ownership costs for large cloud operators...."
     },
     {
-      "title": "Trading.com Introduces a Redefined Financial Experience",
-      "link": "https://thedefiant.io/news/tradfi-and-fintech/trading-com-introduces-redefined-financial-experience",
-      "pubDate": "2026-12-08T17:10:00.000Z",
+      "title": "Kamino Cofounder Reports $13.3M Commodity Vault Queue",
+      "link": "https://thedefiant.io/news/defi/kamino-cofounder-reports-13-3m-commodity-vault-queue",
+      "pubDate": "2026-12-09T01:29:06.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Trading.com is refreshing its positioning across Europe and the UK, adding extended-hours trading, fractional shares, more stocks and ETFs, Gold 24/7 CFDs and d..."
+      "summary": "Kamino’s cofounder said the oldest open request was nearly 18 days old and an expected $1 million interest payment would go to the front of the line...."
     },
     {
-      "title": "Bitcoin Closes Below Average Cost for First Time Since 2023",
-      "link": "https://thedefiant.io/news/markets/bitcoin-closes-below-average-cost-for-first-time-since-2023",
-      "pubDate": "2026-12-08T16:56:26.000Z",
+      "title": "Marvell CEO Defends Lumentum Deal as Shares Lag Chip ETF",
+      "link": "https://thedefiant.io/frontier/markets/marvell-ceo-defends-lumentum-deal-as-shares-lag-chip-etf",
+      "pubDate": "2026-12-09T00:58:34.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Glassnode tallied a record $16.4 billion in seven-day realized losses, but the hit was less than half as large as in June 2022 relative to bitcoin’s aggregate c..."
+      "summary": "Marvell fell 25.3% from the last close before the November announcement through Dec. 8, versus 16.7% for a semiconductor ETF. The decline also cut the value of..."
     },
     {
-      "title": "NSA Pushes Back on Reports It Is Slowing AI Development",
-      "link": "https://thedefiant.io/frontier/ai/nsa-pushes-back-on-reports-it-is-slowing-ai-development",
-      "pubDate": "2026-12-08T16:42:44.000Z",
+      "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
+      "link": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports",
+      "pubDate": "2026-12-09T00:23:08.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The agency says it is helping labs fend off foreign intelligence threats. The excerpt Axios published did not address a reported request to pause encryption-rel..."
+      "summary": "The Washington Post cited one current and two former US officials who said the sharing was meant to help American AI companies stay ahead of China...."
     },
     {
-      "title": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade",
-      "link": "https://thedefiant.io/news/security/ethereum-foundation-pushes-for-q1-2027-hegot-upgrade",
-      "pubDate": "2026-12-08T16:26:40.000Z",
+      "title": "Nvidia’s Teter and Huang Differ on Export Control Roles",
+      "link": "https://thedefiant.io/frontier/ai/nvidia-s-teter-and-huang-differ-on-export-control-roles",
+      "pubDate": "2026-12-08T23:49:32.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Hegotá would give users a way to adopt quantum-resistant signatures. A plan to secure validator signatures in the same quarter is still being worked out...."
+      "summary": "Tim Teter told House investigators he was unaware of Nvidia conducting post-shipment checks on H200 chips sent to China. He also described what prompted the Meg..."
+    },
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "pubDate": "2026-12-08T16:41:03.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a..."
     },
     {
       "title": "Racing past HTTPS-First",
@@ -72,6 +81,24 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a..."
+    },
+    {
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "pubDate": "2026-12-08T13:31:48.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurit..."
+    },
+    {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "pubDate": "2026-12-08T12:50:20.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates..."
     },
     {
       "title": "A patching playbook built from 500+ merged fixes",
@@ -101,31 +128,49 @@
       "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connectio..."
     },
     {
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "pubDate": "2026-12-08T10:49:13.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
+      "title": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+      "pubDate": "2026-12-08T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
       "type": "cybersecurity",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library...."
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exp..."
     },
     {
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "pubDate": "2026-12-08T08:48:17.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
+      "title": "ZDI-26-1221: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+      "pubDate": "2026-12-08T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
       "type": "cybersecurity",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move..."
+      "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit th..."
     },
     {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "pubDate": "2026-12-08T07:44:42.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
+      "title": "ZDI-26-1220: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/",
+      "pubDate": "2026-12-08T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
       "type": "cybersecurity",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam..."
+      "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit th..."
+    },
+    {
+      "title": "ZDI-26-1219: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
+      "pubDate": "2026-12-08T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is req..."
+    },
+    {
+      "title": "ZDI-26-1218: (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
+      "pubDate": "2026-12-08T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to expl..."
     },
     {
       "title": "PQAI #2: Cryptographic War Mode",
@@ -144,51 +189,6 @@
       "category": "Web3 Bug Bounty",
       "type": "blockchain",
       "summary": "AI companies found weaknesses in today's cryptography, and the NSA, big tech and Ethereum reacted the same day. What we know so far, and what I see at Immunefi...."
-    },
-    {
-      "title": "ZDI-26-1208: MLflow  PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1208/",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerabi..."
-    },
-    {
-      "title": "ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1207/",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerabi..."
-    },
-    {
-      "title": "ZDI-26-1206: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1206/",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerabi..."
-    },
-    {
-      "title": "ZDI-26-1205: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1205/",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerabi..."
-    },
-    {
-      "title": "ZDI-26-1204: MLflow Spark  _load_spark_connect_model Code Injection Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1204/",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerabi..."
     },
     {
       "title": "A security warning about the BN254 curve",
