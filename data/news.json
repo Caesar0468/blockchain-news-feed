@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T03:10:49.582Z",
+  "lastUpdated": "2026-12-09T19:54:52.054Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,58 +20,94 @@
   },
   "items": [
     {
-      "title": "Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test",
-      "link": "https://thedefiant.io/frontier/ai/nvidia-s-rubin-delivers-up-to-5x-the-tokens-per-dollar-in-kimi-test",
-      "pubDate": "2026-12-09T01:59:02.000Z",
+      "title": "Warsh Says ‘Super Intelligence’ Is Shaping the US Economy",
+      "link": "https://thedefiant.io/frontier/ai/warsh-says-super-intelligence-is-shaping-the-us-economy",
+      "pubDate": "2026-12-09T19:48:46.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "SemiAnalysis found the edge narrowed to about 2x at a higher per-user token-rate target. The coding test uses modeled ownership costs for large cloud operators...."
+      "summary": "The Fed chair discussed advanced AI in his assessment of economic growth. The central bank raised its benchmark rate by a quarter point, citing elevated inflati..."
     },
     {
-      "title": "Kamino Cofounder Reports $13.3M Commodity Vault Queue",
-      "link": "https://thedefiant.io/news/defi/kamino-cofounder-reports-13-3m-commodity-vault-queue",
-      "pubDate": "2026-12-09T01:29:06.000Z",
+      "title": "Tether Says USDT Reserve Cushion Is Above $6 Billion",
+      "link": "https://thedefiant.io/news/tokens/tether-says-usdt-reserve-cushion-is-above-6-billion",
+      "pubDate": "2026-12-09T19:27:18.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Kamino’s cofounder said the oldest open request was nearly 18 days old and an expected $1 million interest payment would go to the front of the line...."
+      "summary": "The stablecoin issuer says USDT remains fully backed. Its September attestation showed $191.45 billion in reserve assets...."
     },
     {
-      "title": "Marvell CEO Defends Lumentum Deal as Shares Lag Chip ETF",
-      "link": "https://thedefiant.io/frontier/markets/marvell-ceo-defends-lumentum-deal-as-shares-lag-chip-etf",
-      "pubDate": "2026-12-09T00:58:34.000Z",
+      "title": "Binance Says AI Stock Perps Topped BTC Perp on Nov. 11",
+      "link": "https://thedefiant.io/converge/markets/binance-says-ai-stock-perps-topped-btc-perp-on-nov-11",
+      "pubDate": "2026-12-09T19:11:27.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Marvell fell 25.3% from the last close before the November announcement through Dec. 8, versus 16.7% for a semiconductor ETF. The decline also cut the value of..."
+      "summary": "The 14 equity contracts traded $224 billion in November, 2.4 times their October volume, according to Binance Research...."
     },
     {
-      "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
-      "link": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports",
-      "pubDate": "2026-12-09T00:23:08.000Z",
+      "title": "Nscale and Anyscale Swap Buyout for AI Partnership",
+      "link": "https://thedefiant.io/frontier/ai/nscale-and-anyscale-swap-buyout-for-ai-partnership",
+      "pubDate": "2026-12-09T19:10:53.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Washington Post cited one current and two former US officials who said the sharing was meant to help American AI companies stay ahead of China...."
+      "summary": "Anyscale will stay independent and plans to bundle GPUs with its software. The two companies plan to launch an inference service through OpenRouter...."
     },
     {
-      "title": "Nvidia’s Teter and Huang Differ on Export Control Roles",
-      "link": "https://thedefiant.io/frontier/ai/nvidia-s-teter-and-huang-differ-on-export-control-roles",
-      "pubDate": "2026-12-08T23:49:32.000Z",
+      "title": "Aave Labs Proposes USAT for Up to 80% of App Vault",
+      "link": "https://thedefiant.io/news/defi/aave-labs-proposes-usat-for-up-to-80-of-app-vault",
+      "pubDate": "2026-12-09T19:01:30.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Tim Teter told House investigators he was unaware of Nvidia conducting post-shipment checks on H200 chips sent to China. He also described what prompted the Meg..."
+      "summary": "The proposal would route consumer savings into Aave V4 lending on Avalanche while keeping Arbitrum as the network that supports withdrawals...."
     },
     {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "pubDate": "2026-12-08T16:41:03.000Z",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "pubDate": "2026-12-09T17:28:54.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a..."
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central..."
+    },
+    {
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "pubDate": "2026-12-09T14:54:01.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the l..."
+    },
+    {
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "pubDate": "2026-12-09T14:27:04.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Roc..."
+    },
+    {
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "pubDate": "2026-12-09T12:40:00.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root..."
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "pubDate": "2026-12-09T11:30:00.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a..."
     },
     {
       "title": "Racing past HTTPS-First",
@@ -83,24 +119,6 @@
       "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a..."
     },
     {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "pubDate": "2026-12-08T13:31:48.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurit..."
-    },
-    {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "pubDate": "2026-12-08T12:50:20.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates..."
-    },
-    {
       "title": "A patching playbook built from 500+ merged fixes",
       "link": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
       "pubDate": "2026-12-08T12:00:00.000Z",
@@ -108,24 +126,6 @@
       "category": "Security Research",
       "type": "cybersecurity",
       "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test..."
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "pubDate": "2026-12-08T11:39:46.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across c..."
-    },
-    {
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "pubDate": "2026-12-08T11:20:18.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connectio..."
     },
     {
       "title": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
