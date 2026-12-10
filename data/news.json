@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:54:52.054Z",
+  "lastUpdated": "2026-12-10T12:50:39.834Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,94 +20,157 @@
   },
   "items": [
     {
-      "title": "Warsh Says ‘Super Intelligence’ Is Shaping the US Economy",
-      "link": "https://thedefiant.io/frontier/ai/warsh-says-super-intelligence-is-shaping-the-us-economy",
-      "pubDate": "2026-12-09T19:48:46.000Z",
+      "title": "Ciena Sets 2027 Revenue Outlook as Optical Sales Rise",
+      "link": "https://thedefiant.io/frontier/infrastructure/ciena-sets-2027-revenue-outlook-as-optical-sales-rise",
+      "pubDate": "2026-12-10T12:35:51.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Fed chair discussed advanced AI in his assessment of economic growth. The central bank raised its benchmark rate by a quarter point, citing elevated inflati..."
+      "summary": "Fiscal fourth-quarter revenue rose 33%, and the networking equipment maker’s board authorized up to $5 billion in share buybacks...."
     },
     {
-      "title": "Tether Says USDT Reserve Cushion Is Above $6 Billion",
-      "link": "https://thedefiant.io/news/tokens/tether-says-usdt-reserve-cushion-is-above-6-billion",
-      "pubDate": "2026-12-09T19:27:18.000Z",
+      "title": "Researchers Urge Users to Replace Unpatched orjson",
+      "link": "https://thedefiant.io/frontier/technology/researchers-urge-users-to-replace-unpatched-orjson",
+      "pubDate": "2026-12-10T12:23:24.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The stablecoin issuer says USDT remains fully backed. Its September attestation showed $191.45 billion in reserve assets...."
+      "summary": "Trail of Bits and OpenAI say both teams demonstrated code execution in tests. The latest orjson release, 3.13.0, is affected...."
     },
     {
-      "title": "Binance Says AI Stock Perps Topped BTC Perp on Nov. 11",
-      "link": "https://thedefiant.io/converge/markets/binance-says-ai-stock-perps-topped-btc-perp-on-nov-11",
-      "pubDate": "2026-12-09T19:11:27.000Z",
+      "title": "UK Sets Out Voluntary Safety Practices for Frontier AI",
+      "link": "https://thedefiant.io/frontier/ai/uk-sets-out-voluntary-safety-practices-for-frontier-ai",
+      "pubDate": "2026-12-10T12:16:07.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The 14 equity contracts traded $224 billion in November, 2.4 times their October volume, according to Binance Research...."
+      "summary": "The AI Security Institute wants labs to measure how much research AI does and give their home governments a confidential update at least every two weeks...."
     },
     {
-      "title": "Nscale and Anyscale Swap Buyout for AI Partnership",
-      "link": "https://thedefiant.io/frontier/ai/nscale-and-anyscale-swap-buyout-for-ai-partnership",
-      "pubDate": "2026-12-09T19:10:53.000Z",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "pubDate": "2026-12-10T12:00:00.000Z",
+      "source": "Trail of Bits",
+      "category": "Security Research",
+      "type": "cybersecurity",
+      "summary": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attack..."
+    },
+    {
+      "title": "EU Weighs Human Final Say on Algorithm-Assisted Firings",
+      "link": "https://thedefiant.io/frontier/regulation/eu-weighs-human-final-say-on-algorithm-assisted-firings",
+      "pubDate": "2026-12-10T11:54:40.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Anyscale will stay independent and plans to bundle GPUs with its software. The two companies plan to launch an inference service through OpenRouter...."
+      "summary": "The European Commission floated the safeguard in July and penciled in Dec. 15 to present its Quality Jobs Act. It has not formally proposed the firing rule...."
     },
     {
-      "title": "Aave Labs Proposes USAT for Up to 80% of App Vault",
-      "link": "https://thedefiant.io/news/defi/aave-labs-proposes-usat-for-up-to-80-of-app-vault",
-      "pubDate": "2026-12-09T19:01:30.000Z",
+      "title": "IBC Eureka Bridge Paused After Ethereum Security Warning",
+      "link": "https://thedefiant.io/news/security/ibc-eureka-bridge-paused-after-ethereum-security-warning",
+      "pubDate": "2026-12-10T11:26:01.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The proposal would route consumer savings into Aave V4 lending on Avalanche while keeping Arbitrum as the network that supports withdrawals...."
+      "summary": "The halt covers the app, API and bridge contracts. Cosmos Hub says funds are safe and expects transfers to resume within about a month...."
     },
     {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "pubDate": "2026-12-09T17:28:54.000Z",
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "pubDate": "2026-12-10T11:19:29.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central..."
+      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be a..."
     },
     {
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "pubDate": "2026-12-09T14:54:01.000Z",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "pubDate": "2026-12-10T10:45:54.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the l..."
+      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial..."
     },
     {
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "pubDate": "2026-12-09T14:27:04.000Z",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "pubDate": "2026-12-10T07:27:01.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Roc..."
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially..."
     },
     {
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "pubDate": "2026-12-09T12:40:00.000Z",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "pubDate": "2026-12-10T06:41:22.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root..."
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previ..."
     },
     {
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "pubDate": "2026-12-09T11:30:00.000Z",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "pubDate": "2026-12-10T06:25:53.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a..."
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednes..."
+    },
+    {
+      "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+      "pubDate": "2026-12-10T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this..."
+    },
+    {
+      "title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+      "pubDate": "2026-12-10T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to explo..."
+    },
+    {
+      "title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+      "pubDate": "2026-12-10T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to explo..."
+    },
+    {
+      "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+      "pubDate": "2026-12-10T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to explo..."
+    },
+    {
+      "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+      "pubDate": "2026-12-10T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required..."
+    },
+    {
+      "title": "Introducing the Ethereum Kernel",
+      "link": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "Ethereum runs on work most people never see: client software updated for every upgrade, testing that keeps hard forks smooth, and security bugs handled discreet..."
     },
     {
       "title": "Racing past HTTPS-First",
@@ -126,51 +189,6 @@
       "category": "Security Research",
       "type": "cybersecurity",
       "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test..."
-    },
-    {
-      "title": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
-      "pubDate": "2026-12-08T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exp..."
-    },
-    {
-      "title": "ZDI-26-1221: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
-      "pubDate": "2026-12-08T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit th..."
-    },
-    {
-      "title": "ZDI-26-1220: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/",
-      "pubDate": "2026-12-08T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit th..."
-    },
-    {
-      "title": "ZDI-26-1219: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
-      "pubDate": "2026-12-08T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is req..."
-    },
-    {
-      "title": "ZDI-26-1218: (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
-      "pubDate": "2026-12-08T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to expl..."
     },
     {
       "title": "PQAI #2: Cryptographic War Mode",
@@ -225,24 +243,6 @@
       "category": "Protocol Development",
       "type": "blockchain",
       "summary": "Following its activation on Sepolia on October 6, the Glamsterdam network upgrade is now scheduled for the Hoodi testnet. Glamsterdam advances Ethereum's L1 sca..."
-    },
-    {
-      "title": "The bug bounty website that tried to hack me",
-      "link": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
-      "pubDate": "2026-11-30T15:41:06.000Z",
-      "source": "PortSwigger Research",
-      "category": "Web Security",
-      "type": "cybersecurity",
-      "summary": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried t..."
-    },
-    {
-      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
-      "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
-      "pubDate": "2026-11-25T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "category": "Protocol Development",
-      "type": "blockchain",
-      "summary": "Thousands of builders at a global gathering of Ethereum communities and allies building open, secure and verifiable technology. From November 3–6, the Ethereum..."
     }
   ]
 }
