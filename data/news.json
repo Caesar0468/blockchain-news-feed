@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T08:50:53.183Z",
+  "lastUpdated": "2026-12-12T05:01:43.688Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -29,85 +29,103 @@
       "summary": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents...."
     },
     {
-      "title": "Aster Sets 1% Daily Fee on Remaining ALP Holdings",
-      "link": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
-      "pubDate": "2026-12-11T08:37:17.000Z",
+      "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
+      "pubDate": "2026-12-12T02:50:49.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Aster has already stopped minting its liquidity pool token. Holders can still redeem it after the fee starts, but waiting will cost them...."
+      "summary": "The memorandum also covers tokenizing Cboe-listed stocks and ETFs for eligible investors abroad. The firms announced no launch date...."
     },
     {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "pubDate": "2026-12-11T08:13:21.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July...."
-    },
-    {
-      "title": "Ethereum Developers Cut Hegotá Scope for Quantum Defense",
-      "link": "https://thedefiant.io/news/infrastructure/ethereum-developers-cut-hegot-scope-for-quantum-defense",
-      "pubDate": "2026-12-11T07:27:06.000Z",
+      "title": "Ex-Supermicro Sales Director Sues Over China Chip Warning",
+      "link": "https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning",
+      "pubDate": "2026-12-12T02:50:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Core developers dropped the anti-censorship feature FOCIL from Hegotá on Dec. 10 and kept two designs for quantum-resistant validator votes open for a later upg..."
+      "summary": "Joshua Brown says he was fired about a month after flagging a possible export violation. Supermicro and CEO Charles Liang deny the firing was unlawful and have..."
     },
     {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "pubDate": "2026-12-11T07:19:57.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the Universit..."
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "pubDate": "2026-12-11T07:06:30.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products...."
-    },
-    {
-      "title": "Zcash Tests Quantum-Resistant Signatures With NU8",
-      "link": "https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8",
-      "pubDate": "2026-12-11T06:39:59.000Z",
+      "title": "Hawley Proposes One-Year Pause on AI Data Center Builds",
+      "link": "https://thedefiant.io/frontier/regulation/hawley-proposes-one-year-pause-on-ai-data-center-builds",
+      "pubDate": "2026-12-12T02:49:58.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The upgrade is live on Zcash’s official testnet. It adds an opt-in way to protect transparent ZEC, but the deployment draft still lists no mainnet activation he..."
+      "summary": "The bill, now before a Senate committee, would also cover upgrades. Work could proceed only if projects meet conditions including protections against higher hou..."
     },
     {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "pubDate": "2026-12-11T06:35:13.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention compa..."
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "pubDate": "2026-12-11T05:03:54.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the..."
-    },
-    {
-      "title": "Washington Judge Rules for Coinbase in Staking Case",
-      "link": "https://thedefiant.io/news/regulation/washington-judge-rules-for-coinbase-in-staking-case",
-      "pubDate": "2026-12-11T03:15:42.000Z",
+      "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
+      "link": "https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor",
+      "pubDate": "2026-12-12T02:49:35.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The judge found that Coinbase’s staking service was not a security under state law, but either side can ask Washington’s financial regulator to review the rulin..."
+      "summary": "The GENIUS Act rule takes effect Jan. 18, 2027, and sets out how eligible state banks and savings associations can apply to issue payment stablecoins through su..."
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "pubDate": "2026-12-11T16:41:37.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode lo..."
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "pubDate": "2026-12-11T13:37:18.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence..."
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "pubDate": "2026-12-11T12:40:00.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent..."
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "pubDate": "2026-12-11T12:00:03.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300..."
+    },
+    {
+      "title": "DOM Invader v3",
+      "link": "https://portswigger.net/research/dom-invader-v3",
+      "pubDate": "2026-12-11T11:02:56.000Z",
+      "source": "PortSwigger Research",
+      "category": "Web Security",
+      "type": "cybersecurity",
+      "summary": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place..."
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "pubDate": "2026-12-11T09:19:37.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (former..."
+    },
+    {
+      "title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+      "pubDate": "2026-12-11T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerabil..."
     },
     {
       "title": "Unpatched critical vulnerabilities in orjson",
@@ -162,15 +180,6 @@
       "category": "Vulnerability Research",
       "type": "cybersecurity",
       "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability..."
-    },
-    {
-      "title": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
-      "pubDate": "2026-12-10T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the abili..."
     },
     {
       "title": "Introducing the Ethereum Kernel",
@@ -234,15 +243,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflo..."
-    },
-    {
-      "title": "Answering your questions about Anthropic's lattice cryptography results",
-      "link": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
-      "pubDate": "2026-12-01T18:30:00.000Z",
-      "source": "Trail of Bits",
-      "category": "Security Research",
-      "type": "cybersecurity",
-      "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as t..."
     }
   ]
 }
