@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:01:43.688Z",
+  "lastUpdated": "2026-12-12T21:30:17.726Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -29,40 +29,85 @@
       "summary": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents...."
     },
     {
-      "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
-      "pubDate": "2026-12-12T02:50:49.000Z",
+      "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
+      "link": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
+      "pubDate": "2026-12-12T20:49:00.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The memorandum also covers tokenizing Cboe-listed stocks and ETFs for eligible investors abroad. The firms announced no launch date...."
+      "summary": "The retarget slightly more than erased the Nov. 27 increase. At unchanged bitcoin prices and rewards per block, it lifts expected mining revenue per unit of com..."
     },
     {
-      "title": "Ex-Supermicro Sales Director Sues Over China Chip Warning",
-      "link": "https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning",
-      "pubDate": "2026-12-12T02:50:25.000Z",
+      "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim",
+      "link": "https://thedefiant.io/frontier/ai/openai-posts-12-math-preprints-including-a-riemann-claim",
+      "pubDate": "2026-12-12T18:16:31.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Joshua Brown says he was fired about a month after flagging a possible export violation. Supermicro and CEO Charles Liang deny the firing was unlawful and have..."
+      "summary": "OpenAI credits the manuscripts to an unnamed internal model. It released code for checking selected claims but said it did not run the proof checkers while prep..."
     },
     {
-      "title": "Hawley Proposes One-Year Pause on AI Data Center Builds",
-      "link": "https://thedefiant.io/frontier/regulation/hawley-proposes-one-year-pause-on-ai-data-center-builds",
-      "pubDate": "2026-12-12T02:49:58.000Z",
+      "title": "Rates Exchange Opens Aave Borrow-Rate Swaps on Base",
+      "link": "https://thedefiant.io/news/defi/rates-exchange-opens-aave-borrow-rate-swaps-on-base",
+      "pubDate": "2026-12-12T18:11:11.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The bill, now before a Senate committee, would also cover upgrades. Work could proceed only if projects meet conditions including protections against higher hou..."
+      "summary": "Borrowers can offset variable interest payments with a separate contract while keeping their loans and collateral on Aave...."
     },
     {
-      "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
-      "link": "https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor",
-      "pubDate": "2026-12-12T02:49:35.000Z",
+      "title": "Predict.fun Plans About 175,000 USDT Payout After Outage",
+      "link": "https://thedefiant.io/news/defi/predict-fun-plans-about-175-000-usdt-payout-after-outage",
+      "pubDate": "2026-12-12T17:40:23.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The GENIUS Act rule takes effect Jan. 18, 2027, and sets out how eligible state banks and savings associations can apply to issue payment stablecoins through su..."
+      "summary": "After an outage affected 35 crypto up/down rounds, the prediction platform said it would compensate traders for net losses across all affected rounds, not round..."
+    },
+    {
+      "title": "Pwned as intended: weaponizing documentation at scale",
+      "link": "https://portswigger.net/research/pwned-as-intended",
+      "pubDate": "2026-12-12T17:00:00.000Z",
+      "source": "PortSwigger Research",
+      "category": "Web Security",
+      "type": "cybersecurity",
+      "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akam..."
+    },
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "pubDate": "2026-12-12T11:48:35.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday...."
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "pubDate": "2026-12-12T10:53:27.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has tol..."
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "pubDate": "2026-12-12T10:10:06.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw..."
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "pubDate": "2026-12-12T09:44:28.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent b..."
     },
     {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -74,33 +119,6 @@
       "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode lo..."
     },
     {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "pubDate": "2026-12-11T13:37:18.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence..."
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "pubDate": "2026-12-11T12:40:00.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent..."
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "pubDate": "2026-12-11T12:00:03.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300..."
-    },
-    {
       "title": "DOM Invader v3",
       "link": "https://portswigger.net/research/dom-invader-v3",
       "pubDate": "2026-12-11T11:02:56.000Z",
@@ -108,15 +126,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place..."
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "pubDate": "2026-12-11T09:19:37.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (former..."
     },
     {
       "title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
@@ -234,15 +243,6 @@
       "category": "Protocol Development",
       "type": "blockchain",
       "summary": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now b..."
-    },
-    {
-      "title": "HyperText Mischief Language",
-      "link": "https://portswigger.net/research/hypertext-mischief-language",
-      "pubDate": "2026-12-02T14:30:00.000Z",
-      "source": "PortSwigger Research",
-      "category": "Web Security",
-      "type": "cybersecurity",
-      "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflo..."
     }
   ]
 }
