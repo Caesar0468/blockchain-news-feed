@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T11:31:56.678Z",
+  "lastUpdated": "2026-12-14T03:10:45.919Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -29,13 +29,40 @@
       "summary": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents...."
     },
     {
-      "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
-      "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
-      "pubDate": "2026-12-13T06:52:24.000Z",
+      "title": "Alibaba’s HappyWan Tops Six AI Video Benchmarks",
+      "link": "https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks",
+      "pubDate": "2026-12-14T02:24:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Financial Times traced six months of inflows to wallets controlled by the Russian fintech. The report says Tether froze six of the 169 wallets it identified..."
+      "summary": "Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard m..."
+    },
+    {
+      "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
+      "link": "https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot",
+      "pubDate": "2026-12-13T23:43:58.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers’ limits in Google’s own apps untouched...."
+    },
+    {
+      "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
+      "link": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
+      "pubDate": "2026-12-13T22:49:34.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Microsoft’s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services...."
+    },
+    {
+      "title": "South Korea Clears KDAC to Broker Off-Exchange Crypto Trades",
+      "link": "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades",
+      "pubDate": "2026-12-13T12:30:34.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exch..."
     },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -45,33 +72,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deli..."
-    },
-    {
-      "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
-      "link": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
-      "pubDate": "2026-12-13T04:43:53.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Upbit and Bithumb paused CFX deposits and withdrawals but kept trading open. For the half-hour ending at 11:30 p.m. ET, Upbit’s CFX closing price was more than..."
-    },
-    {
-      "title": "Re Announces Higher reUSD Spread and Possible Exit Queue",
-      "link": "https://thedefiant.io/news/defi/re-announces-higher-reusd-spread-and-possible-exit-queue",
-      "pubDate": "2026-12-13T00:11:22.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Re is seeking surplus capital for redemptions and says it will open a queue on Dec. 14 only if available onchain liquidity runs out...."
-    },
-    {
-      "title": "Cobo Co-Founder Says AI Agent Moved $37M in Kaspa",
-      "link": "https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa",
-      "pubDate": "2026-12-12T21:42:02.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Unlost’s broader custody tally covers 98 Bitcoin and Kaspa addresses. The project tells original owners to email to verify ownership and reclaim their funds...."
     },
     {
       "title": "Pwned as intended: weaponizing documentation at scale",
