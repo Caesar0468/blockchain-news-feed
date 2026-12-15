@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T03:10:45.919Z",
+  "lastUpdated": "2026-12-15T00:24:56.555Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -29,49 +29,85 @@
       "summary": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents...."
     },
     {
-      "title": "Alibaba’s HappyWan Tops Six AI Video Benchmarks",
-      "link": "https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks",
-      "pubDate": "2026-12-14T02:24:25.000Z",
+      "title": "Google Weighed Nscale Stake Tied to Chip Sales: Reuters",
+      "link": "https://thedefiant.io/frontier/ai/google-weighed-nscale-stake-tied-to-chip-sales-reuters",
+      "pubDate": "2026-12-14T23:32:45.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard m..."
+      "summary": "The Nvidia-backed cloud provider is seeking financing for a West Virginia data center intended to serve Anthropic...."
     },
     {
-      "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
-      "link": "https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot",
-      "pubDate": "2026-12-13T23:43:58.000Z",
+      "title": "OpenAI Says It Isn’t Pursuing Fully Self-Improving AI",
+      "link": "https://thedefiant.io/frontier/ai/openai-says-it-isn-t-pursuing-fully-self-improving-ai",
+      "pubDate": "2026-12-14T23:18:51.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers’ limits in Google’s own apps untouched...."
+      "summary": "The lab still wants AI to run large experiments, but says researchers should review the evidence before new methods go into large-scale training...."
     },
     {
-      "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
-      "link": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
-      "pubDate": "2026-12-13T22:49:34.000Z",
+      "title": "OpenAI’s Human Oversight Plan Stops Short of a Pause Rule",
+      "link": "https://thedefiant.io/frontier/ai/openai-s-human-oversight-plan-stops-short-of-a-pause-rule",
+      "pubDate": "2026-12-14T23:12:27.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Microsoft’s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services...."
+      "summary": "The company says people already review its safety cases and that it is developing internal metrics for how well researchers understand and control AI-assisted w..."
     },
     {
-      "title": "South Korea Clears KDAC to Broker Off-Exchange Crypto Trades",
-      "link": "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades",
-      "pubDate": "2026-12-13T12:30:34.000Z",
+      "title": "Zcash Hits Lowest Since Aug. 21 on Kraken",
+      "link": "https://thedefiant.io/news/markets/zcash-hits-lowest-since-aug-21-on-kraken",
+      "pubDate": "2026-12-14T23:07:15.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exch..."
+      "summary": "ZEC touched $601.23 on Kraken and fell 12.9% over 24 hours, a steeper drop than bitcoin or ether. Since Nov. 20, bitcoin has lost more...."
     },
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "pubDate": "2026-12-13T06:14:43.000Z",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "pubDate": "2026-12-14T17:01:55.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deli..."
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abu..."
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "pubDate": "2026-12-14T16:52:05.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsi..."
+    },
+    {
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "pubDate": "2026-12-14T15:37:39.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board t..."
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "pubDate": "2026-12-14T13:16:33.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, A..."
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "pubDate": "2026-12-14T13:16:08.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware load..."
     },
     {
       "title": "Pwned as intended: weaponizing documentation at scale",
@@ -81,42 +117,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akam..."
-    },
-    {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "pubDate": "2026-12-12T11:48:35.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday...."
-    },
-    {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "pubDate": "2026-12-12T10:53:27.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has tol..."
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "pubDate": "2026-12-12T10:10:06.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw..."
-    },
-    {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "pubDate": "2026-12-12T09:44:28.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent b..."
     },
     {
       "title": "DOM Invader v3",
