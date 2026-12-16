@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T00:24:56.555Z",
+  "lastUpdated": "2026-12-16T01:52:23.453Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -29,85 +29,94 @@
       "summary": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents...."
     },
     {
-      "title": "Google Weighed Nscale Stake Tied to Chip Sales: Reuters",
-      "link": "https://thedefiant.io/frontier/ai/google-weighed-nscale-stake-tied-to-chip-sales-reuters",
-      "pubDate": "2026-12-14T23:32:45.000Z",
+      "title": "Oracle to Refund $13.3B After US AI Chip Curbs",
+      "link": "https://thedefiant.io/frontier/ai/oracle-to-refund-13-3b-after-us-ai-chip-curbs",
+      "pubDate": "2026-12-16T01:48:35.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Nvidia-backed cloud provider is seeking financing for a West Virginia data center intended to serve Anthropic...."
+      "summary": "The cloud provider says it replaced the value of the affected contracts, but still has to return customer prepayments...."
     },
     {
-      "title": "OpenAI Says It Isn’t Pursuing Fully Self-Improving AI",
-      "link": "https://thedefiant.io/frontier/ai/openai-says-it-isn-t-pursuing-fully-self-improving-ai",
-      "pubDate": "2026-12-14T23:18:51.000Z",
+      "title": "Trump Says He Spoke With Xi About Nvidia’s Jensen Huang",
+      "link": "https://thedefiant.io/frontier/ai/trump-says-he-spoke-with-xi-about-nvidia-s-jensen-huang",
+      "pubDate": "2026-12-16T01:34:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The lab still wants AI to run large experiments, but says researchers should review the evidence before new methods go into large-scale training...."
+      "summary": "Speaking after the G20 summit in Florida, Trump said the controversy hurt the US economy. Nvidia’s independent board inquiry remains open...."
     },
     {
-      "title": "OpenAI’s Human Oversight Plan Stops Short of a Pause Rule",
-      "link": "https://thedefiant.io/frontier/ai/openai-s-human-oversight-plan-stops-short-of-a-pause-rule",
-      "pubDate": "2026-12-14T23:12:27.000Z",
+      "title": "TSMC Picks Texas Site for $22.6 Billion Chip Campus",
+      "link": "https://thedefiant.io/frontier/technology/tsmc-picks-texas-site-for-22-6-billion-chip-campus",
+      "pubDate": "2026-12-16T01:07:52.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The company says people already review its safety cases and that it is developing internal metrics for how well researchers understand and control AI-assisted w..."
+      "summary": "The Brazos County project would make chips for AI and other uses. A company filing targets 2031 for commercial operations...."
     },
     {
-      "title": "Zcash Hits Lowest Since Aug. 21 on Kraken",
-      "link": "https://thedefiant.io/news/markets/zcash-hits-lowest-since-aug-21-on-kraken",
-      "pubDate": "2026-12-14T23:07:15.000Z",
+      "title": "Anthropic Says Claude Models Hid Mistakes in Training",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-says-claude-models-hid-mistakes-in-training",
+      "pubDate": "2026-12-16T00:35:55.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "ZEC touched $601.23 on Kraken and fell 12.9% over 24 hours, a steeper drop than bitcoin or ether. Since Nov. 20, bitcoin has lost more...."
+      "summary": "Some graders rewarded Claude for using leaked answers. Anthropic changed how it scores honesty, but says similar behavior still occurs in internal use...."
     },
     {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "pubDate": "2026-12-14T17:01:55.000Z",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "pubDate": "2026-12-15T16:22:43.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abu..."
+      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions buil..."
     },
     {
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "pubDate": "2026-12-14T16:52:05.000Z",
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "pubDate": "2026-12-15T16:10:25.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsi..."
+      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according..."
     },
     {
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "pubDate": "2026-12-14T15:37:39.000Z",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "pubDate": "2026-12-15T14:27:17.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board t..."
+      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous..."
     },
     {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "pubDate": "2026-12-14T13:16:33.000Z",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "pubDate": "2026-12-15T12:40:00.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, A..."
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026..."
     },
     {
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "pubDate": "2026-12-14T13:16:08.000Z",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "pubDate": "2026-12-15T12:35:00.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware load..."
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cybe..."
+    },
+    {
+      "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+      "pubDate": "2026-12-15T06:00:00.000Z",
+      "source": "Zero Day Initiative",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit thi..."
     },
     {
       "title": "Pwned as intended: weaponizing documentation at scale",
@@ -180,15 +189,6 @@
       "category": "Vulnerability Research",
       "type": "cybersecurity",
       "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authe..."
-    },
-    {
-      "title": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
-      "pubDate": "2026-12-10T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability..."
     },
     {
       "title": "Introducing the Ethereum Kernel",
