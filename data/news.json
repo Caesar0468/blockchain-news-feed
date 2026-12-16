@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:39:40.658Z",
+  "lastUpdated": "2026-12-16T23:44:05.024Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,85 @@
   },
   "items": [
     {
-      "title": "Texas Approves Air Permits for Chevron’s Kilby Plant",
-      "link": "https://thedefiant.io/frontier/technology/texas-approves-air-permits-for-chevron-s-kilby-plant",
-      "pubDate": "2026-12-16T16:37:41.000Z",
+      "title": "Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade",
+      "link": "https://thedefiant.io/converge/regulation/tunica-biloxi-tribe-opens-trading-on-kalshi-backed-salttrade",
+      "pubDate": "2026-12-16T23:26:02.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Chevron expects the plant near Pecos to reach about 2.67 gigawatts once fully built. It is designed to supply a Microsoft data center under a 20-year deal...."
+      "summary": "The Louisiana tribe owns the prediction market website, while Kalshi runs the exchange. The launch comes as other tribes challenge sports contracts in court...."
     },
     {
-      "title": "Aave Liquidator Receives 27,680 WETH From Borrower",
-      "link": "https://thedefiant.io/news/defi/aave-liquidator-receives-27-680-weth-from-borrower",
-      "pubDate": "2026-12-16T16:24:50.000Z",
+      "title": "Meta’s Muse Video 2 Tops DesignArena’s Video Rankings",
+      "link": "https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings",
+      "pubDate": "2026-12-16T23:21:42.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The wallet borrowed another 11 million USDT within minutes and still had about 43,411 WETH backing its debt, with a health factor just above Aave’s liquidation..."
+      "summary": "Meta is rolling out the model in Muse and through its developer API. In DesignArena’s user-voted tests, its biggest lead came when it had several images to work..."
     },
     {
-      "title": "Replit Buys Cline, the Open-Source AI Coding Agent",
-      "link": "https://thedefiant.io/frontier/ai/replit-buys-cline-the-open-source-ai-coding-agent",
-      "pubDate": "2026-12-16T16:22:24.000Z",
+      "title": "Solana Draft Outlines Quantum-Resistant Finality",
+      "link": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality",
+      "pubDate": "2026-12-16T23:20:24.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Replit gets technology for running agents on company infrastructure. Cline’s coding tools will stay available, but its credits and ClinePass end Jan. 15...."
+      "summary": "The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions...."
     },
     {
-      "title": "Anthropic Confirms Arm Helped Build AI Hardware Standard",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-confirms-arm-helped-build-ai-hardware-standard",
-      "pubDate": "2026-12-16T16:12:19.000Z",
+      "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
+      "link": "https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals",
+      "pubDate": "2026-12-16T23:18:48.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Model Hardware Standard remains in research preview. Arm says Infineon and AWS are adding support, while NXP and Oracle are exploring integrations...."
+      "summary": "Revoke.cash estimates $165,000 was stolen in the Ethereum exploit. Even wallets with no USDC or DAI can be exposed if they still have an active approval...."
     },
     {
-      "title": "Google Debuts Gemini Titanium for Vetted Defenders",
-      "link": "https://thedefiant.io/frontier/ai/google-debuts-gemini-titanium-for-vetted-defenders",
-      "pubDate": "2026-12-16T16:11:39.000Z",
+      "title": "X Opens Its Payments Service to All Eligible US Users",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users",
+      "pubDate": "2026-12-16T22:16:52.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The cybersecurity model is rolling out through a stricter Fairwind tier. DeepMind reported that Titanium outscored Gemini 4 Neon on a software patching benchmar..."
+      "summary": "The service offers in-app transfers, direct deposit and a Visa debit card without a paid subscription...."
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "pubDate": "2026-12-16T19:26:51.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reporte..."
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "pubDate": "2026-12-16T18:49:03.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 1..."
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "pubDate": "2026-12-16T17:00:55.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that..."
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "pubDate": "2026-12-16T16:56:17.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2..."
     },
     {
       "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
@@ -72,42 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor,..."
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "pubDate": "2026-12-16T12:54:08.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security..."
-    },
-    {
-      "title": "Rebuild the planet",
-      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "pubDate": "2026-12-16T11:46:04.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not..."
-    },
-    {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "pubDate": "2026-12-16T11:24:34.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could..."
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "pubDate": "2026-12-16T10:24:02.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis...."
     },
     {
       "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
