@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T23:44:05.024Z",
+  "lastUpdated": "2026-12-17T04:33:22.611Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade",
-      "link": "https://thedefiant.io/converge/regulation/tunica-biloxi-tribe-opens-trading-on-kalshi-backed-salttrade",
-      "pubDate": "2026-12-16T23:26:02.000Z",
+      "title": "Zcash Activates Opt-In Quantum Protection With NU8",
+      "link": "https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8",
+      "pubDate": "2026-12-17T04:23:11.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Louisiana tribe owns the prediction market website, while Kalshi runs the exchange. The launch comes as other tribes challenge sports contracts in court...."
+      "summary": "The upgrade enables Bonsai payments without changing how older transparent coins are spent. Sapling is closed to new deposits, but withdrawals remain open...."
     },
     {
-      "title": "Meta’s Muse Video 2 Tops DesignArena’s Video Rankings",
-      "link": "https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings",
-      "pubDate": "2026-12-16T23:21:42.000Z",
+      "title": "Brazil’s Senate Passes Crypto Customer Protection Bill",
+      "link": "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
+      "pubDate": "2026-12-17T04:21:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Meta is rolling out the model in Muse and through its developer API. In DesignArena’s user-voted tests, its biggest lead came when it had several images to work..."
+      "summary": "The measure heads to the president and would keep customers’ cash and crypto out of an exchange’s bankruptcy estate...."
     },
     {
-      "title": "Solana Draft Outlines Quantum-Resistant Finality",
-      "link": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality",
-      "pubDate": "2026-12-16T23:20:24.000Z",
+      "title": "Société Générale Uses EURCV in Treasury, Report Says",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
+      "pubDate": "2026-12-17T02:23:23.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions...."
+      "summary": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do no..."
     },
     {
-      "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
-      "link": "https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals",
-      "pubDate": "2026-12-16T23:18:48.000Z",
+      "title": "LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan",
+      "link": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
+      "pubDate": "2026-12-17T02:19:39.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Revoke.cash estimates $165,000 was stolen in the Ethereum exploit. Even wallets with no USDC or DAI can be exposed if they still have an active approval...."
+      "summary": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero’s roadmap doesn’t specify what Gingerbread activates...."
     },
     {
-      "title": "X Opens Its Payments Service to All Eligible US Users",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users",
-      "pubDate": "2026-12-16T22:16:52.000Z",
+      "title": "G20 Leaders’ Miami Declaration Leaves Out Crypto",
+      "link": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
+      "pubDate": "2026-12-17T02:12:58.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The service offers in-app transfers, direct deposit and a Visa debit card without a paid subscription...."
+      "summary": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate...."
     },
     {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
