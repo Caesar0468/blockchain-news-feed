@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T04:33:22.611Z",
+  "lastUpdated": "2026-12-17T12:18:54.030Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,94 +20,94 @@
   },
   "items": [
     {
-      "title": "Zcash Activates Opt-In Quantum Protection With NU8",
-      "link": "https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8",
-      "pubDate": "2026-12-17T04:23:11.000Z",
+      "title": "Bullish Says $4.2 Billion Equiniti Deal Clears Regulators",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bullish-says-4-2-billion-equiniti-deal-clears-regulators",
+      "pubDate": "2026-12-17T11:59:17.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The upgrade enables Bonsai payments without changing how older transparent coins are spent. Sapling is closed to new deposits, but withdrawals remain open...."
+      "summary": "The exchange expects to close Jan. 6. The purchase would bring the transfer agent that already keeps Bullish’s shareholder records in-house...."
     },
     {
-      "title": "Brazil’s Senate Passes Crypto Customer Protection Bill",
-      "link": "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
-      "pubDate": "2026-12-17T04:21:25.000Z",
+      "title": "THORChain’s Bitcoin and Ethereum Swaps Remain Intermittent",
+      "link": "https://thedefiant.io/news/defi/thorchain-s-bitcoin-and-ethereum-swaps-remain-intermittent",
+      "pubDate": "2026-12-17T11:18:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The measure heads to the president and would keep customers’ cash and crypto out of an exchange’s bankruptcy estate...."
+      "summary": "The Dec. 11 upgrade reopened bonding, but THORChain says another update will address recurring payout backlogs...."
     },
     {
-      "title": "Société Générale Uses EURCV in Treasury, Report Says",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
-      "pubDate": "2026-12-17T02:23:23.000Z",
+      "title": "Microsoft Investigates 365 Sign-In Problems in Europe",
+      "link": "https://thedefiant.io/frontier/infrastructure/microsoft-investigates-365-sign-in-problems-in-europe",
+      "pubDate": "2026-12-17T10:18:24.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do no..."
+      "summary": "Teams and OneDrive are among the affected apps. Microsoft said automatic retries may be easing the disruption, but it had not confirmed a full recovery...."
     },
     {
-      "title": "LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan",
-      "link": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
-      "pubDate": "2026-12-17T02:19:39.000Z",
+      "title": "Conflux Details Mining Flaw Behind 30-Hour Finality Halt",
+      "link": "https://thedefiant.io/news/blockchains/conflux-details-mining-flaw-behind-30-hour-finality-halt",
+      "pubDate": "2026-12-17T09:11:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero’s roadmap doesn’t specify what Gingerbread activates...."
+      "summary": "An emergency upgrade restored final confirmations on Dec. 14. Conflux says the repair reshuffled some unfinalized blocks but preserved all finalized transaction..."
     },
     {
-      "title": "G20 Leaders’ Miami Declaration Leaves Out Crypto",
-      "link": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
-      "pubDate": "2026-12-17T02:12:58.000Z",
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "pubDate": "2026-12-17T08:47:35.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the..."
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "pubDate": "2026-12-17T08:36:28.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remov..."
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "pubDate": "2026-12-17T08:30:11.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energ..."
+    },
+    {
+      "title": "Scroll Narrows Vote on Pivot to Private AI Network",
+      "link": "https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network",
+      "pubDate": "2026-12-17T08:17:21.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate...."
+      "summary": "The new ballot leaves out the SCR migration and treasury spending. Scroll is asking DeFi users to move assets to Ethereum before Jan. 1...."
     },
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "pubDate": "2026-12-16T19:26:51.000Z",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "pubDate": "2026-12-17T08:01:26.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reporte..."
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar wi..."
     },
     {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "pubDate": "2026-12-16T18:49:03.000Z",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "pubDate": "2026-12-17T07:14:15.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 1..."
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "pubDate": "2026-12-16T17:00:55.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that..."
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "pubDate": "2026-12-16T16:56:17.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2..."
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "pubDate": "2026-12-16T15:16:11.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor,..."
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday..."
     },
     {
       "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
