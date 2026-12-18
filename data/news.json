@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T21:45:26.861Z",
+  "lastUpdated": "2026-12-18T03:50:43.982Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings",
-      "link": "https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings",
-      "pubDate": "2026-12-17T21:24:52.000Z",
+      "title": "Bank of Japan Raises Overnight Rate Target to Around 1.5%",
+      "link": "https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5",
+      "pubDate": "2026-12-18T03:13:29.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "A nonexclusive technology license can count as part of an asset acquisition when key employees move with it, the US antitrust agencies said...."
+      "summary": "The board voted 7–2 for a hike that can squeeze yen-funded trades and spill into crypto if investors sell assets to raise cash...."
     },
     {
-      "title": "Micron Trims First-Half Capex Plan to About $24 Billion",
-      "link": "https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion",
-      "pubDate": "2026-12-17T21:21:15.000Z",
+      "title": "Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing",
+      "link": "https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing",
+      "pubDate": "2026-12-18T02:11:14.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar..."
+      "summary": "The project says the bug can crash older Node.js 26 releases and let attackers run code in some setups. Versions 24.x and 22.x are unaffected...."
     },
     {
-      "title": "Micron Adds $36 Billion to Its Stock Buyback Program",
-      "link": "https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program",
-      "pubDate": "2026-12-17T21:17:45.000Z",
+      "title": "Thinking Machines Opens Inkling Interaction Preview",
+      "link": "https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview",
+      "pubDate": "2026-12-18T01:40:35.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The memory chipmaker said it had about $52 billion left for future buybacks after repurchasing roughly $19 billion of stock since Dec. 9...."
+      "summary": "The voice model led an independent test of simulated support calls with an Inkling 2 backend. The free US playground uses a different setup...."
     },
     {
-      "title": "Aave Launches Tool to Move Deposits and Loans to V4",
-      "link": "https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4",
-      "pubDate": "2026-12-17T21:17:27.000Z",
+      "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+      "link": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports",
+      "pubDate": "2026-12-18T01:14:08.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Borrowers can move part of a position without changing its mix of collateral and debt, and preview their new rate and liquidation risk before signing...."
+      "summary": "Several major banks suspect China and other state actors were behind a significant share of the attacks. The Journal did not confirm any bank breaches...."
     },
     {
-      "title": "Microsoft Skipped Copilot Seat Count in October Earnings",
-      "link": "https://thedefiant.io/frontier/ai/microsoft-skipped-copilot-seat-count-in-october-earnings",
-      "pubDate": "2026-12-17T21:14:35.000Z",
+      "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
+      "link": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+      "pubDate": "2026-12-17T23:46:29.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Information reported about 38 million paid licenses at the end of September, up about 15% from June — the slowest quarterly growth since Microsoft began sha..."
+      "summary": "The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward...."
     },
     {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
