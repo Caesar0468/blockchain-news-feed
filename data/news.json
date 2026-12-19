@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:27:20.066Z",
+  "lastUpdated": "2026-12-19T16:28:58.200Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -19,6 +19,15 @@
     ]
   },
   "items": [
+    {
+      "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
+      "link": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
+      "pubDate": "2026-12-19T16:13:36.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The proposed deal would double the power reserved for TeraWulf’s Muskie AI campus and fund winter credits for Kentucky Power households over 10 years...."
+    },
     {
       "title": "Panoptic Halts V2 Options Markets After Funds Drained",
       "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
@@ -81,15 +90,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app...."
-    },
-    {
-      "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
-      "link": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
-      "pubDate": "2026-12-19T02:15:26.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the..."
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
