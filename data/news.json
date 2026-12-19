@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T21:33:26.053Z",
+  "lastUpdated": "2026-12-19T03:45:57.383Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "Boston Dynamics Aims to Double Atlas’ Factory Speed",
-      "link": "https://thedefiant.io/frontier/technology/boston-dynamics-aims-to-double-atlas-factory-speed",
-      "pubDate": "2026-12-18T21:33:14.000Z",
+      "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+      "link": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+      "pubDate": "2026-12-19T02:15:26.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Boston Dynamics said Atlas completed 98% of sequencing jobs in the Hyundai pilot, counting jobs it finished with help. People stepped in about once every 20 min..."
+      "summary": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the..."
     },
     {
-      "title": "Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
-      "link": "https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown",
-      "pubDate": "2026-12-18T21:09:08.000Z",
+      "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+      "link": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+      "pubDate": "2026-12-19T01:21:19.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The former interpretability lead says a key tool for spotting dangerous model behavior could stop being reliable in six to 12 months...."
+      "summary": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE...."
     },
     {
-      "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries",
-      "link": "https://thedefiant.io/frontier/ai/pluralis-runs-deepseek-v4-pro-across-seven-countries",
-      "pubDate": "2026-12-18T21:01:26.000Z",
+      "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+      "link": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+      "pubDate": "2026-12-19T00:48:48.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Using 11 rented GPUs linked over the public internet, Pluralis reported a median decoding rate of 17.8 tokens per second after the first token arrived, serving..."
+      "summary": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name...."
     },
     {
-      "title": "Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds",
-      "link": "https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds",
-      "pubDate": "2026-12-18T20:56:57.000Z",
+      "title": "Alpöge Says Claude Interrupted Riemann Proof Cleanup",
+      "link": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
+      "pubDate": "2026-12-19T00:40:13.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Ledger’s researchers disclosed the lab attack in June. It targets one of three chips that protect the hardware wallet’s PIN...."
+      "summary": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a pet..."
     },
     {
-      "title": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
-      "link": "https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come",
-      "pubDate": "2026-12-18T20:47:25.000Z",
+      "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+      "link": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+      "pubDate": "2026-12-18T23:46:53.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "NVIDIA says one camera-based policy handled stairs and object pickup in unfamiliar buildings without retraining. The project page links to a technical report bu..."
+      "summary": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication...."
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
