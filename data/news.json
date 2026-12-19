@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T03:45:57.383Z",
+  "lastUpdated": "2026-12-19T11:27:20.066Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,6 +20,69 @@
   },
   "items": [
     {
+      "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+      "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+      "pubDate": "2026-12-19T08:55:43.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash...."
+    },
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "pubDate": "2026-12-19T07:23:54.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann..."
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "pubDate": "2026-12-19T06:57:04.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping pref..."
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "pubDate": "2026-12-19T06:49:06.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup..."
+    },
+    {
+      "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
+      "link": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+      "pubDate": "2026-12-19T05:19:14.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital...."
+    },
+    {
+      "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+      "link": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+      "pubDate": "2026-12-19T05:16:54.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch r..."
+    },
+    {
+      "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+      "link": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+      "pubDate": "2026-12-19T04:20:36.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app...."
+    },
+    {
       "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
       "link": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
       "pubDate": "2026-12-19T02:15:26.000Z",
@@ -27,42 +90,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the..."
-    },
-    {
-      "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
-      "link": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
-      "pubDate": "2026-12-19T01:21:19.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE...."
-    },
-    {
-      "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
-      "link": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
-      "pubDate": "2026-12-19T00:48:48.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name...."
-    },
-    {
-      "title": "Alpöge Says Claude Interrupted Riemann Proof Cleanup",
-      "link": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
-      "pubDate": "2026-12-19T00:40:13.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a pet..."
-    },
-    {
-      "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
-      "link": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
-      "pubDate": "2026-12-18T23:46:53.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication...."
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -81,33 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days..."
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "pubDate": "2026-12-18T12:02:23.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI pro..."
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "pubDate": "2026-12-18T11:37:38.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findin..."
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "pubDate": "2026-12-18T11:25:19.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessar..."
     },
     {
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
