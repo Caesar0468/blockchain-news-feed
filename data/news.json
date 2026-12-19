@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:28:58.200Z",
+  "lastUpdated": "2026-12-19T20:51:15.420Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -19,6 +19,15 @@
     ]
   },
   "items": [
+    {
+      "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
+      "link": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+      "pubDate": "2026-12-19T20:43:42.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027...."
+    },
     {
       "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
       "link": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
@@ -81,15 +90,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch r..."
-    },
-    {
-      "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
-      "link": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
-      "pubDate": "2026-12-19T04:20:36.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app...."
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
