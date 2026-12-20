@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:35:33.397Z",
+  "lastUpdated": "2026-12-20T16:46:24.428Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -19,6 +19,24 @@
     ]
   },
   "items": [
+    {
+      "title": "Senate Passes Bill to Tighten AI Chip Exports to China",
+      "link": "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
+      "pubDate": "2026-12-20T14:50:36.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval...."
+    },
+    {
+      "title": "Metaplanet Delays Capital Vote After Missing Quorum",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
+      "pubDate": "2026-12-20T13:23:20.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Advance votes carry over to Dec. 30, when shareholders reconvene to consider a plan to expand capacity for class-share dividends and buybacks...."
+    },
     {
       "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
       "link": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
@@ -45,24 +63,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "GPT-6.3 Astra failed 29.3% of trials where it was supposed to stop, up from 17.4% for its predecessor. It improved when workarounds were allowed...."
-    },
-    {
-      "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
-      "link": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
-      "pubDate": "2026-12-20T01:54:11.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s release does not document a successful run of its proof checks...."
-    },
-    {
-      "title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem",
-      "link": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem",
-      "pubDate": "2026-12-20T01:48:21.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer rank conjecture. GitHub listed no proof check for the three commits examined...."
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
