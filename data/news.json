@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:46:24.428Z",
+  "lastUpdated": "2026-12-20T21:02:42.559Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,6 +20,33 @@
   },
   "items": [
     {
+      "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
+      "link": "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
+      "pubDate": "2026-12-20T18:44:14.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The flagged address kept about 75,679 USDT after repaying a flash loan. Most of the vault’s stablecoin outflow ended up in a PancakeSwap pool...."
+    },
+    {
+      "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
+      "link": "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now",
+      "pubDate": "2026-12-20T18:18:55.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "A Delaware court upheld the appointment of the late founder’s mother, but a September order leaves Ian De Bode in charge of day-to-day operations...."
+    },
+    {
+      "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
+      "link": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
+      "pubDate": "2026-12-20T16:58:36.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Testers can add a second key to an existing address and use both keys to sign orders and transfers. Mainnet signing stays unchanged...."
+    },
+    {
       "title": "Senate Passes Bill to Tighten AI Chip Exports to China",
       "link": "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
       "pubDate": "2026-12-20T14:50:36.000Z",
@@ -36,33 +63,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "Advance votes carry over to Dec. 30, when shareholders reconvene to consider a plan to expand capacity for class-share dividends and buybacks...."
-    },
-    {
-      "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
-      "link": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
-      "pubDate": "2026-12-20T09:29:35.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "About $369 million remained in Ethereum pools that cannot be patched, even after an Ethereum Foundation researcher urged users to withdraw sooner...."
-    },
-    {
-      "title": "EU Escalates MiCA Cases Against Poland and Romania",
-      "link": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
-      "pubDate": "2026-12-20T08:42:59.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The European Commission gave both countries two months to address gaps in banking rules and crypto penalties before it can take the cases to court...."
-    },
-    {
-      "title": "OpenAI’s Astra Fails More Often in Stop-Warning Tests",
-      "link": "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
-      "pubDate": "2026-12-20T07:05:22.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "GPT-6.3 Astra failed 29.3% of trials where it was supposed to stop, up from 17.4% for its predecessor. It improved when workarounds were allowed...."
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
