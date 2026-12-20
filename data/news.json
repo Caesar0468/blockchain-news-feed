@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T03:32:52.269Z",
+  "lastUpdated": "2026-12-20T11:35:33.397Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,6 +20,33 @@
   },
   "items": [
     {
+      "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
+      "link": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
+      "pubDate": "2026-12-20T09:29:35.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "About $369 million remained in Ethereum pools that cannot be patched, even after an Ethereum Foundation researcher urged users to withdraw sooner...."
+    },
+    {
+      "title": "EU Escalates MiCA Cases Against Poland and Romania",
+      "link": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
+      "pubDate": "2026-12-20T08:42:59.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The European Commission gave both countries two months to address gaps in banking rules and crypto penalties before it can take the cases to court...."
+    },
+    {
+      "title": "OpenAI’s Astra Fails More Often in Stop-Warning Tests",
+      "link": "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
+      "pubDate": "2026-12-20T07:05:22.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "GPT-6.3 Astra failed 29.3% of trials where it was supposed to stop, up from 17.4% for its predecessor. It improved when workarounds were allowed...."
+    },
+    {
       "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
       "link": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
       "pubDate": "2026-12-20T01:54:11.000Z",
@@ -36,33 +63,6 @@
       "category": "DeFi & Web3",
       "type": "blockchain",
       "summary": "The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer rank conjecture. GitHub listed no proof check for the three commits examined...."
-    },
-    {
-      "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools",
-      "link": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
-      "pubDate": "2026-12-20T01:38:57.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The draft would block deposits, withdrawals and transfers in a frozen pool. No activation block has been set, and the proposal leaves open who could sign a free..."
-    },
-    {
-      "title": "Anthropic to Block Pretraining Research on Next Opus",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus",
-      "pubDate": "2026-12-20T01:13:49.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The blocks will apply by default even to work on small language models. Claude’s apps will switch flagged requests to an older model, while API developers can o..."
-    },
-    {
-      "title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice",
-      "link": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
-      "pubDate": "2026-12-20T00:48:29.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The early soft-fork proposal adds P-521 to Hashcover while letting wallets use Schnorr signatures over Bitcoin’s existing curve for everyday spending and set up..."
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
