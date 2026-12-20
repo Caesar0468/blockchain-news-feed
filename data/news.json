@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:51:15.420Z",
+  "lastUpdated": "2026-12-20T03:32:52.269Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,31 +20,49 @@
   },
   "items": [
     {
-      "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
-      "link": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
-      "pubDate": "2026-12-19T20:43:42.000Z",
+      "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+      "link": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
+      "pubDate": "2026-12-20T01:54:11.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027...."
+      "summary": "The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s release does not document a successful run of its proof checks...."
     },
     {
-      "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
-      "link": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
-      "pubDate": "2026-12-19T16:13:36.000Z",
+      "title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem",
+      "link": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem",
+      "pubDate": "2026-12-20T01:48:21.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The proposed deal would double the power reserved for TeraWulf’s Muskie AI campus and fund winter credits for Kentucky Power households over 10 years...."
+      "summary": "The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer rank conjecture. GitHub listed no proof check for the three commits examined...."
     },
     {
-      "title": "Panoptic Halts V2 Options Markets After Funds Drained",
-      "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
-      "pubDate": "2026-12-19T08:55:43.000Z",
+      "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools",
+      "link": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
+      "pubDate": "2026-12-20T01:38:57.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash...."
+      "summary": "The draft would block deposits, withdrawals and transfers in a frozen pool. No activation block has been set, and the proposal leaves open who could sign a free..."
+    },
+    {
+      "title": "Anthropic to Block Pretraining Research on Next Opus",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus",
+      "pubDate": "2026-12-20T01:13:49.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The blocks will apply by default even to work on small language models. Claude’s apps will switch flagged requests to an older model, while API developers can o..."
+    },
+    {
+      "title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice",
+      "link": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
+      "pubDate": "2026-12-20T00:48:29.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The early soft-fork proposal adds P-521 to Hashcover while letting wallets use Schnorr signatures over Bitcoin’s existing curve for everyday spending and set up..."
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -72,24 +90,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup..."
-    },
-    {
-      "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
-      "link": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
-      "pubDate": "2026-12-19T05:19:14.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital...."
-    },
-    {
-      "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
-      "link": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
-      "pubDate": "2026-12-19T05:16:54.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch r..."
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
