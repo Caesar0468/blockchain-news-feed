@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:02:42.559Z",
+  "lastUpdated": "2026-12-21T03:51:36.662Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
-      "link": "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
-      "pubDate": "2026-12-20T18:44:14.000Z",
+      "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
+      "link": "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
+      "pubDate": "2026-12-21T03:47:41.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The flagged address kept about 75,679 USDT after repaying a flash loan. Most of the vault’s stablecoin outflow ended up in a PancakeSwap pool...."
+      "summary": "The Wall Street Journal reported that safety head Saachi Jain now reports directly to Mark Chen. Chen said he wanted to be closer to the safety work...."
     },
     {
-      "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
-      "link": "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now",
-      "pubDate": "2026-12-20T18:18:55.000Z",
+      "title": "South Korea Approves $7.6B for Texas AI Power Plant",
+      "link": "https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant",
+      "pubDate": "2026-12-21T03:40:29.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "A Delaware court upheld the appointment of the late founder’s mother, but a September order leaves Ian De Bode in charge of day-to-day operations...."
+      "summary": "The second installment would help pay for early construction and secure turbines for Project Star, a gas plant designed to supply a neighboring data center camp..."
     },
     {
-      "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
-      "link": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
-      "pubDate": "2026-12-20T16:58:36.000Z",
+      "title": "Binance Sets KuCoin Transfer Ban; Hyperliquid Announces Web-App Block",
+      "link": "https://thedefiant.io/news/regulation/binance-sets-kucoin-transfer-ban-hyperliquid-announces-web-app-block",
+      "pubDate": "2026-12-21T03:39:02.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Testers can add a second key to an existing address and use both keys to sign orders and transfers. Mainnet signing stays unchanged...."
+      "summary": "Binance warned it could hold transfers for review. Hyperliquid’s notice did not explain how affected traders could close positions or withdraw collateral...."
     },
     {
-      "title": "Senate Passes Bill to Tighten AI Chip Exports to China",
-      "link": "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
-      "pubDate": "2026-12-20T14:50:36.000Z",
+      "title": "Specter Estimates $4.97M Loss in Suspected TAC Bridge Hack",
+      "link": "https://thedefiant.io/news/hacks/specter-estimates-4-97m-loss-in-suspected-tac-bridge-hack",
+      "pubDate": "2026-12-21T03:38:44.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval...."
+      "summary": "An Ethereum wallet linked to the Dec. 20 bridge outflows held about $1 million in ether...."
     },
     {
-      "title": "Metaplanet Delays Capital Vote After Missing Quorum",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
-      "pubDate": "2026-12-20T13:23:20.000Z",
+      "title": "Metis Estimates 12,025-METIS Bridge Shortfall Under Full Redemption",
+      "link": "https://thedefiant.io/news/hacks/metis-estimates-12-025-metis-bridge-shortfall-under-full-redemption",
+      "pubDate": "2026-12-21T03:38:26.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Advance votes carry over to Dec. 30, when shareholders reconvene to consider a plan to expand capacity for class-share dividends and buybacks...."
+      "summary": "Metis told users to keep records of pending transfers and not resubmit them while the official bridge remains suspended...."
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
