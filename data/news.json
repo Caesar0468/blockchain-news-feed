@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T06:31:18.711Z",
+  "lastUpdated": "2026-12-22T18:43:01.556Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,94 +20,112 @@
   },
   "items": [
     {
-      "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
-      "link": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
-      "pubDate": "2026-12-22T06:20:39.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The network will stop processing transactions on March 31, but users must start official bridge withdrawals by Feb. 15 and claim them on the bridge website by F..."
-    },
-    {
-      "title": "Notional to Shut Down, With App Access Ending March 1",
-      "link": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
-      "pubDate": "2026-12-22T04:43:44.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "NOTE stakers will still be able to redeem directly through Etherscan after the app closes. Users with leftover V1 balances can already claim them that way...."
-    },
-    {
-      "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
-      "link": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
-      "pubDate": "2026-12-22T03:48:38.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data...."
-    },
-    {
-      "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
-      "pubDate": "2026-12-22T03:01:49.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term...."
-    },
-    {
-      "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
-      "link": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
-      "pubDate": "2026-12-22T02:53:54.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full c..."
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "pubDate": "2026-12-22T02:39:40.000Z",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "pubDate": "2026-12-22T17:42:41.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerab..."
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its publi..."
     },
     {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "pubDate": "2026-12-22T02:28:11.000Z",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "pubDate": "2026-12-22T17:31:20.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integra..."
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to stea..."
     },
     {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "pubDate": "2026-12-22T02:26:28.000Z",
+      "title": "ApeChain Launches App for Switch to Chainlink CCIP",
+      "link": "https://thedefiant.io/news/infrastructure/apechain-launches-app-for-switch-to-chainlink-ccip",
+      "pubDate": "2026-12-22T17:27:40.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "ApeCoin says support for legacy LayerZero assets ends Jan. 30. The app lists swaps for USDC.e and WETH, but the apeETH route is temporarily offline...."
+    },
+    {
+      "title": "OpenRouter Lets AI Agents Buy Credits With Stablecoins",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/openrouter-lets-ai-agents-buy-credits-with-stablecoins",
+      "pubDate": "2026-12-22T17:22:53.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Agents can top up a personal or company balance mid-task. Stripe processes stablecoin payments on Tempo, while card payments may still require human approval...."
+    },
+    {
+      "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
+      "link": "https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates",
+      "pubDate": "2026-12-22T17:16:39.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The two delegates had 553.6 million ADA in voting power in the last snapshot before they retired. Affected holders need a new governance choice to withdraw stak..."
+    },
+    {
+      "title": "Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade",
+      "pubDate": "2026-12-22T16:24:24.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The plan would switch validator votes to quantum-resistant signatures, but only votes from a core group would count toward finality...."
+    },
+    {
+      "title": "Anthropic Lets Claude Save and Reuse Website Logins",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-lets-claude-save-and-reuse-website-logins",
+      "pubDate": "2026-12-22T16:16:55.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Users approve sign-ins with a passkey by default. An opt-in setting lets Claude sign in to a site without asking each time...."
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "pubDate": "2026-12-22T14:53:38.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secret..."
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector datab..."
     },
     {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "pubDate": "2026-12-21T18:53:31.000Z",
+      "title": "XSS golfing with AI",
+      "link": "https://portswigger.net/research/xss-golfing-with-ai",
+      "pubDate": "2026-12-22T13:55:03.000Z",
+      "source": "PortSwigger Research",
+      "category": "Web Security",
+      "type": "cybersecurity",
+      "summary": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole...."
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "pubDate": "2026-12-22T12:01:04.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the pla..."
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its ne..."
     },
     {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "pubDate": "2026-12-21T18:33:29.000Z",
+      "title": "Escaping the Lean web editor's sandbox",
+      "link": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+      "pubDate": "2026-12-22T12:00:00.000Z",
+      "source": "Trail of Bits",
+      "category": "Security Research",
+      "type": "cybersecurity",
+      "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s inte..."
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "pubDate": "2026-12-22T12:00:00.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Go..."
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Previ..."
     },
     {
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
@@ -225,24 +243,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a..."
-    },
-    {
-      "title": "A patching playbook built from 500+ merged fixes",
-      "link": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "pubDate": "2026-12-08T12:00:00.000Z",
-      "source": "Trail of Bits",
-      "category": "Security Research",
-      "type": "cybersecurity",
-      "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test..."
-    },
-    {
-      "title": "PQAI #2: Cryptographic War Mode",
-      "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
-      "pubDate": "2026-12-08T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "category": "Protocol Development",
-      "type": "blockchain",
-      "summary": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security (PQ..."
     }
   ]
 }
