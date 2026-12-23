@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T18:43:01.556Z",
+  "lastUpdated": "2026-12-23T04:41:30.173Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,6 +20,51 @@
   },
   "items": [
     {
+      "title": "Alibaba’s HappyOyster Adds Live Text Control and 720p",
+      "link": "https://thedefiant.io/frontier/ai/alibaba-s-happyoyster-adds-live-text-control-and-720p",
+      "pubDate": "2026-12-23T03:08:23.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The upgrade extends sessions from two minutes to 10. Alibaba documents API access in Singapore, Beijing and Virginia...."
+    },
+    {
+      "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
+      "link": "https://thedefiant.io/frontier/regulation/sacks-says-nvidia-drone-chips-fell-under-iran-embargo",
+      "pubDate": "2026-12-23T02:49:14.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The New York Times reported that Iran acquired Jetson Orin and Thor chips but did not specify which models US intelligence recovered...."
+    },
+    {
+      "title": "Trump Warns Chip Export Bill Could Hurt US Chipmakers",
+      "link": "https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers",
+      "pubDate": "2026-12-23T02:28:55.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The House passed the bill 331–0. Asked whether he would sign it, Trump told reporters, “We’ll see,” The Wall Street Journal reported...."
+    },
+    {
+      "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
+      "link": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
+      "pubDate": "2026-12-23T02:27:48.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands...."
+    },
+    {
+      "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
+      "link": "https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill",
+      "pubDate": "2026-12-23T01:37:04.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Cadence fell nearly 14% and several chip-equipment makers lost more than 5%. The bill would reach beyond chip sales to the tools factories use to make them...."
+    },
+    {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "pubDate": "2026-12-22T17:42:41.000Z",
@@ -36,51 +81,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to stea..."
-    },
-    {
-      "title": "ApeChain Launches App for Switch to Chainlink CCIP",
-      "link": "https://thedefiant.io/news/infrastructure/apechain-launches-app-for-switch-to-chainlink-ccip",
-      "pubDate": "2026-12-22T17:27:40.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "ApeCoin says support for legacy LayerZero assets ends Jan. 30. The app lists swaps for USDC.e and WETH, but the apeETH route is temporarily offline...."
-    },
-    {
-      "title": "OpenRouter Lets AI Agents Buy Credits With Stablecoins",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/openrouter-lets-ai-agents-buy-credits-with-stablecoins",
-      "pubDate": "2026-12-22T17:22:53.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Agents can top up a personal or company balance mid-task. Stripe processes stablecoin payments on Tempo, while card payments may still require human approval...."
-    },
-    {
-      "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
-      "link": "https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates",
-      "pubDate": "2026-12-22T17:16:39.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The two delegates had 553.6 million ADA in voting power in the last snapshot before they retired. Affected holders need a new governance choice to withdraw stak..."
-    },
-    {
-      "title": "Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade",
-      "link": "https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade",
-      "pubDate": "2026-12-22T16:24:24.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The plan would switch validator votes to quantum-resistant signatures, but only votes from a core group would count toward finality...."
-    },
-    {
-      "title": "Anthropic Lets Claude Save and Reuse Website Logins",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-lets-claude-save-and-reuse-website-logins",
-      "pubDate": "2026-12-22T16:16:55.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Users approve sign-ins with a passkey by default. An opt-in setting lets Claude sign in to a site without asking each time...."
     },
     {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
