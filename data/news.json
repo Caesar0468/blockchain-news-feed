@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T04:41:30.173Z",
+  "lastUpdated": "2026-12-23T13:03:22.590Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,76 +20,112 @@
   },
   "items": [
     {
-      "title": "Alibaba’s HappyOyster Adds Live Text Control and 720p",
-      "link": "https://thedefiant.io/frontier/ai/alibaba-s-happyoyster-adds-live-text-control-and-720p",
-      "pubDate": "2026-12-23T03:08:23.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The upgrade extends sessions from two minutes to 10. Alibaba documents API access in Singapore, Beijing and Virginia...."
-    },
-    {
-      "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
-      "link": "https://thedefiant.io/frontier/regulation/sacks-says-nvidia-drone-chips-fell-under-iran-embargo",
-      "pubDate": "2026-12-23T02:49:14.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The New York Times reported that Iran acquired Jetson Orin and Thor chips but did not specify which models US intelligence recovered...."
-    },
-    {
-      "title": "Trump Warns Chip Export Bill Could Hurt US Chipmakers",
-      "link": "https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers",
-      "pubDate": "2026-12-23T02:28:55.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The House passed the bill 331–0. Asked whether he would sign it, Trump told reporters, “We’ll see,” The Wall Street Journal reported...."
-    },
-    {
-      "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
-      "link": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
-      "pubDate": "2026-12-23T02:27:48.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands...."
-    },
-    {
-      "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
-      "link": "https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill",
-      "pubDate": "2026-12-23T01:37:04.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Cadence fell nearly 14% and several chip-equipment makers lost more than 5%. The bill would reach beyond chip sales to the tools factories use to make them...."
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "pubDate": "2026-12-22T17:42:41.000Z",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "pubDate": "2026-12-23T12:56:04.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its publi..."
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent name..."
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "pubDate": "2026-12-22T17:31:20.000Z",
+      "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default",
+      "link": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
+      "pubDate": "2026-12-23T12:52:15.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The Solana treasury company reported a C$32.7 million working capital shortfall. The waiver deal gives its lender a new option to require early repayment...."
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "pubDate": "2026-12-23T12:16:48.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to stea..."
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in th..."
     },
     {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "pubDate": "2026-12-22T14:53:38.000Z",
+      "title": "Aster Opens Vote on Burning ASTER Bought With Protocol Fees",
+      "link": "https://thedefiant.io/news/defi/aster-opens-vote-on-burning-aster-bought-with-protocol-fees",
+      "pubDate": "2026-12-23T12:14:26.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The proposal would end fixed weekly staking rewards and offer a four-year option that locks both the stake and its rewards until maturity...."
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "pubDate": "2026-12-23T12:09:21.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector datab..."
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restric..."
+    },
+    {
+      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "link": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+      "pubDate": "2026-12-23T12:00:00.000Z",
+      "source": "Trail of Bits",
+      "category": "Security Research",
+      "type": "cybersecurity",
+      "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep, a static..."
+    },
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "pubDate": "2026-12-23T11:43:04.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbo..."
+    },
+    {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "pubDate": "2026-12-23T11:41:17.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains..."
+    },
+    {
+      "title": "Cohere Closes Aleph Alpha Deal in Sovereign AI Push",
+      "link": "https://thedefiant.io/frontier/ai/cohere-closes-aleph-alpha-deal-in-sovereign-ai-push",
+      "pubDate": "2026-12-23T11:06:38.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The combined company will operate as Cohere and plans to expand options for governments and regulated businesses to run AI on infrastructure they control...."
+    },
+    {
+      "title": "SpaceX on Track for $250B in Nvidia Chips in 2027: NYT",
+      "link": "https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt",
+      "pubDate": "2026-12-23T11:01:30.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The Times reported discounts on some SpaceX purchases but did not say whether its 2027 estimate includes hardware covered by an existing Apollo-backed lease...."
+    },
+    {
+      "title": "AI Labs Tighten Guardrails on Cryptography Research",
+      "link": "https://thedefiant.io/frontier/ai/ai-labs-tighten-guardrails-on-cryptography-research",
+      "pubDate": "2026-12-23T10:34:31.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "OpenAI bars the use of its services to advance attacks on widely used cryptography, while Anthropic’s filters reach into some areas of advanced mathematics...."
+    },
+    {
+      "title": "EthBench: how well does AI understand Ethereum?",
+      "link": "https://blog.ethereum.org/en/2026/12/23/ethbench",
+      "pubDate": "2026-12-23T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite measure..."
     },
     {
       "title": "XSS golfing with AI",
@@ -101,15 +137,6 @@
       "summary": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole...."
     },
     {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "pubDate": "2026-12-22T12:01:04.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its ne..."
-    },
-    {
       "title": "Escaping the Lean web editor's sandbox",
       "link": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
       "pubDate": "2026-12-22T12:00:00.000Z",
@@ -117,15 +144,6 @@
       "category": "Security Research",
       "type": "cybersecurity",
       "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s inte..."
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "pubDate": "2026-12-22T12:00:00.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Previ..."
     },
     {
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
@@ -225,24 +243,6 @@
       "category": "Vulnerability Research",
       "type": "cybersecurity",
       "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manual..."
-    },
-    {
-      "title": "Introducing the Ethereum Kernel",
-      "link": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
-      "pubDate": "2026-12-09T00:00:00.000Z",
-      "source": "Ethereum Foundation",
-      "category": "Protocol Development",
-      "type": "blockchain",
-      "summary": "Ethereum runs on work most people never see: client software updated for every upgrade, testing that keeps hard forks smooth, and security bugs handled discreet..."
-    },
-    {
-      "title": "Racing past HTTPS-First",
-      "link": "https://portswigger.net/research/racing-past-https-first",
-      "pubDate": "2026-12-08T14:28:00.000Z",
-      "source": "PortSwigger Research",
-      "category": "Web Security",
-      "type": "cybersecurity",
-      "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a..."
     }
   ]
 }
