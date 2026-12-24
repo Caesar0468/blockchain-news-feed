@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T04:47:14.388Z",
+  "lastUpdated": "2026-12-24T13:11:35.261Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,85 @@
   },
   "items": [
     {
-      "title": "US Says China Trade Truce Extended to July 10, 2027",
-      "link": "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
-      "pubDate": "2026-12-24T03:41:12.000Z",
+      "title": "Scroll DAO Approves Pivot to Private AI Network",
+      "link": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+      "pubDate": "2026-12-24T13:11:15.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The six-month extension puts off a January tariff deadline. A US official told Reuters the administration expects Chinese critical minerals to keep flowing...."
+      "summary": "Scroll plans to upgrade on Jan. 6, 2027. Its approved proposal asks DeFi users to close positions and move assets to Ethereum before Jan. 1...."
     },
     {
-      "title": "Paribu Reopens Withdrawals After $13.6 Million Hack",
-      "link": "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack",
-      "pubDate": "2026-12-24T03:30:35.000Z",
+      "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
+      "link": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
+      "pubDate": "2026-12-24T12:10:34.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Turkish exchange says it will absorb the full loss after 39 unauthorized transfers. Trading continued while deposits and withdrawals were temporarily paused..."
+      "summary": "The interim order covers some models made with Ray-Ban and Oakley. The judge found that the glasses could record bystanders without adequately warning them...."
     },
     {
-      "title": "Evernode Plans Shutdown and Relaunch After Hack",
-      "link": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
-      "pubDate": "2026-12-24T01:46:00.000Z",
+      "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
+      "pubDate": "2026-12-24T11:47:04.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack...."
+      "summary": "Trading in the affected crypto funds is expected to end Jan. 4 or Jan. 5, depending on the issuer. Investors who hold through liquidation will receive cash...."
     },
     {
-      "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
-      "link": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
-      "pubDate": "2026-12-24T01:14:35.000Z",
+      "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
+      "link": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
+      "pubDate": "2026-12-24T11:34:53.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "A federal judge kept both claims alive and asked Massachusetts’ highest court when a crypto firm may owe a duty of care to people who aren’t its customers...."
+      "summary": "The central bank used simulated money to test payments tied to cross-border stock transfers and domestic asset transfers...."
     },
     {
-      "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
-      "link": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
-      "pubDate": "2026-12-24T00:25:54.000Z",
+      "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
+      "link": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
+      "pubDate": "2026-12-24T10:49:23.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Paid users can generate layered audio from text. OpenAI says it screens both the request and the finished clip for policy violations...."
+      "summary": "The security firm reported about $372,000 in losses on Tron, where users should revoke approvals for Butter’s separate router deployment...."
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "pubDate": "2026-12-24T09:24:19.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial..."
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "pubDate": "2026-12-24T09:24:16.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three c..."
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "pubDate": "2026-12-24T06:32:03.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Mic..."
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "pubDate": "2026-12-24T05:48:28.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Serv..."
     },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -72,42 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in..."
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "pubDate": "2026-12-23T16:50:51.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, p..."
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "pubDate": "2026-12-23T16:09:00.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the manageme..."
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "pubDate": "2026-12-23T15:43:25.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arb..."
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "pubDate": "2026-12-23T15:29:06.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration tes..."
     },
     {
       "title": "It’s 10 p.m. Do you know what your crypto is doing?",
