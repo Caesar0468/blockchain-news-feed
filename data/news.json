@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T13:11:35.261Z",
+  "lastUpdated": "2026-12-24T22:27:58.956Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,76 @@
   },
   "items": [
     {
-      "title": "Scroll DAO Approves Pivot to Private AI Network",
-      "link": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
-      "pubDate": "2026-12-24T13:11:15.000Z",
+      "title": "Algorand Tests More Quantum-Resistant Transaction Signatures",
+      "link": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+      "pubDate": "2026-12-24T17:56:00.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Scroll plans to upgrade on Jan. 6, 2027. Its approved proposal asks DeFi users to close positions and move assets to Ethereum before Jan. 1...."
+      "summary": "FNet supports nine native signing methods for single-signer accounts, compared with two on mainnet. An upgrade would let holders switch without moving funds...."
     },
     {
-      "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
-      "link": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
-      "pubDate": "2026-12-24T12:10:34.000Z",
+      "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
+      "link": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
+      "pubDate": "2026-12-24T16:54:37.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The interim order covers some models made with Ray-Ban and Oakley. The judge found that the glasses could record bystanders without adequately warning them...."
+      "summary": "Microsoft recommends workarounds for affected Windows 11 and Windows Server systems while it develops a security update...."
     },
     {
-      "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
-      "pubDate": "2026-12-24T11:47:04.000Z",
+      "title": "Kamino Says $19M Called Back From Commodity Loans",
+      "link": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+      "pubDate": "2026-12-24T16:22:40.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Trading in the affected crypto funds is expected to end Jan. 4 or Jan. 5, depending on the issuer. Investors who hold through liquidation will receive cash...."
+      "summary": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available...."
     },
     {
-      "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
-      "link": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
-      "pubDate": "2026-12-24T11:34:53.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The central bank used simulated money to test payments tied to cross-border stock transfers and domestic asset transfers...."
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "pubDate": "2026-12-24T16:02:30.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management soft..."
     },
     {
-      "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
-      "link": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
-      "pubDate": "2026-12-24T10:49:23.000Z",
+      "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+      "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+      "pubDate": "2026-12-24T15:50:09.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The security firm reported about $372,000 in losses on Tron, where users should revoke approvals for Butter’s separate router deployment...."
+      "summary": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum...."
+    },
+    {
+      "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+      "link": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+      "pubDate": "2026-12-24T15:48:21.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday’s rebound and outpacing the Nasdaq-100...."
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "pubDate": "2026-12-24T14:09:37.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broa..."
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "pubDate": "2026-12-24T14:06:20.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsro..."
     },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -83,34 +110,7 @@
       "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three c..."
     },
     {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "pubDate": "2026-12-24T06:32:03.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Mic..."
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "pubDate": "2026-12-24T05:48:28.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Serv..."
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "pubDate": "2026-12-23T19:36:16.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in..."
-    },
-    {
-      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "title": "Build a cryptographic inventory with Cryptogrep",
       "link": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
       "pubDate": "2026-12-23T12:00:00.000Z",
       "source": "Trail of Bits",
