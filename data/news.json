@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T22:32:16.315Z",
+  "lastUpdated": "2026-12-24T04:47:14.388Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,22 +20,49 @@
   },
   "items": [
     {
-      "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/sui-group-gets-nasdaq-warning-over-1-minimum-bid",
-      "pubDate": "2026-12-23T22:29:01.000Z",
+      "title": "US Says China Trade Truce Extended to July 10, 2027",
+      "link": "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
+      "pubDate": "2026-12-24T03:41:12.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The SUI treasury company says its shares remain listed and it has until June 21, 2027, to regain compliance. A separate move to Delaware converted shares one fo..."
+      "summary": "The six-month extension puts off a January tariff deadline. A US official told Reuters the administration expects Chinese critical minerals to keep flowing...."
     },
     {
-      "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
-      "link": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
-      "pubDate": "2026-12-23T19:50:15.000Z",
+      "title": "Paribu Reopens Withdrawals After $13.6 Million Hack",
+      "link": "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack",
+      "pubDate": "2026-12-24T03:30:35.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The first automated cuts lowered borrowing limits for USDC, USDT and wrapped ether. Borrowers who exhaust the room under a cap may have to wait for it to refill..."
+      "summary": "The Turkish exchange says it will absorb the full loss after 39 unauthorized transfers. Trading continued while deposits and withdrawals were temporarily paused..."
+    },
+    {
+      "title": "Evernode Plans Shutdown and Relaunch After Hack",
+      "link": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
+      "pubDate": "2026-12-24T01:46:00.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack...."
+    },
+    {
+      "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
+      "link": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+      "pubDate": "2026-12-24T01:14:35.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "A federal judge kept both claims alive and asked Massachusetts’ highest court when a crypto firm may owe a duty of care to people who aren’t its customers...."
+    },
+    {
+      "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
+      "link": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
+      "pubDate": "2026-12-24T00:25:54.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Paid users can generate layered audio from text. OpenAI says it screens both the request and the finished clip for policy violations...."
     },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -45,33 +72,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in..."
-    },
-    {
-      "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
-      "link": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
-      "pubDate": "2026-12-23T19:29:48.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The five dollar markets are already in limit-only mode. Coinbase says customers will still be able to withdraw the tokens after trading stops Jan. 22...."
-    },
-    {
-      "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
-      "link": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
-      "pubDate": "2026-12-23T18:50:03.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Treasury says temporary relief from the new issuer-approval requirement starts Jan. 18 and lasts up to 12 months for certain state-approved firms...."
-    },
-    {
-      "title": "Brickken Says BKN Sale Breached Token-Holding Terms",
-      "link": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
-      "pubDate": "2026-12-23T17:39:53.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Ethereum records show 2.31 million BKN moved from a wallet labeled as BitMart’s. The receiving wallet then swapped the tokens for about 71,000 USDT...."
     },
     {
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
