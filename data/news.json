@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T22:27:58.956Z",
+  "lastUpdated": "2026-12-25T04:32:01.323Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -14,7 +14,7 @@
     "failed": [
       {
         "name": "Hack The Box",
-        "error": "Status code 404"
+        "error": "Status code 403"
       }
     ]
   },
