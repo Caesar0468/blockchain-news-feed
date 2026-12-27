@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T04:09:43.623Z",
+  "lastUpdated": "2026-12-27T12:37:36.108Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -19,6 +19,51 @@
     ]
   },
   "items": [
+    {
+      "title": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
+      "link": "https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack",
+      "pubDate": "2026-12-27T08:21:50.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The company behind STEPN says affected users don’t need to file a claim and warns against links asking them to connect a wallet...."
+    },
+    {
+      "title": "Paribu Links $13.6 Million Theft to Security Tool Flaw",
+      "link": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
+      "pubDate": "2026-12-27T06:33:05.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The exchange says its custody system blocked 214 more withdrawal requests. CEO Yasin Oral said the findings pointed to AI use, but the report did not identify a..."
+    },
+    {
+      "title": "Samani-Linked Wallets Send 180,509 SOL to FalconX",
+      "link": "https://thedefiant.io/news/markets/samani-linked-wallets-send-180-509-sol-to-falconx",
+      "pubDate": "2026-12-27T06:22:40.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The two wallets sent about 1.91 million SOL to FalconX and Wintermute from Nov. 27 to Dec. 26. The deposits do not establish a sale...."
+    },
+    {
+      "title": "FT Links AI Tools to South Korean Bank Breaches",
+      "link": "https://thedefiant.io/frontier/ai/ft-links-ai-tools-to-south-korean-bank-breaches",
+      "pubDate": "2026-12-27T06:20:31.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The newspaper reported that one person breached up to nine banks. South Korea’s financial regulator said on Oct. 14 that no breaches involving credit card numbe..."
+    },
+    {
+      "title": "Orlando Health Links Cyberattack to AI Hacking Tool",
+      "link": "https://thedefiant.io/frontier/hacks/orlando-health-links-cyberattack-to-ai-hacking-tool",
+      "pubDate": "2026-12-27T06:18:09.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The hospital group says its Florida emergency rooms are open, but patients still can’t book appointments or request refills through MyChart...."
+    },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -63,51 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a smal..."
-    },
-    {
-      "title": "Algorand Tests More Quantum-Resistant Transaction Signatures",
-      "link": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
-      "pubDate": "2026-12-24T17:56:00.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "FNet supports nine native signing methods for single-signer accounts, compared with two on mainnet. An upgrade would let holders switch without moving funds...."
-    },
-    {
-      "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
-      "link": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
-      "pubDate": "2026-12-24T16:54:37.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Microsoft recommends workarounds for affected Windows 11 and Windows Server systems while it develops a security update...."
-    },
-    {
-      "title": "Kamino Says $19M Called Back From Commodity Loans",
-      "link": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
-      "pubDate": "2026-12-24T16:22:40.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available...."
-    },
-    {
-      "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
-      "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
-      "pubDate": "2026-12-24T15:50:09.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum...."
-    },
-    {
-      "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
-      "link": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
-      "pubDate": "2026-12-24T15:48:21.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday’s rebound and outpacing the Nasdaq-100...."
     },
     {
       "title": "Build a cryptographic inventory with Cryptogrep",
