@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:37:36.108Z",
+  "lastUpdated": "2026-12-27T21:51:45.528Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
-      "link": "https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack",
-      "pubDate": "2026-12-27T08:21:50.000Z",
+      "title": "Trump Says He Won’t Sign China Chip Export Bill",
+      "link": "https://thedefiant.io/frontier/regulation/trump-says-he-won-t-sign-china-chip-export-bill",
+      "pubDate": "2026-12-27T21:37:22.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The company behind STEPN says affected users don’t need to file a claim and warns against links asking them to connect a wallet...."
+      "summary": "The bill can become law without his signature after a Jan. 1 deadline, two days before the Senate is scheduled to adjourn for the term...."
     },
     {
-      "title": "Paribu Links $13.6 Million Theft to Security Tool Flaw",
-      "link": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
-      "pubDate": "2026-12-27T06:33:05.000Z",
+      "title": "Austin Griffith Reports Clawd Wallet Drain, Flags GitHub Risk",
+      "link": "https://thedefiant.io/news/hacks/austin-griffith-reports-clawd-wallet-drain-flags-github-risk",
+      "pubDate": "2026-12-27T20:52:30.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The exchange says its custody system blocked 214 more withdrawal requests. CEO Yasin Oral said the findings pointed to AI use, but the report did not identify a..."
+      "summary": "The Ethereum developer said attackers reached his AI agent setup and warned users not to trust any token launch that appears to come from him...."
     },
     {
-      "title": "Samani-Linked Wallets Send 180,509 SOL to FalconX",
-      "link": "https://thedefiant.io/news/markets/samani-linked-wallets-send-180-509-sol-to-falconx",
-      "pubDate": "2026-12-27T06:22:40.000Z",
+      "title": "USDC Falls Below Half of Solana’s Stablecoin Market",
+      "link": "https://thedefiant.io/news/markets/usdc-falls-below-half-of-solana-s-stablecoin-market",
+      "pubDate": "2026-12-27T20:47:28.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The two wallets sent about 1.91 million SOL to FalconX and Wintermute from Nov. 27 to Dec. 26. The deposits do not establish a sale...."
+      "summary": "USDC’s circulating supply on Solana fell 36% from Jan. 1 to Dec. 27, while the market value of all other stablecoins on the network rose by about $1.9 billion...."
     },
     {
-      "title": "FT Links AI Tools to South Korean Bank Breaches",
-      "link": "https://thedefiant.io/frontier/ai/ft-links-ai-tools-to-south-korean-bank-breaches",
-      "pubDate": "2026-12-27T06:20:31.000Z",
+      "title": "WalletConnect Warns of Phishing After Data Breach",
+      "link": "https://thedefiant.io/news/security/walletconnect-warns-of-phishing-after-data-breach",
+      "pubDate": "2026-12-27T20:47:06.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The newspaper reported that one person breached up to nine banks. South Korea’s financial regulator said on Oct. 14 that no breaches involving credit card numbe..."
+      "summary": "The breach exposed personal details of some Pay users and records tied to two dashboards. WalletConnect said it found no evidence that any wallet connection or..."
     },
     {
-      "title": "Orlando Health Links Cyberattack to AI Hacking Tool",
-      "link": "https://thedefiant.io/frontier/hacks/orlando-health-links-cyberattack-to-ai-hacking-tool",
-      "pubDate": "2026-12-27T06:18:09.000Z",
+      "title": "Binance to End Deposits and Withdrawals via Scroll",
+      "link": "https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll",
+      "pubDate": "2026-12-27T20:46:45.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The hospital group says its Florida emergency rooms are open, but patients still can’t book appointments or request refills through MyChart...."
+      "summary": "The exchange plans to move SCR deposits and withdrawals to Ethereum and says SCR trading will continue during the migration...."
     },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
