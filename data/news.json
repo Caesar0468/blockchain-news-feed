@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:39:18.429Z",
+  "lastUpdated": "2026-12-28T15:30:17.048Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,22 +20,85 @@
   },
   "items": [
     {
-      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Case",
-      "link": "https://thedefiant.io/frontier/regulation/singapore-charges-megaspeed-in-162m-nvidia-server-case",
-      "pubDate": "2026-12-28T04:19:43.000Z",
+      "title": "Pentagon Decides to Drop CXMT From Chinese Military List",
+      "link": "https://thedefiant.io/frontier/regulation/pentagon-decides-to-drop-cxmt-from-chinese-military-list",
+      "pubDate": "2026-12-28T14:13:51.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The two counts concern the alleged transfer of criminal proceeds. A Singapore court adjourned the case until Feb. 22 after Megaspeed’s lawyer asked for time to..."
+      "summary": "The delisting will lift a Pentagon procurement barrier once it takes effect. It does not change Commerce export controls or a separate law that restricts certai..."
     },
     {
-      "title": "China Submits Comprehensive AI Bill for First Review",
-      "link": "https://thedefiant.io/frontier/regulation/china-submits-comprehensive-ai-bill-for-first-review",
-      "pubDate": "2026-12-28T03:13:24.000Z",
+      "title": "Metis Plans Automatic 1:1 Conversion for Regular Wallets",
+      "link": "https://thedefiant.io/news/tokens/metis-plans-automatic-1-1-conversion-for-regular-wallets",
+      "pubDate": "2026-12-28T13:44:33.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The 81-article draft would create tiers of oversight and spell out legal liability for failing to meet AI safety obligations...."
+      "summary": "Eligible smart contracts would keep WrappedMetis. Metis urged DeFi teams to check whether their apps can handle native balances before the upgrade...."
+    },
+    {
+      "title": "Ethena Adds USAT as a USDe Backing and Redemption Asset",
+      "link": "https://thedefiant.io/news/defi/ethena-adds-usat-as-a-usde-backing-and-redemption-asset",
+      "pubDate": "2026-12-28T13:37:34.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Ethena’s Risk Committee recommended a $100 million initial cap, citing thin trading liquidity and reliance on Anchorage Digital Bank for large redemptions...."
+    },
+    {
+      "title": "Strategy Raises $300M, Skips Bitcoin Buys for a Week",
+      "link": "https://thedefiant.io/news/cefi/strategy-raises-300m-skips-bitcoin-buys-for-a-week",
+      "pubDate": "2026-12-28T13:05:37.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The company spent $242.6 million buying back its Stretch preferred stock and held its bitcoin balance steady at 855,000...."
+    },
+    {
+      "title": "Scam Sniffer Flags Suspected Ultron Bridge Withdrawals",
+      "link": "https://thedefiant.io/news/hacks/scam-sniffer-flags-suspected-ultron-bridge-withdrawals",
+      "pubDate": "2026-12-28T12:45:42.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The transfers went to one address across five blockchains. The recipient later swapped about 125,793 USDT for ETH...."
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "pubDate": "2026-12-28T05:46:55.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass wor..."
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "pubDate": "2026-12-28T04:34:56.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last w..."
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "pubDate": "2026-12-28T04:16:20.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket co..."
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "pubDate": "2026-12-28T03:49:24.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, accordin..."
     },
     {
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
@@ -45,69 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it,..."
-    },
-    {
-      "title": "Curve DAO Opens Six Votes to ‘Soft-Pause’ 100 Pools",
-      "link": "https://thedefiant.io/news/defi/curve-dao-opens-six-votes-to-soft-pause-100-pools",
-      "pubDate": "2026-12-27T23:25:07.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The proposals would stop older pools from automatically shifting where they concentrate liquidity, while leaving swaps, deposits and withdrawals open...."
-    },
-    {
-      "title": "Trump Says He Won’t Sign China Chip Export Bill",
-      "link": "https://thedefiant.io/frontier/regulation/trump-says-he-won-t-sign-china-chip-export-bill",
-      "pubDate": "2026-12-27T21:37:22.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The bill can become law without his signature after a Jan. 1 deadline, two days before the Senate is scheduled to adjourn for the term...."
-    },
-    {
-      "title": "Austin Griffith Reports Clawd Wallet Drain, Flags GitHub Risk",
-      "link": "https://thedefiant.io/news/hacks/austin-griffith-reports-clawd-wallet-drain-flags-github-risk",
-      "pubDate": "2026-12-27T20:52:30.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The Ethereum developer said attackers reached his AI agent setup and warned users not to trust any token launch that appears to come from him...."
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "pubDate": "2026-12-26T08:47:44.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction d..."
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "pubDate": "2026-12-26T06:46:11.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a..."
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "pubDate": "2026-12-25T22:10:54.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to..."
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "pubDate": "2026-12-25T18:28:52.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's netwo..."
     },
     {
       "title": "Build a cryptographic inventory with Cryptogrep",
