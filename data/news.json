@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T14:29:57.175Z",
+  "lastUpdated": "2026-12-29T23:02:38.497Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,76 @@
   },
   "items": [
     {
-      "title": "Google Says Gemini 4 Code Was Stolen in Test System Breach",
-      "link": "https://thedefiant.io/frontier/ai/google-says-gemini-4-code-was-stolen-in-test-system-breach",
-      "pubDate": "2026-12-29T14:28:40.000Z",
+      "title": "White House Calls for Security Missions Near the Moon",
+      "link": "https://thedefiant.io/frontier/technology/white-house-calls-for-security-missions-near-the-moon",
+      "pubDate": "2026-12-29T22:51:40.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Alphabet disclosed the break-in in an SEC filing. Google said it found no signs of model tampering or unauthorized access to customer, user or training data...."
+      "summary": "The strategy calls for offensive and defensive space operations, an AI-enabled military network and more capacity at US spaceports...."
     },
     {
-      "title": "Citrix Confirms Customer Data Theft in Cloud Breach",
-      "link": "https://thedefiant.io/frontier/technology/citrix-confirms-customer-data-theft-in-cloud-breach",
-      "pubDate": "2026-12-29T14:24:26.000Z",
+      "title": "Major Linux Distributions Patch 26-Year-Old Glibc Flaw",
+      "link": "https://thedefiant.io/frontier/technology/major-linux-distributions-patch-26-year-old-glibc-flaw",
+      "pubDate": "2026-12-29T22:40:59.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Citrix says the Christmas Eve breach affected some Endpoint Management cloud customers, but it urges every customer of the service to rotate credentials...."
+      "summary": "An attacker needs local access to gain full control through the flaw. Ubuntu, Debian, Red Hat and SUSE have shipped fixes for some releases...."
     },
     {
-      "title": "AI Teams With Direct Chat Lead Letta’s Inference Test",
-      "link": "https://thedefiant.io/frontier/ai/ai-teams-with-direct-chat-lead-letta-s-inference-test",
-      "pubDate": "2026-12-29T14:11:03.000Z",
+      "title": "Zcash Holders Reject 44 of 55 Funding Requests",
+      "link": "https://thedefiant.io/news/blockchains/zcash-holders-reject-44-of-55-funding-requests",
+      "pubDate": "2026-12-29T21:42:01.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Letta’s scripted setup cost less in an Astra comparison and took the top memory score with Gemini...."
+      "summary": "Voters approved $1.77 million, led by grants for voting software and the Vizor wallet, but turned down $950,000 for core protocol work...."
     },
     {
-      "title": "Ripio CEO Says Device Intrusion Prompted Service Halt",
-      "link": "https://thedefiant.io/news/security/ripio-ceo-says-device-intrusion-prompted-service-halt",
-      "pubDate": "2026-12-29T13:50:01.000Z",
+      "title": "Oh My Pi Missed Its AI Reviewer's Call for a Human",
+      "link": "https://thedefiant.io/frontier/ai/oh-my-pi-missed-its-ai-reviewer-s-call-for-a-human",
+      "pubDate": "2026-12-29T21:11:46.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Buying and selling have resumed, and withdrawals are due back by the end of Tuesday, CEO Sebastián Serrano said...."
+      "summary": "An authorized test reached the coding agent’s main branch 26 days later. The team patched the flaw and added human approval for npm and Homebrew releases...."
     },
     {
-      "title": "SpaceX Seeks FCC Approval for Lunarlink Moon Network",
-      "link": "https://thedefiant.io/frontier/infrastructure/spacex-seeks-fcc-approval-for-lunarlink-moon-network",
-      "pubDate": "2026-12-29T13:40:21.000Z",
+      "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
+      "pubDate": "2026-12-29T21:08:15.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The proposed network would use laser links to existing Starlink satellites for most of the data it sends back to Earth...."
+      "summary": "The New Development Bank’s $35 billion high case is for total financing approvals through 2031, not a target for the platform...."
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "pubDate": "2026-12-29T16:11:48.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemin..."
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "pubDate": "2026-12-29T16:11:45.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code fr..."
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "pubDate": "2026-12-29T16:07:53.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualiz..."
     },
     {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -81,33 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code exe..."
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "pubDate": "2026-12-29T12:15:11.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set..."
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "pubDate": "2026-12-29T12:03:05.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile..."
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "pubDate": "2026-12-29T07:50:25.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild...."
     },
     {
       "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
