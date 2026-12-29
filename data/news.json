@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T01:28:03.028Z",
+  "lastUpdated": "2026-12-29T14:29:57.175Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,94 +20,103 @@
   },
   "items": [
     {
-      "title": "Ansible Galaxy Taken Offline After Security Incident",
-      "link": "https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident",
-      "pubDate": "2026-12-29T01:26:51.000Z",
+      "title": "Google Says Gemini 4 Code Was Stolen in Test System Breach",
+      "link": "https://thedefiant.io/frontier/ai/google-says-gemini-4-code-was-stolen-in-test-system-breach",
+      "pubDate": "2026-12-29T14:28:40.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Lava Labs says the public automation registry was breached and urges operators to verify packages downloaded since Dec. 7, including copies pulled through mirro..."
+      "summary": "Alphabet disclosed the break-in in an SEC filing. Google said it found no signs of model tampering or unauthorized access to customer, user or training data...."
     },
     {
-      "title": "Wyoming Declares State of Emergency After Cyberattacks",
-      "link": "https://thedefiant.io/frontier/technology/wyoming-declares-state-of-emergency-after-cyberattacks",
-      "pubDate": "2026-12-29T01:26:05.000Z",
+      "title": "Citrix Confirms Customer Data Theft in Cloud Breach",
+      "link": "https://thedefiant.io/frontier/technology/citrix-confirms-customer-data-theft-in-cloud-breach",
+      "pubDate": "2026-12-29T14:24:26.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Five National Guard personnel began state active duty as officials confirmed that some personal information was stolen...."
+      "summary": "Citrix says the Christmas Eve breach affected some Endpoint Management cloud customers, but it urges every customer of the service to rotate credentials...."
     },
     {
-      "title": "Artemis Shuts Crypto Data Platform in Token Terminal Handoff",
-      "link": "https://thedefiant.io/news/infrastructure/artemis-shuts-crypto-data-platform-in-token-terminal-handoff",
-      "pubDate": "2026-12-29T00:01:29.000Z",
+      "title": "AI Teams With Direct Chat Lead Letta’s Inference Test",
+      "link": "https://thedefiant.io/frontier/ai/ai-teams-with-direct-chat-lead-letta-s-inference-test",
+      "pubDate": "2026-12-29T14:11:03.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The dashboard, spreadsheet plug-in and data feeds closed Dec. 28, but Artemis says select protocol pages will stay online through April 2027...."
+      "summary": "Letta’s scripted setup cost less in an Astra comparison and took the top memory score with Gemini...."
     },
     {
-      "title": "Ripio Users Report Withdrawal Problems During Maintenance",
-      "link": "https://thedefiant.io/news/cefi/ripio-users-report-withdrawal-problems-during-maintenance",
-      "pubDate": "2026-12-28T23:21:32.000Z",
+      "title": "Ripio CEO Says Device Intrusion Prompted Service Halt",
+      "link": "https://thedefiant.io/news/security/ripio-ceo-says-device-intrusion-prompted-service-halt",
+      "pubDate": "2026-12-29T13:50:01.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The crypto exchange listed wallet transfers and its card as under maintenance, with work scheduled to end Tuesday at 12:19 p.m. ET...."
+      "summary": "Buying and selling have resumed, and withdrawals are due back by the end of Tuesday, CEO Sebastián Serrano said...."
     },
     {
-      "title": "Putin Signs Law Targeting Unregistered Crypto Mining",
-      "link": "https://thedefiant.io/news/regulation/putin-signs-law-targeting-unregistered-crypto-mining",
-      "pubDate": "2026-12-28T23:02:07.000Z",
+      "title": "SpaceX Seeks FCC Approval for Lunarlink Moon Network",
+      "link": "https://thedefiant.io/frontier/infrastructure/spacex-seeks-fcc-approval-for-lunarlink-moon-network",
+      "pubDate": "2026-12-29T13:40:21.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The law also covers operators who provide mining infrastructure services without being on the operators’ register, if the activity meets an income or damage thr..."
+      "summary": "The proposed network would use laser links to existing Starlink satellites for most of the data it sends back to Earth...."
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "pubDate": "2026-12-28T17:00:39.000Z",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "pubDate": "2026-12-29T12:46:39.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank detail..."
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs,..."
     },
     {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "pubDate": "2026-12-28T16:27:40.000Z",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "pubDate": "2026-12-29T12:31:15.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial..."
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code exe..."
     },
     {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "pubDate": "2026-12-28T16:09:24.000Z",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "pubDate": "2026-12-29T12:15:11.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, accordin..."
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set..."
     },
     {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "pubDate": "2026-12-28T16:04:50.000Z",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "pubDate": "2026-12-29T12:03:05.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to dist..."
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile..."
     },
     {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "pubDate": "2026-12-28T15:47:05.000Z",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "pubDate": "2026-12-29T07:50:25.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack..."
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild...."
+    },
+    {
+      "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
+      "link": "https://blog.ethereum.org/en/2026/12/29/cl-upgrade-jan727",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "If you run an Ethereum node or validator, update your consensus client before January 7, 2027 at 06:27:35 UTC. If you run validators, update both your beacon no..."
     },
     {
       "title": "Build a cryptographic inventory with Cryptogrep",
@@ -234,15 +243,6 @@
       "category": "Security Research",
       "type": "cybersecurity",
       "summary": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attack..."
-    },
-    {
-      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
-      "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "source": "Project Zero",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manual..."
     }
   ]
 }
