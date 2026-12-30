@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T04:50:33.003Z",
+  "lastUpdated": "2026-12-30T13:37:58.965Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,22 +20,76 @@
   },
   "items": [
     {
-      "title": "Samsung Shares Head for Worst Quarter Since 2000",
-      "link": "https://thedefiant.io/frontier/markets/samsung-shares-head-for-worst-quarter-since-2000",
-      "pubDate": "2026-12-30T03:43:13.000Z",
+      "title": "Bittensor Co-Founder Reports 91,000 TAO Recovered",
+      "link": "https://thedefiant.io/news/hacks/bittensor-co-founder-reports-91-000-tao-recovered",
+      "pubDate": "2026-12-30T13:26:09.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The stock fell about 35% from its September close, even as Samsung's latest earnings showed record profits for its memory business...."
+      "summary": "Const pledged to compensate users for funds that could not be recovered. He said about 159,000 TAO had left the network, which was still paused Wednesday mornin..."
     },
     {
-      "title": "Coinbase Estimates $87.5M Loss From Its Solana Deposit Bug",
-      "link": "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
-      "pubDate": "2026-12-30T03:37:11.000Z",
+      "title": "NRG Signs Texas Data Center Deal Backed by New Gas Plant",
+      "link": "https://thedefiant.io/frontier/infrastructure/nrg-signs-texas-data-center-deal-backed-by-new-gas-plant",
+      "pubDate": "2026-12-30T13:08:39.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The exchange says it patched the flaw after an attacker withdrew company funds against deposits Coinbase never received. No customer funds were affected, it sai..."
+      "summary": "The planned 1.2-gigawatt plant near Donie would serve an unnamed cloud and AI provider, with 200 megawatts of capacity available to the Texas grid...."
+    },
+    {
+      "title": "Aave Clears Kelp Exploit Bad Debt on Ethereum",
+      "link": "https://thedefiant.io/news/defi/aave-clears-kelp-exploit-bad-debt-on-ethereum",
+      "pubDate": "2026-12-30T13:01:45.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The settlement covered roughly $84 million in wrapped ether. A separate shortfall of about 29,835 WETH remains on Arbitrum...."
+    },
+    {
+      "title": "Binance Says Security Reviews Continue After $6.34B Hack",
+      "link": "https://thedefiant.io/news/cefi/binance-says-security-reviews-continue-after-6-34b-hack",
+      "pubDate": "2026-12-30T12:55:20.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The exchange says it rebuilt the systems affected by the breach. A separate move to new cold-wallet addresses is still under way...."
+    },
+    {
+      "title": "snarkJS Plans to Make BLS12-381 Its Default Curve",
+      "link": "https://thedefiant.io/news/security/snarkjs-plans-to-make-bls12-381-its-default-curve",
+      "pubDate": "2026-12-30T12:52:47.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The zero-knowledge toolkit still supports BN128 for existing projects. A public setup ceremony for its recommended replacement had logged 19 contributions by De..."
+    },
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "pubDate": "2026-12-30T11:42:48.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide ra..."
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "pubDate": "2026-12-30T07:57:59.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected..."
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "pubDate": "2026-12-30T05:18:45.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss superviso..."
     },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -47,33 +101,6 @@
       "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a secu..."
     },
     {
-      "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
-      "link": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
-      "pubDate": "2026-12-30T00:39:23.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "IBIT made up roughly half of the open interest in Glassnode’s comparison, putting a single US-listed product on par with four crypto exchanges combined...."
-    },
-    {
-      "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
-      "pubDate": "2026-12-30T00:39:06.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Trading in the three US funds is expected to end Jan. 28. Investors who keep their shares will be cashed out at the funds’ Feb. 4 net asset value...."
-    },
-    {
-      "title": "Brazil’s Crypto Transfer Hold Takes Effect Jan. 1",
-      "link": "https://thedefiant.io/news/regulation/brazil-s-crypto-transfer-hold-takes-effect-jan-1",
-      "pubDate": "2026-12-30T00:06:33.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The 24-hour clock starts when funds arrive, not when a customer asks to withdraw. The $10,000 threshold can be crossed in one transaction or over the course of..."
-    },
-    {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "pubDate": "2026-12-29T16:11:48.000Z",
@@ -81,33 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemin..."
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "pubDate": "2026-12-29T16:11:45.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code fr..."
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "pubDate": "2026-12-29T16:07:53.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualiz..."
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "pubDate": "2026-12-29T12:46:39.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs,..."
     },
     {
       "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
