@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T23:02:38.497Z",
+  "lastUpdated": "2026-12-30T04:50:33.003Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,58 @@
   },
   "items": [
     {
-      "title": "White House Calls for Security Missions Near the Moon",
-      "link": "https://thedefiant.io/frontier/technology/white-house-calls-for-security-missions-near-the-moon",
-      "pubDate": "2026-12-29T22:51:40.000Z",
+      "title": "Samsung Shares Head for Worst Quarter Since 2000",
+      "link": "https://thedefiant.io/frontier/markets/samsung-shares-head-for-worst-quarter-since-2000",
+      "pubDate": "2026-12-30T03:43:13.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The strategy calls for offensive and defensive space operations, an AI-enabled military network and more capacity at US spaceports...."
+      "summary": "The stock fell about 35% from its September close, even as Samsung's latest earnings showed record profits for its memory business...."
     },
     {
-      "title": "Major Linux Distributions Patch 26-Year-Old Glibc Flaw",
-      "link": "https://thedefiant.io/frontier/technology/major-linux-distributions-patch-26-year-old-glibc-flaw",
-      "pubDate": "2026-12-29T22:40:59.000Z",
+      "title": "Coinbase Estimates $87.5M Loss From Its Solana Deposit Bug",
+      "link": "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
+      "pubDate": "2026-12-30T03:37:11.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "An attacker needs local access to gain full control through the flaw. Ubuntu, Debian, Red Hat and SUSE have shipped fixes for some releases...."
+      "summary": "The exchange says it patched the flaw after an attacker withdrew company funds against deposits Coinbase never received. No customer funds were affected, it sai..."
     },
     {
-      "title": "Zcash Holders Reject 44 of 55 Funding Requests",
-      "link": "https://thedefiant.io/news/blockchains/zcash-holders-reject-44-of-55-funding-requests",
-      "pubDate": "2026-12-29T21:42:01.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Voters approved $1.77 million, led by grants for voting software and the Vizor wallet, but turned down $950,000 for core protocol work...."
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "pubDate": "2026-12-30T02:38:42.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a secu..."
     },
     {
-      "title": "Oh My Pi Missed Its AI Reviewer's Call for a Human",
-      "link": "https://thedefiant.io/frontier/ai/oh-my-pi-missed-its-ai-reviewer-s-call-for-a-human",
-      "pubDate": "2026-12-29T21:11:46.000Z",
+      "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
+      "link": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
+      "pubDate": "2026-12-30T00:39:23.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "An authorized test reached the coding agent’s main branch 26 days later. The team patched the flaw and added human approval for npm and Homebrew releases...."
+      "summary": "IBIT made up roughly half of the open interest in Glassnode’s comparison, putting a single US-listed product on par with four crypto exchanges combined...."
     },
     {
-      "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
-      "pubDate": "2026-12-29T21:08:15.000Z",
+      "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
+      "pubDate": "2026-12-30T00:39:06.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The New Development Bank’s $35 billion high case is for total financing approvals through 2031, not a target for the platform...."
+      "summary": "Trading in the three US funds is expected to end Jan. 28. Investors who keep their shares will be cashed out at the funds’ Feb. 4 net asset value...."
+    },
+    {
+      "title": "Brazil’s Crypto Transfer Hold Takes Effect Jan. 1",
+      "link": "https://thedefiant.io/news/regulation/brazil-s-crypto-transfer-hold-takes-effect-jan-1",
+      "pubDate": "2026-12-30T00:06:33.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The 24-hour clock starts when funds arrive, not when a customer asks to withdraw. The $10,000 threshold can be crossed in one transaction or over the course of..."
     },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -99,15 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs,..."
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "pubDate": "2026-12-29T12:31:15.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code exe..."
     },
     {
       "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
