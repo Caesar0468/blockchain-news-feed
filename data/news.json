@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:38:42.829Z",
+  "lastUpdated": "2026-12-31T04:54:47.315Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,76 @@
   },
   "items": [
     {
-      "title": "Sri Lanka Clears EHang’s Pilotless Air Taxis for Paid Flights",
-      "link": "https://thedefiant.io/frontier/technology/sri-lanka-clears-ehang-s-pilotless-air-taxis-for-paid-flights",
-      "pubDate": "2026-12-30T23:36:35.000Z",
+      "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+      "link": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal",
+      "pubDate": "2026-12-31T03:01:09.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The regulator’s chairman bought a ticket for a flight at the award ceremony, but EHang’s planned tourist service at Sigiriya is subject to regulatory approvals...."
+      "summary": "The memory chipmaker plans to pay for deep ultraviolet scanners as they arrive, with the final delivery expected at the end of 2028...."
     },
     {
-      "title": "Trump Signs Law Requiring FAA Supersonic Noise Rules",
-      "link": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules",
-      "pubDate": "2026-12-30T22:11:03.000Z",
+      "title": "Variational Opens All New Omni Accounts on Circle’s Arc",
+      "link": "https://thedefiant.io/news/defi/variational-opens-all-new-omni-accounts-on-circle-s-arc",
+      "pubDate": "2026-12-31T02:44:20.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The FAA has two years to issue a noise-based certification rule. The longstanding US restriction on routine supersonic flights over land remains in effect...."
+      "summary": "New traders can fund accounts with USDC from four networks. Existing deposits and positions stay on Arbitrum until a later phase...."
     },
     {
-      "title": "Chainalysis Links Bittensor Theft to SynFutures Attack",
-      "link": "https://thedefiant.io/news/hacks/chainalysis-links-bittensor-theft-to-synfutures-attack",
-      "pubDate": "2026-12-30T21:58:31.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Ethereum records show about 7,871 ETH went to two addresses. Chainalysis says the funds came from TAO sales and were worth roughly $12.4 million...."
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "pubDate": "2026-12-31T02:17:50.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disall..."
     },
     {
-      "title": "Riot Extends $573M Data Center Credit at Higher Cost",
-      "link": "https://thedefiant.io/news/markets/riot-extends-573m-data-center-credit-at-higher-cost",
-      "pubDate": "2026-12-30T21:42:04.000Z",
+      "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
+      "link": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users",
+      "pubDate": "2026-12-31T01:24:50.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The bitcoin miner reported $20.8 million outstanding at the end of September. The amendment moves the Rockdale facility’s maturity into 2027 without raising its..."
+      "summary": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog...."
     },
     {
-      "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
-      "link": "https://thedefiant.io/news/hacks/mazrael-says-bone-stakers-are-covered-after-exploit",
-      "pubDate": "2026-12-30T21:38:34.000Z",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "pubDate": "2026-12-31T01:18:44.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where w..."
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "pubDate": "2026-12-31T01:14:13.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became..."
+    },
+    {
+      "title": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
+      "link": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold",
+      "pubDate": "2026-12-31T01:09:19.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Shiba Inu contributor said about 14.6 million BONE had been moved to safety. Staking withdrawals remain paused, with no restart date...."
+      "summary": "The government singled out banks, energy companies and telecoms as targets of concern and urged operators to update systems and test emergency plans...."
+    },
+    {
+      "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
+      "link": "https://thedefiant.io/frontier/ai/chinese-banks-bring-back-manual-checks-after-payment-thefts",
+      "pubDate": "2026-12-31T00:48:10.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Some transfers sent straight from company software to banks now face human review. Chinese police said hackers used AI to look for weaknesses in business softwa..."
     },
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -81,33 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information an..."
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "pubDate": "2026-12-30T11:42:48.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide ra..."
-    },
-    {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "pubDate": "2026-12-30T07:57:59.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected..."
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "pubDate": "2026-12-30T05:18:45.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss superviso..."
     },
     {
       "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
