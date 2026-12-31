@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T13:51:26.494Z",
+  "lastUpdated": "2026-12-31T23:07:41.479Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,58 @@
   },
   "items": [
     {
-      "title": "Report: Ripio Intrusion Reached Internal and Cloud Systems",
-      "link": "https://thedefiant.io/news/security/report-ripio-intrusion-reached-internal-and-cloud-systems",
-      "pubDate": "2026-12-31T13:28:45.000Z",
+      "title": "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6%",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-44-in-2026-while-the-s-p-500-gains-6",
+      "pubDate": "2026-12-31T22:06:39.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Ripio told Argentina’s securities regulator it had not confirmed access to customer data, Clarín reported. Its CEO had said no personal data was accessed...."
+      "summary": "The US stock benchmark outperformed Bitcoin by nearly 50 percentage points, using the same 4 p.m. ET year-end cutoff for both...."
     },
     {
-      "title": "Morpho’s TVL Jumps on Stable and X Layer as Total Falls",
-      "link": "https://thedefiant.io/news/defi/morpho-s-tvl-jumps-on-stable-and-x-layer-as-total-falls",
-      "pubDate": "2026-12-31T13:14:38.000Z",
+      "title": "Coinbase’s Dec. 31 Cutoff for Costs on Your Form 1099-DA",
+      "link": "https://thedefiant.io/news/regulation/coinbase-s-dec-31-cutoff-for-costs-on-your-form-1099-da",
+      "pubDate": "2026-12-31T21:17:58.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The lending protocol’s dollar value locked rose 56% on X Layer in the final week of the 30-day period ending Dec. 30, while it held nearly flat on Stable...."
+      "summary": "For reportable sales of crypto transferred in, Coinbase sends the IRS the proceeds but not the purchase costs customers enter...."
     },
     {
-      "title": "Ethereum’s Share of USDe Falls as Circulating Supply Grows",
-      "link": "https://thedefiant.io/news/defi/ethereum-s-share-of-usde-falls-as-circulating-supply-grows",
-      "pubDate": "2026-12-31T13:12:28.000Z",
+      "title": "Grok 5 Scores 60 Against Grok 4.7’s 34 in Independent Test",
+      "link": "https://thedefiant.io/frontier/ai/grok-5-scores-60-against-grok-4-7-s-34-in-independent-test",
+      "pubDate": "2026-12-31T21:03:40.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "USDe circulation rose 171% on Avalanche and 339% on Base over 30 days. Lending contracts held large balances on both networks...."
+      "summary": "Grok 5’s high and max settings both scored 60. Artificial Analysis estimated a 57% lower benchmark cost per task at high than at max...."
     },
     {
-      "title": "Google Targets January for Android Post-Quantum Upgrade",
-      "link": "https://thedefiant.io/frontier/technology/google-targets-january-for-android-post-quantum-upgrade",
-      "pubDate": "2026-12-31T13:08:15.000Z",
+      "title": "Two Zcash-Linked Stocks Outpace ZEC in Year-End Rally",
+      "link": "https://thedefiant.io/converge/markets/two-zcash-linked-stocks-outpace-zec-in-year-end-rally",
+      "pubDate": "2026-12-31T20:48:12.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The Google Play system update is planned for supported devices running Android 12 or newer. The added protection depends on the app and the server it connects t..."
+      "summary": "Cypherpunk already holds and mines Zcash. HeartSciences’ exposure hinges on a proposed merger with miner Fortitude...."
     },
     {
-      "title": "Bitcoin Edges Up as S&P 500 Slips, Then Jumps Overnight",
-      "link": "https://thedefiant.io/news/markets/bitcoin-edges-up-as-s-p-500-slips-then-jumps-overnight",
-      "pubDate": "2026-12-31T12:36:06.000Z",
+      "title": "Draft Would Route Onchain DNS Imports Directly to ENSv2",
+      "link": "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2",
+      "pubDate": "2026-12-31T20:29:30.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Most of bitcoin’s 6.5% gain from Tuesday’s close came after Wednesday’s regular US stock session ended...."
+      "summary": "Registry operators could claim their domain endings in ENS with two DNS proofs instead of individual DAO votes, subject to a 14-day veto window...."
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "pubDate": "2026-12-31T15:17:26.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Centr..."
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -101,13 +110,13 @@
       "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer...."
     },
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "pubDate": "2026-12-31T02:17:50.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disall..."
+      "title": "0x00 Validators Are Going Away, Starting with Heze",
+      "link": "https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "Ethereum is retiring 0x00 (BLS) withdrawal credentials. Starting with the Heze network upgrade on the consensus layer, expected in 2027, Ethereum will no longer..."
     },
     {
       "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
@@ -234,15 +243,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place..."
-    },
-    {
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "pubDate": "2026-12-10T12:00:00.000Z",
-      "source": "Trail of Bits",
-      "category": "Security Research",
-      "type": "cybersecurity",
-      "summary": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attack..."
     }
   ]
 }
