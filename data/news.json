@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T04:54:47.315Z",
+  "lastUpdated": "2026-12-31T13:51:26.494Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,22 +20,85 @@
   },
   "items": [
     {
-      "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
-      "link": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal",
-      "pubDate": "2026-12-31T03:01:09.000Z",
+      "title": "Report: Ripio Intrusion Reached Internal and Cloud Systems",
+      "link": "https://thedefiant.io/news/security/report-ripio-intrusion-reached-internal-and-cloud-systems",
+      "pubDate": "2026-12-31T13:28:45.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The memory chipmaker plans to pay for deep ultraviolet scanners as they arrive, with the final delivery expected at the end of 2028...."
+      "summary": "Ripio told Argentina’s securities regulator it had not confirmed access to customer data, Clarín reported. Its CEO had said no personal data was accessed...."
     },
     {
-      "title": "Variational Opens All New Omni Accounts on Circle’s Arc",
-      "link": "https://thedefiant.io/news/defi/variational-opens-all-new-omni-accounts-on-circle-s-arc",
-      "pubDate": "2026-12-31T02:44:20.000Z",
+      "title": "Morpho’s TVL Jumps on Stable and X Layer as Total Falls",
+      "link": "https://thedefiant.io/news/defi/morpho-s-tvl-jumps-on-stable-and-x-layer-as-total-falls",
+      "pubDate": "2026-12-31T13:14:38.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "New traders can fund accounts with USDC from four networks. Existing deposits and positions stay on Arbitrum until a later phase...."
+      "summary": "The lending protocol’s dollar value locked rose 56% on X Layer in the final week of the 30-day period ending Dec. 30, while it held nearly flat on Stable...."
+    },
+    {
+      "title": "Ethereum’s Share of USDe Falls as Circulating Supply Grows",
+      "link": "https://thedefiant.io/news/defi/ethereum-s-share-of-usde-falls-as-circulating-supply-grows",
+      "pubDate": "2026-12-31T13:12:28.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "USDe circulation rose 171% on Avalanche and 339% on Base over 30 days. Lending contracts held large balances on both networks...."
+    },
+    {
+      "title": "Google Targets January for Android Post-Quantum Upgrade",
+      "link": "https://thedefiant.io/frontier/technology/google-targets-january-for-android-post-quantum-upgrade",
+      "pubDate": "2026-12-31T13:08:15.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The Google Play system update is planned for supported devices running Android 12 or newer. The added protection depends on the app and the server it connects t..."
+    },
+    {
+      "title": "Bitcoin Edges Up as S&P 500 Slips, Then Jumps Overnight",
+      "link": "https://thedefiant.io/news/markets/bitcoin-edges-up-as-s-p-500-slips-then-jumps-overnight",
+      "pubDate": "2026-12-31T12:36:06.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Most of bitcoin’s 6.5% gain from Tuesday’s close came after Wednesday’s regular US stock session ended...."
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "pubDate": "2026-12-31T11:54:01.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Acti..."
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "pubDate": "2026-12-31T08:51:31.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI..."
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "pubDate": "2026-12-31T08:48:35.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter,..."
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "pubDate": "2026-12-31T08:34:19.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer...."
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -45,69 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disall..."
-    },
-    {
-      "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
-      "link": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users",
-      "pubDate": "2026-12-31T01:24:50.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog...."
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "pubDate": "2026-12-31T01:18:44.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where w..."
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "pubDate": "2026-12-31T01:14:13.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became..."
-    },
-    {
-      "title": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
-      "link": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold",
-      "pubDate": "2026-12-31T01:09:19.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The government singled out banks, energy companies and telecoms as targets of concern and urged operators to update systems and test emergency plans...."
-    },
-    {
-      "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
-      "link": "https://thedefiant.io/frontier/ai/chinese-banks-bring-back-manual-checks-after-payment-thefts",
-      "pubDate": "2026-12-31T00:48:10.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "Some transfers sent straight from company software to banks now face human review. Chinese police said hackers used AI to look for weaknesses in business softwa..."
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "pubDate": "2026-12-30T15:18:58.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new find..."
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "pubDate": "2026-12-30T15:07:26.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information an..."
     },
     {
       "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
