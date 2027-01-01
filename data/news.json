@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T05:15:00.912Z",
+  "lastUpdated": "2027-01-01T14:27:55.338Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,94 +20,94 @@
   },
   "items": [
     {
-      "title": "AI Labs Enlist Outside Auditors Under White House Pact",
-      "link": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
-      "pubDate": "2027-01-01T05:12:02.000Z",
+      "title": "Washington Requires Hourly AI Companion Notices for Minors",
+      "link": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+      "pubDate": "2027-01-01T14:16:20.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The voluntary accord calls for reviewers to test whether labs’ safeguards work. It does not require them to publish their findings...."
+      "summary": "The law also requires operators to take reasonable steps to prevent bots from claiming to be human, even when users ask...."
     },
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "pubDate": "2027-01-01T02:03:26.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into..."
-    },
-    {
-      "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
-      "link": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
-      "pubDate": "2027-01-01T00:41:25.000Z",
+      "title": "California’s AI Workplace Surveillance Limits Take Effect",
+      "link": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
+      "pubDate": "2027-01-01T14:01:37.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch...."
+      "summary": "The law restricts employers’ use of AI-enabled workplace surveillance tools to infer employees’ emotions or collect neural data. The scope of its safety excepti..."
     },
     {
-      "title": "River AI Releases Its 2.66 Trillion-Parameter Model",
-      "link": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
-      "pubDate": "2027-01-01T00:31:28.000Z",
+      "title": "Polymarket Reports Deposit and Withdrawal Disruptions",
+      "link": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
+      "pubDate": "2027-01-01T13:57:36.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "River-1-Base is available for commercial use under River’s own license. The full download takes up 5.32 terabytes before developers load it into memory...."
+      "summary": "SOL and CASH deposits on Solana and deposits from Tron and HyperEVM were unavailable while Polymarket worked on a fix...."
     },
     {
-      "title": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
-      "link": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
-      "pubDate": "2027-01-01T00:20:05.000Z",
+      "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools",
+      "link": "https://thedefiant.io/frontier/ai/circle-test-ai-agents-scored-higher-with-usdc-budgets-and-purchasing-tools",
+      "pubDate": "2027-01-01T13:56:20.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts call..."
+      "summary": "Model inference and agent-purchased services cost 4.6 cents more per task on average in the funded setup. The test did not isolate the effect of paid data...."
     },
     {
-      "title": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
-      "link": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
-      "pubDate": "2027-01-01T00:06:15.000Z",
+      "title": "Bitcoin Core 32.2 Fixes Multisig Transaction Exports",
+      "link": "https://thedefiant.io/news/infrastructure/bitcoin-core-32-2-fixes-multisig-transaction-exports",
+      "pubDate": "2027-01-01T13:42:44.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Bitcoin fell 43.6% in 2026 on Coinbase Exchange, ending the year near $49,310 and leaving it 47.2% below its 2024 close...."
+      "summary": "The desktop wallet again exports transaction signing files in the older format. External signing software still needs to read the newer format...."
     },
     {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "pubDate": "2026-12-31T15:17:26.000Z",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "pubDate": "2027-01-01T11:30:00.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Centr..."
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous pen..."
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "pubDate": "2026-12-31T11:54:01.000Z",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "pubDate": "2027-01-01T11:20:28.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Acti..."
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligen..."
     },
     {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "pubDate": "2026-12-31T08:51:31.000Z",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "pubDate": "2027-01-01T10:32:44.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI..."
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days afte..."
     },
     {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "pubDate": "2026-12-31T08:48:35.000Z",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "pubDate": "2027-01-01T07:02:29.000Z",
       "source": "The Hacker News",
       "category": "Cybersecurity News",
       "type": "cybersecurity",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter,..."
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass ma..."
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "pubDate": "2027-01-01T06:54:38.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthoriz..."
     },
     {
       "title": "0x00 Validators Are Going Away, Starting with Heze",
@@ -173,15 +173,6 @@
       "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connec..."
     },
     {
-      "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
-      "pubDate": "2026-12-18T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulne..."
-    },
-    {
       "title": "What damage can you do with response header injection?",
       "link": "https://portswigger.net/research/response-header-injection",
       "pubDate": "2026-12-17T13:56:31.000Z",
@@ -189,42 +180,6 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poiso..."
-    },
-    {
-      "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
-      "pubDate": "2026-12-17T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to e..."
-    },
-    {
-      "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
-      "pubDate": "2026-12-17T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability..."
-    },
-    {
-      "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
-      "pubDate": "2026-12-17T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to e..."
-    },
-    {
-      "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
-      "pubDate": "2026-12-17T06:00:00.000Z",
-      "source": "Zero Day Initiative",
-      "category": "Vulnerability Research",
-      "type": "cybersecurity",
-      "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to ex..."
     },
     {
       "title": "Pwned as intended: weaponizing documentation at scale",
@@ -243,6 +198,51 @@
       "category": "Web Security",
       "type": "cybersecurity",
       "summary": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place..."
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "pubDate": "2026-12-10T12:00:00.000Z",
+      "source": "Trail of Bits",
+      "category": "Security Research",
+      "type": "cybersecurity",
+      "summary": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attack..."
+    },
+    {
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "source": "Project Zero",
+      "category": "Vulnerability Research",
+      "type": "cybersecurity",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manual..."
+    },
+    {
+      "title": "Introducing the Ethereum Kernel",
+      "link": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "source": "Ethereum Foundation",
+      "category": "Protocol Development",
+      "type": "blockchain",
+      "summary": "Ethereum runs on work most people never see: client software updated for every upgrade, testing that keeps hard forks smooth, and security bugs handled discreet..."
+    },
+    {
+      "title": "Racing past HTTPS-First",
+      "link": "https://portswigger.net/research/racing-past-https-first",
+      "pubDate": "2026-12-08T14:28:00.000Z",
+      "source": "PortSwigger Research",
+      "category": "Web Security",
+      "type": "cybersecurity",
+      "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a..."
+    },
+    {
+      "title": "A patching playbook built from 500+ merged fixes",
+      "link": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "pubDate": "2026-12-08T12:00:00.000Z",
+      "source": "Trail of Bits",
+      "category": "Security Research",
+      "type": "cybersecurity",
+      "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test..."
     }
   ]
 }
