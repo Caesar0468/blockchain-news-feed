@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:27:55.338Z",
+  "lastUpdated": "2027-01-01T23:13:58.999Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,49 @@
   },
   "items": [
     {
-      "title": "Washington Requires Hourly AI Companion Notices for Minors",
-      "link": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
-      "pubDate": "2027-01-01T14:16:20.000Z",
+      "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+      "pubDate": "2027-01-01T21:31:24.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The law also requires operators to take reasonable steps to prevent bots from claiming to be human, even when users ask...."
+      "summary": "Liquidation tracker Undertow reported $35.3 million in forced closures of bitcoin positions on Binance and Bybit in 15 minutes, nearly all of them bets on highe..."
     },
     {
-      "title": "California’s AI Workplace Surveillance Limits Take Effect",
-      "link": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
-      "pubDate": "2027-01-01T14:01:37.000Z",
+      "title": "Plaud Says Intruder Accessed Customer Voice Recordings",
+      "link": "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
+      "pubDate": "2027-01-01T21:21:33.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The law restricts employers’ use of AI-enabled workplace surveillance tools to infer employees’ emotions or collect neural data. The scope of its safety excepti..."
+      "summary": "The AI recorder maker is emailing customers in stages and expects to provide file details in its app to customers whose workspaces were affected...."
     },
     {
-      "title": "Polymarket Reports Deposit and Withdrawal Disruptions",
-      "link": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
-      "pubDate": "2027-01-01T13:57:36.000Z",
+      "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows",
+      "link": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
+      "pubDate": "2027-01-01T20:51:10.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "SOL and CASH deposits on Solana and deposits from Tron and HyperEVM were unavailable while Polymarket worked on a fix...."
+      "summary": "The funds saw $7.29 billion in net outflows in 2026 after taking in more than $56 billion in their first two years...."
     },
     {
-      "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools",
-      "link": "https://thedefiant.io/frontier/ai/circle-test-ai-agents-scored-higher-with-usdc-budgets-and-purchasing-tools",
-      "pubDate": "2027-01-01T13:56:20.000Z",
+      "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
+      "link": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+      "pubDate": "2027-01-01T20:21:24.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Model inference and agent-purchased services cost 4.6 cents more per task on average in the funded setup. The test did not isolate the effect of paid data...."
+      "summary": "Banks and nonbank payment providers must monitor for suspicious activity tied to overseas gambling and restrict or suspend services when the risk warrants it...."
     },
     {
-      "title": "Bitcoin Core 32.2 Fixes Multisig Transaction Exports",
-      "link": "https://thedefiant.io/news/infrastructure/bitcoin-core-32-2-fixes-multisig-transaction-exports",
-      "pubDate": "2027-01-01T13:42:44.000Z",
+      "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+      "link": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+      "pubDate": "2027-01-01T19:26:14.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The desktop wallet again exports transaction signing files in the older format. External signing software still needs to read the newer format...."
+      "summary": "Horizon keeps full support, while independent forks that modify Aave’s code or violate its licenses won’t get security patches from Aave DAO service providers b..."
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
