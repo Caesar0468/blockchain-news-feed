@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T23:07:41.479Z",
+  "lastUpdated": "2027-01-01T05:15:00.912Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,58 @@
   },
   "items": [
     {
-      "title": "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6%",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-44-in-2026-while-the-s-p-500-gains-6",
-      "pubDate": "2026-12-31T22:06:39.000Z",
+      "title": "AI Labs Enlist Outside Auditors Under White House Pact",
+      "link": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
+      "pubDate": "2027-01-01T05:12:02.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The US stock benchmark outperformed Bitcoin by nearly 50 percentage points, using the same 4 p.m. ET year-end cutoff for both...."
+      "summary": "The voluntary accord calls for reviewers to test whether labs’ safeguards work. It does not require them to publish their findings...."
     },
     {
-      "title": "Coinbase’s Dec. 31 Cutoff for Costs on Your Form 1099-DA",
-      "link": "https://thedefiant.io/news/regulation/coinbase-s-dec-31-cutoff-for-costs-on-your-form-1099-da",
-      "pubDate": "2026-12-31T21:17:58.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "For reportable sales of crypto transferred in, Coinbase sends the IRS the proceeds but not the purchase costs customers enter...."
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "pubDate": "2027-01-01T02:03:26.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into..."
     },
     {
-      "title": "Grok 5 Scores 60 Against Grok 4.7’s 34 in Independent Test",
-      "link": "https://thedefiant.io/frontier/ai/grok-5-scores-60-against-grok-4-7-s-34-in-independent-test",
-      "pubDate": "2026-12-31T21:03:40.000Z",
+      "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
+      "link": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+      "pubDate": "2027-01-01T00:41:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Grok 5’s high and max settings both scored 60. Artificial Analysis estimated a 57% lower benchmark cost per task at high than at max...."
+      "summary": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch...."
     },
     {
-      "title": "Two Zcash-Linked Stocks Outpace ZEC in Year-End Rally",
-      "link": "https://thedefiant.io/converge/markets/two-zcash-linked-stocks-outpace-zec-in-year-end-rally",
-      "pubDate": "2026-12-31T20:48:12.000Z",
+      "title": "River AI Releases Its 2.66 Trillion-Parameter Model",
+      "link": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
+      "pubDate": "2027-01-01T00:31:28.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Cypherpunk already holds and mines Zcash. HeartSciences’ exposure hinges on a proposed merger with miner Fortitude...."
+      "summary": "River-1-Base is available for commercial use under River’s own license. The full download takes up 5.32 terabytes before developers load it into memory...."
     },
     {
-      "title": "Draft Would Route Onchain DNS Imports Directly to ENSv2",
-      "link": "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2",
-      "pubDate": "2026-12-31T20:29:30.000Z",
+      "title": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
+      "link": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+      "pubDate": "2027-01-01T00:20:05.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Registry operators could claim their domain endings in ENS with two DNS proofs instead of individual DAO votes, subject to a 14-day veto window...."
+      "summary": "A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts call..."
+    },
+    {
+      "title": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
+      "link": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
+      "pubDate": "2027-01-01T00:06:15.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "Bitcoin fell 43.6% in 2026 on Coinbase Exchange, ending the year near $49,310 and leaving it 47.2% below its 2024 close...."
     },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -99,15 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter,..."
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "pubDate": "2026-12-31T08:34:19.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer...."
     },
     {
       "title": "0x00 Validators Are Going Away, Starting with Heze",
