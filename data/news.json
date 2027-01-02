@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T04:45:14.655Z",
+  "lastUpdated": "2027-01-02T12:58:24.669Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,76 @@
   },
   "items": [
     {
-      "title": "Zcash’s Shielded Transaction Share More Than Doubles",
-      "link": "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
-      "pubDate": "2027-01-02T04:26:47.000Z",
+      "title": "Zapier Urges Users to Replace Keys Pasted Into Zaps",
+      "link": "https://thedefiant.io/frontier/technology/zapier-urges-users-to-replace-keys-pasted-into-zaps",
+      "pubDate": "2027-01-02T12:49:26.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "ZecBlock data put the year-end share at 49%, below a reported majority, even as the amount of ZEC held in shielded pools fell...."
+      "summary": "Zapier says an intruder ran queries from March 30 to July 27, 2026. The dataset included settings from paused and deleted workflows...."
     },
     {
-      "title": "Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark",
-      "link": "https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark",
-      "pubDate": "2027-01-02T04:10:25.000Z",
+      "title": "Trump Crypto Records in Focus Ahead of Democratic House Takeover",
+      "link": "https://thedefiant.io/news/regulation/trump-crypto-records-in-focus-ahead-of-democratic-house-takeover",
+      "pubDate": "2027-01-02T12:39:00.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Artificial Analysis estimated 1.4 minutes per benchmark task for both models, at 47 cents for Grok 5 and 41 cents for Astra...."
+      "summary": "Rep. Robert Garcia’s Nov. 18 letters asked Eric Trump and Donald Trump Jr. to preserve records and cited their roles at World Liberty Financial. The letters wer..."
     },
     {
-      "title": "Alby Says It Shut Down Systems After a Security Breach",
-      "link": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
-      "pubDate": "2027-01-02T04:08:44.000Z",
-      "source": "The Defiant",
-      "category": "DeFi & Web3",
-      "type": "blockchain",
-      "summary": "The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users’ funds were taken...."
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "pubDate": "2027-01-02T12:30:52.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some..."
     },
     {
-      "title": "California Requires Human Teachers in Public Schools",
-      "link": "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools",
-      "pubDate": "2027-01-02T03:25:12.000Z",
+      "title": "Bitcoin and Ether Slide Amid Renewed Strikes on Iran",
+      "link": "https://thedefiant.io/news/markets/bitcoin-and-ether-slide-amid-renewed-strikes-on-iran",
+      "pubDate": "2027-01-02T12:28:28.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The staffing rule also covers other school employees and contractors, but it does not ban AI tools or set a minimum amount of human-led instruction...."
+      "summary": "CoinAnk counted about $617 million in forced liquidations over 24 hours, mostly long positions. Bitcoin was already falling before Trump confirmed the strikes...."
     },
     {
-      "title": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
-      "link": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
-      "pubDate": "2027-01-02T02:09:46.000Z",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "pubDate": "2027-01-02T12:25:16.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign again..."
+    },
+    {
+      "title": "Celo Led Tracked Ethereum L2s in 2026 Daily Active Addresses",
+      "link": "https://thedefiant.io/news/blockchains/celo-led-tracked-ethereum-l2s-in-2026-daily-active-addresses",
+      "pubDate": "2027-01-02T12:10:27.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL’s $950,000 grant request, but offered no evidence of a link...."
+      "summary": "Base and Arbitrum One followed in growthepie’s full-year data. The ranking counts addresses, not people...."
+    },
+    {
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "pubDate": "2027-01-02T12:00:38.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw..."
+    },
+    {
+      "title": "TON’s Gram Falls to Lowest Price Since October 2021",
+      "link": "https://thedefiant.io/news/markets/ton-s-gram-falls-to-lowest-price-since-october-2021",
+      "pubDate": "2027-01-02T11:29:25.000Z",
+      "source": "The Defiant",
+      "category": "DeFi & Web3",
+      "type": "blockchain",
+      "summary": "The former Toncoin lost about 7% over seven days, a steeper decline than bitcoin or ether...."
     },
     {
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -81,33 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous pen..."
-    },
-    {
-      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-      "pubDate": "2027-01-01T11:20:28.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligen..."
-    },
-    {
-      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-      "pubDate": "2027-01-01T10:32:44.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days afte..."
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "pubDate": "2027-01-01T07:02:29.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass ma..."
     },
     {
       "title": "0x00 Validators Are Going Away, Starting with Heze",
