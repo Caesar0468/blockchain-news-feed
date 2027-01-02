@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T23:13:58.999Z",
+  "lastUpdated": "2027-01-02T04:45:14.655Z",
   "sources": {
     "succeeded": [
       "Ethereum Foundation",
@@ -20,49 +20,58 @@
   },
   "items": [
     {
-      "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
-      "pubDate": "2027-01-01T21:31:24.000Z",
+      "title": "Zcash’s Shielded Transaction Share More Than Doubles",
+      "link": "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
+      "pubDate": "2027-01-02T04:26:47.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Liquidation tracker Undertow reported $35.3 million in forced closures of bitcoin positions on Binance and Bybit in 15 minutes, nearly all of them bets on highe..."
+      "summary": "ZecBlock data put the year-end share at 49%, below a reported majority, even as the amount of ZEC held in shielded pools fell...."
     },
     {
-      "title": "Plaud Says Intruder Accessed Customer Voice Recordings",
-      "link": "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
-      "pubDate": "2027-01-01T21:21:33.000Z",
+      "title": "Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark",
+      "link": "https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark",
+      "pubDate": "2027-01-02T04:10:25.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The AI recorder maker is emailing customers in stages and expects to provide file details in its app to customers whose workspaces were affected...."
+      "summary": "Artificial Analysis estimated 1.4 minutes per benchmark task for both models, at 47 cents for Grok 5 and 41 cents for Astra...."
     },
     {
-      "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows",
-      "link": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
-      "pubDate": "2027-01-01T20:51:10.000Z",
+      "title": "Alby Says It Shut Down Systems After a Security Breach",
+      "link": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+      "pubDate": "2027-01-02T04:08:44.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "The funds saw $7.29 billion in net outflows in 2026 after taking in more than $56 billion in their first two years...."
+      "summary": "The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users’ funds were taken...."
     },
     {
-      "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
-      "link": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
-      "pubDate": "2027-01-01T20:21:24.000Z",
+      "title": "California Requires Human Teachers in Public Schools",
+      "link": "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools",
+      "pubDate": "2027-01-02T03:25:12.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Banks and nonbank payment providers must monitor for suspicious activity tied to overseas gambling and restrict or suspend services when the risk warrants it...."
+      "summary": "The staffing rule also covers other school employees and contractors, but it does not ban AI tools or set a minimum amount of human-led instruction...."
     },
     {
-      "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
-      "link": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
-      "pubDate": "2027-01-01T19:26:14.000Z",
+      "title": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
+      "link": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+      "pubDate": "2027-01-02T02:09:46.000Z",
       "source": "The Defiant",
       "category": "DeFi & Web3",
       "type": "blockchain",
-      "summary": "Horizon keeps full support, while independent forks that modify Aave’s code or violate its licenses won’t get security patches from Aave DAO service providers b..."
+      "summary": "Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL’s $950,000 grant request, but offered no evidence of a link...."
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "pubDate": "2027-01-02T01:52:58.000Z",
+      "source": "The Hacker News",
+      "category": "Cybersecurity News",
+      "type": "cybersecurity",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according t..."
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -99,15 +108,6 @@
       "category": "Cybersecurity News",
       "type": "cybersecurity",
       "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass ma..."
-    },
-    {
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "pubDate": "2027-01-01T06:54:38.000Z",
-      "source": "The Hacker News",
-      "category": "Cybersecurity News",
-      "type": "cybersecurity",
-      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthoriz..."
     },
     {
       "title": "0x00 Validators Are Going Away, Starting with Heze",
